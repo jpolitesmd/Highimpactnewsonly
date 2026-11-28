@@ -1,0 +1,112 @@
+{
+ "date": "2026-11-28",
+ "edition": "evening",
+ "subject": "Saturday, Nov 28 - Evening edition",
+ "published": "2026-11-28T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-11-28-taiwan-nuclear-referendum-local-elections",
+   "section": "news",
+   "text": "Taiwan's \"nuclear-free homeland\" policy was rejected by voters Saturday in a referendum, as the ruling DPP flipped six local seats but lost Taipei.",
+   "detail": "The KMT-initiated referendum asked whether the government should use nuclear power to boost the economy and abolish the nuclear-free policy; it passed with 7,434,677 yes votes to 4,557,768 no, about 62% of valid votes and 37.17% of the 20 million eligible voters, above the one-quarter threshold, on record 62.79% turnout, Central Election Commission figures showed. Cabinet spokeswoman Michelle Lee said the government respects the result but its position is unchanged: nuclear power must meet safety, waste-disposal and social-consensus conditions. In the nine-in-one local elections, the DPP won 10 of 22 city and county seats, flipping Taichung, Yunlin, Hsinchu County, Changhua, Chiayi City and Yilan, while the KMT won 11, keeping Taipei (Mayor Chiang Wan-an beat Puma Shen), New Taipei and Taoyuan and flipping Penghu; independent Kao Hung-an held Hsinchu City. Yunlin (a 173-vote margin) and Hualien face recount requests. The KMT held 14 seats after 2022.",
+   "why": "The vote opens the way to restarting nuclear power in the world's chipmaking hub, and the results reset the balance between Taiwan's parties ahead of 2028.",
+   "impact": 3,
+   "topic": "globe",
+   "region": "World",
+   "time": "2026-11-28T09:00:00-05:00",
+   "time_known": false,
+   "source": "Focus Taiwan (CNA); Central Election Commission",
+   "url": "https://focustaiwan.tw/politics/202611290003"
+  },
+  {
+   "id": "2026-11-28-los-angeles-magnitude-5-earthquake",
+   "section": "news",
+   "text": "A magnitude 5.0 earthquake off Manhattan Beach shook the Los Angeles area Saturday morning, followed by dozens of aftershocks; no injuries or major damage were reported.",
+   "detail": "The USGS put the quake about 5 km southwest of Manhattan Beach at 9:30 a.m. PST, roughly 12 km deep; its damage and casualty estimate is green, the lowest level. The strongest aftershock, a magnitude 4.5, hit at 11:41 a.m. PST, and seismologists counted about 40 aftershocks by midday. The Los Angeles Fire Department surveyed the city from all 106 fire stations and reported no significant damage or injuries; ceiling panels fell at LAX's Terminal 7, and Manhattan Beach closed its pier as a precaution. The Los Angeles Times called it the largest quake in the Los Angeles-Orange County metro area in 12 years. Caltech's Seismological Laboratory said more quakes are possible in the coming days.",
+   "why": "The region's biggest quake in over a decade is a reminder for millions of Southern Californians to prepare for aftershocks.",
+   "impact": 3,
+   "topic": "disaster",
+   "region": "US",
+   "time": "2026-11-28T12:30:00-05:00",
+   "time_known": true,
+   "source": "USGS; Los Angeles Fire Department",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"
+  },
+  {
+   "id": "2026-11-28-world-liberty-wlfi-token-plunges",
+   "section": "finance",
+   "text": "World Liberty Financial's WLFI token, from the Trump family-backed crypto venture, lost about half its value overnight, and its USD1 stablecoin briefly slipped below $1.",
+   "detail": "WLFI hit a record low near $0.016, roughly 95% below its September 2025 peak, before recovering slightly, Reuters and CoinDesk reported. USD1, meant to trade at $1, briefly fell as low as 94 cents early Saturday before recovering. Blockchain trackers showed a wallet labeled as the project's strategic reserve sold about 12,121 ether for roughly $20 million at a loss as the project propped up a loan on the Dolomite lending protocol. Tron founder Justin Sun, an early investor who is suing the company, alleged fraud and urged exchanges and regulators to act; World Liberty did not respond to requests for comment, and no regulator has announced action.",
+   "why": "The slide hits investors in a venture tied to the president's family and tests confidence in its dollar stablecoin.",
+   "impact": 3,
+   "topic": "chart",
+   "region": "US",
+   "time": "2026-11-28T04:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/"
+  },
+  {
+   "id": "2026-11-28-zelenskyy-decree-infrastructure-damage-reporting",
+   "section": "news",
+   "text": "Ukraine's government was ordered to ban media reports on damage to critical infrastructure and repair timelines, under a decree President Zelenskyy signed Saturday.",
+   "detail": "The decree enacts an Oct. 23 National Security and Defense Council decision on protecting infrastructure for the 2026/27 heating season. It also covers reporting on building protective structures at energy and essential-service sites, and tells the Defense Ministry and General Staff to plan air-defense cover for priority fuel and energy facilities, with named officials responsible. Presidential communications adviser Dmytro Lytvyn said the government and the SBU security service will first decide how to apply the ban, which he said will be hard to enforce because much of the information appears on anonymous Telegram channels. Russian drone strikes killed at least 10 civilians across Ukraine Saturday, including seven at an enterprise in Nizhyn, AP reported.",
+   "why": "The move limits what Ukrainians can learn about blackouts and repairs during a winter of Russian strikes on the power grid.",
+   "impact": 2,
+   "topic": "globe",
+   "region": "World",
+   "time": "2026-11-28T11:30:00-05:00",
+   "time_known": false,
+   "source": "Ukrinform; Office of the President of Ukraine",
+   "url": "https://www.ukrinform.ua/rubric-society/4189627-zelenskij-doruciv-zaboroniti-media-pokazuvati-naslidki-rujnuvanna-obektiv-kriticnoi-infrastrukturi.html"
+  },
+  {
+   "id": "2026-11-28-macys-100th-parade-held-two-days-late",
+   "section": "news",
+   "text": "Macy's 100th Thanksgiving Day Parade marched through Manhattan Saturday, two days late, after the Thanksgiving storm forced the first weather postponement in its history.",
+   "detail": "The parade ran 8:30 a.m. to noon ET on NBC, Peacock and Telemundo and ended with Santa's arrival at Herald Square. Organizers said 90% to 95% of bands, groups and celebrities rearranged plans for Saturday, with LL Cool J and Gloria Gaynor added; the Macy's Great American Marching Band and Alabama's Million Dollar Band could not stay. Thursday's storm brought 54 mph gusts and a record 2.18 inches of rain to Central Park. The parade had been canceled only in 1942-44, during World War II.",
+   "why": "The country's best-known holiday parade had never before been moved off Thanksgiving for weather.",
+   "impact": 2,
+   "topic": "weather",
+   "region": "US",
+   "time": "2026-11-28T08:30:00-05:00",
+   "time_known": true,
+   "source": "NBC News; AP",
+   "url": "https://www.nbcnews.com/news/us-news/live-blog/macys-thanksgiving-day-parade-100-anniversary-live-updates-rcna610860"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 5
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-01",
+   "when": "December",
+   "branch": "judicial",
+   "text": "Supreme Court hears the challenge to third-country deportations (date to be set).",
+   "detail": "Deportations can continue in the meantime; a decision is expected by summer 2027."
+  },
+  {
+   "date": "2026-12-01",
+   "when": "Secret ballot",
+   "text": "Senate Democrats vote on their leader for the new majority: Chuck Schumer vs. Chris Van Hollen.",
+   "detail": "Leadership election date per the Washington Post and Los Angeles Times; Schumer says he has the votes.",
+   "buzz": true
+  },
+  {
+   "date": "2026-12-04",
+   "when": "8:30 a.m. ET",
+   "text": "November jobs report (Employment Situation), 8:30 a.m. ET.",
+   "detail": "Release date per the BLS December 2026 schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

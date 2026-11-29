@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T05:48:00-05:00",
+  "updated": "2026-11-29T06:00:00-05:00",
   "block": {
     "start": "2026-11-23",
     "end": "2026-12-06",
@@ -8,19 +8,19 @@
   "source": "SpaceX launch schedule (spacex.com/launches) and SpaceX mission pages; NASA launch schedule",
   "launches": [
     {
-      "date": "2026-11-28",
-      "sort": "23:39",
-      "time": "11:39 p.m.–3:39 a.m. window",
+      "date": "2026-11-29",
+      "sort": "21:26",
+      "time": "9:26 p.m. window",
       "rocket": "Falcon 9",
       "mission": "USSF-380",
       "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
       "url": "https://www.spacex.com/launches/ussf380",
-      "note": "Backup: Sun., Nov. 29 at 9:26 p.m."
+      "note": "Moved from Nov. 28; Sunday was the posted backup"
     },
     {
       "date": "2026-11-29",
-      "sort": "10:47",
-      "time": "10:47 a.m. target",
+      "sort": "10:50",
+      "time": "10:50 a.m. target",
       "rocket": "Falcon 9",
       "mission": "NG-25",
       "site": "SLC-40, Cape Canaveral Space Force Station, Fla.",

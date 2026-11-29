@@ -1,0 +1,201 @@
+{
+ "date": "2026-11-29",
+ "edition": "morning",
+ "subject": "Sunday, Nov 29 - Morning edition",
+ "published": "2026-11-29T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-11-29-houthis-threaten-saudi-red-sea-ports",
+   "section": "news",
+   "text": "Saudi Arabia's Red Sea ports, including Jeddah, were named targets by Yemen's Houthis Sunday after the Saudi-led coalition struck the Houthi-held port of Ras Isa.",
+   "detail": "The coalition told civilians to evacuate Ras Isa, on Yemen's western Red Sea coast, and then launched strikes there, spokesman Maj. Gen. Turki al-Malki said, calling it a response to Houthi attacks on civilians; the coalition had said Saturday it destroyed Houthi facilities used for missile and drone launches and to threaten Red Sea shipping. The Houthis said Jeddah port and all Saudi Red Sea ports would be targets, told workers to leave them immediately and urged shipping companies to move their vessels out. Separately, Pakistan's army said Sunday it has sent troops to Saudi Arabia to strengthen the kingdom's defenses, a day after the Pakistan-Saudi-Turkey Makkah defense alliance met in Islamabad and condemned the Houthi attacks; Pakistan says its troops will not cross into Yemen.",
+   "why": "A fight over Red Sea ports threatens one of the world's main shipping lanes and Saudi oil and trade routes, and is pulling in Pakistan's military.",
+   "impact": 3,
+   "topic": "ship",
+   "region": "World",
+   "time": "2026-11-29T03:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters; Saudi-led coalition; Pakistan army (ISPR)",
+   "url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/"
+  },
+  {
+   "id": "2026-11-29-iran-used-starlink-attacks-us-forces",
+   "section": "tech",
+   "text": "Elon Musk's Starlink satellite internet was used by Iran to help run attacks on U.S. forces early in the war, The Washington Post reported Saturday.",
+   "detail": "Citing people familiar with the matter, the Post said Iran used Starlink for command and control and to oversee attack-drone operations, that Defense Secretary Pete Hegseth was briefed in a classified war update, and that Musk was enraged when he learned of it. The Post also reported Musk found in early March that the U.S. military had flown one-way attack drones over Starshield, SpaceX's defense version of the network, while paying for a lower-tier ground-use plan. Pentagon press secretary Kingsley Wilson said the Pentagon was not aware of a report made to the defense secretary's office and did not say whether Iran used Starlink. SpaceX did not immediately comment. Musk has said Starlink's terms bar its use in offensive weapons.",
+   "why": "It raises questions about how a U.S. company's satellite network ended up aiding an enemy in a war that has killed 23 U.S. troops, and how SpaceX polices military use.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-11-28T18:00:00-05:00",
+   "time_known": false,
+   "source": "The Washington Post",
+   "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/"
+  },
+  {
+   "id": "2026-11-29-taiwan-recounts-yunlin-hualien",
+   "section": "news",
+   "text": "Taiwan's closest local races, the Yunlin and Hualien county magistrate contests, are headed to court-run recounts after the runners-up filed applications Sunday.",
+   "detail": "KMT candidate Chang Chia-chun, who lost Yunlin to the DPP's Liu Chien-kuo by 173 votes, applied citing gaps between official results and her campaign's records and more than 8,000 invalid ballots; the Yunlin District Court sealed the ballots. Independent Chang Chun, who lost Hualien to the KMT's Yu Shu-chen by 357 votes, filed alleging counting irregularities; the county election commission said ballots are sealed and the margin is within the recount threshold. DPP candidate Yin Ling-ying, who lost the Douliu mayoral race by 27 votes, also plans to seek a recount. Taiwan law allows a recount within seven days when the margin is 0.3% of valid votes or less.",
+   "why": "A reversal in Yunlin would cut into the DPP's gains in Saturday's elections.",
+   "impact": 2,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-11-29T04:50:00-05:00",
+   "time_known": false,
+   "source": "Focus Taiwan (CNA)",
+   "url": "https://focustaiwan.tw/politics/202611290014"
+  },
+  {
+   "id": "2026-11-28-los-angeles-magnitude-5-earthquake",
+   "section": "news",
+   "text": "A magnitude 5.0 earthquake off Manhattan Beach shook the Los Angeles area Saturday morning, followed by dozens of aftershocks; no injuries or major damage were reported.",
+   "detail": "The USGS put the quake about 5 km southwest of Manhattan Beach at 9:30 a.m. PST, roughly 12 km deep; its damage and casualty estimate is green, the lowest level. The strongest aftershock, a magnitude 4.5, hit at 11:41 a.m. PST, and seismologists counted about 40 aftershocks by midday. The Los Angeles Fire Department surveyed the city from all 106 fire stations and reported no significant damage or injuries; ceiling panels fell at LAX's Terminal 7, and Manhattan Beach closed its pier as a precaution. The Los Angeles Times called it the largest quake in the Los Angeles-Orange County metro area in 12 years. Caltech's Seismological Laboratory said more quakes are possible in the coming days.",
+   "why": "The region's biggest quake in over a decade is a reminder for millions of Southern Californians to prepare for aftershocks.",
+   "impact": 3,
+   "topic": "disaster",
+   "region": "US",
+   "time": "2026-11-28T12:30:00-05:00",
+   "time_known": true,
+   "source": "USGS; Los Angeles Fire Department",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"
+  },
+  {
+   "id": "2026-11-28-raf-lakenheath-drone-swarm",
+   "section": "news",
+   "text": "RAF Lakenheath, the biggest U.S. fighter base in Europe, was swarmed by about six drones this month in a suspected Iranian-linked incident, the Financial Times reported.",
+   "detail": "U.S. forces repelled the drones over the Suffolk, England, base, but none was recovered, so officials cannot rule out that they carried weapons or spy gear, the FT said, citing people familiar with the matter. The U.S. Air Force said Nov. 13 it was responding to suspected unauthorized drone activity there. Britain's Ministry of Defence said Saturday its police and Suffolk police worked with U.S. security forces, the situation was quickly resolved and the base returned to normal security; U.S. Air Forces in Europe said it takes a layered approach to base defense but would not discuss counter-drone systems. Lakenheath, home to the 48th Fighter Wing with almost 7,000 active-duty personnel, has been on the second-highest threat level since September.",
+   "why": "A suspected Iranian probe of a major U.S. base in Britain would mark a reach of the war into Europe.",
+   "impact": 3,
+   "topic": "security",
+   "region": "World",
+   "time": "2026-11-28T10:00:00-05:00",
+   "time_known": false,
+   "source": "dpa; Financial Times; UK Ministry of Defence",
+   "url": "https://www.dpa-international.com/politics/urn:newsml:dpa.com:20090101:261128-930-65827"
+  },
+  {
+   "id": "2026-11-28-taiwan-nuclear-referendum-local-elections",
+   "section": "news",
+   "text": "Taiwan's \"nuclear-free homeland\" policy was rejected by voters Saturday in a referendum, as the ruling DPP flipped six local seats but lost Taipei.",
+   "detail": "The KMT-initiated referendum asked whether the government should use nuclear power to boost the economy and abolish the nuclear-free policy; it passed with 7,434,677 yes votes to 4,557,768 no, about 62% of valid votes and 37.17% of the 20 million eligible voters, above the one-quarter threshold, on record 62.79% turnout, Central Election Commission figures showed. Cabinet spokeswoman Michelle Lee said the government respects the result but its position is unchanged: nuclear power must meet safety, waste-disposal and social-consensus conditions. In the nine-in-one local elections, the DPP won 10 of 22 city and county seats, flipping Taichung, Yunlin, Hsinchu County, Changhua, Chiayi City and Yilan, while the KMT won 11, keeping Taipei (Mayor Chiang Wan-an beat Puma Shen), New Taipei and Taoyuan and flipping Penghu; independent Kao Hung-an held Hsinchu City. Yunlin (a 173-vote margin) and Hualien face recount requests. The KMT held 14 seats after 2022.",
+   "why": "The vote opens the way to restarting nuclear power in the world's chipmaking hub, and the results reset the balance between Taiwan's parties ahead of 2028.",
+   "impact": 3,
+   "topic": "globe",
+   "region": "World",
+   "time": "2026-11-28T09:00:00-05:00",
+   "time_known": false,
+   "source": "Focus Taiwan (CNA); Central Election Commission",
+   "url": "https://focustaiwan.tw/politics/202611290003"
+  },
+  {
+   "id": "2026-11-29-myanmar-strikes-kill-49-rakhine-kayah",
+   "section": "news",
+   "text": "Myanmar military airstrikes and artillery killed 49 people and wounded more than 90 Saturday in rebel-held towns in Rakhine and Kayah states, residents said.",
+   "detail": "A fighter jet dropped four 500-pound bombs on Mrauk-U in western Rakhine State in two attacks, killing about 28 civilians, including children and elderly people, and wounding about 30, a local aid worker said; the Arakan Army controls the town. In eastern Kayah (Karenni) State, airstrikes, drones and artillery hit the village of Mobye as people gathered for a wedding, killing 21, including young schoolchildren, and wounding more than 60, residents said. The rebel-led Interim Executive Council of Karenni State called it a war crime. Reuters could not independently verify the tolls. The strikes came about a week after the International Court of Justice ruled Myanmar committed genocide against the Rohingya.",
+   "why": "The death toll is among the worst of the civil war in recent weeks and comes days after the world court's genocide ruling.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-11-28T04:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/myanmar-military-strikes-kill-dozens-rakhine-kayah-states-residents-say-2026-11-29/"
+  },
+  {
+   "id": "2026-11-28-world-liberty-wlfi-token-plunges",
+   "section": "finance",
+   "text": "World Liberty Financial's WLFI token, from the Trump family-backed crypto venture, lost about half its value overnight, and its USD1 stablecoin briefly slipped below $1.",
+   "detail": "WLFI hit a record low near $0.016, roughly 95% below its September 2025 peak, before recovering slightly, Reuters and CoinDesk reported. USD1, meant to trade at $1, briefly fell as low as 94 cents early Saturday before recovering. Blockchain trackers showed a wallet labeled as the project's strategic reserve sold about 12,121 ether for roughly $20 million at a loss as the project propped up a loan on the Dolomite lending protocol. Tron founder Justin Sun, an early investor who is suing the company, alleged fraud and urged exchanges and regulators to act; World Liberty did not respond to requests for comment, and no regulator has announced action.",
+   "why": "The slide hits investors in a venture tied to the president's family and tests confidence in its dollar stablecoin.",
+   "impact": 3,
+   "topic": "chart",
+   "region": "US",
+   "time": "2026-11-28T04:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 3
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [],
+ "week": [
+  {
+   "id": "2026-11-25-pce-inflation-3-8-gdp-revised",
+   "section": "money",
+   "text": "Inflation rose to 3.8% in October by the Fed's preferred gauge, nearly double its 2% goal, the Commerce Department said Wednesday.",
+   "detail": "The personal consumption expenditures price index rose 0.3% from September and 3.8% from a year earlier, up from 3.6% in September. Core prices, excluding food and energy, rose 3.3% from a year ago. Personal income jumped 0.7% and spending rose 0.3%; the saving rate was 4.1%. A separate Commerce report revised third-quarter growth up to a 4.3% annual rate, the fastest in three years. Markets fully price a quarter-point Fed rate hike at the Dec. 8-9 meeting. Jobless claims fell to 189,000, near the lowest since the late 1960s.",
+   "why": "Hotter inflation with a strong economy makes a December rate hike, and higher borrowing costs, very likely.",
+   "impact": 4,
+   "topic": "chart",
+   "region": "US",
+   "time": "2026-11-25T08:30:00-05:00",
+   "time_known": true,
+   "source": "Bureau of Economic Analysis",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+  },
+  {
+   "id": "2026-11-23-nvidia-reinstates-huang-ceo",
+   "section": "tech",
+   "text": "Jensen Huang was reinstated as Nvidia's CEO and president Monday, effective immediately, less than two weeks after he resigned; the company's shares jumped about 31%.",
+   "detail": "Nvidia's board voted unanimously to bring Huang back, and to his board seat, after meetings in which it said it was satisfied with his \"candor and ability to lead.\" The board said it received input from \"senior levels of the United States government\" and is confident his return \"poses no national security risk.\" Huang resigned Nov. 12 after reports of extramarital affairs, including one with a woman U.S. officials suspected of working for Chinese intelligence; board chair Harvey Jones said on the Nov. 17 earnings call that the board did not intend to reinstate him. President Trump called it \"the correct and proper decision\" on Truth Social and said the attorney general has no evidence Huang broke the law. Colette Kress, interim CEO since Nov. 12, returns to her finance role. Nvidia closed up about 31.5%, its best day since 2000, adding roughly $900 billion in market value.",
+   "why": "The return of the head of the world's most valuable chipmaker, with the government's blessing, reset the AI trade that dragged stocks into a correction last week.",
+   "impact": 4,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-11-23T08:58:00-05:00",
+   "time_known": true,
+   "source": "Nvidia",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+  },
+  {
+   "id": "2026-11-27-united-fidelity-bank-failure",
+   "section": "money",
+   "text": "United Fidelity Bank of Evansville, Ind., was shut down by federal regulators Friday, the biggest U.S. bank failure in more than two years; depositors are protected.",
+   "detail": "The Office of the Comptroller of the Currency closed the $5.9 billion-asset lender, saying it was in an \"unsafe or unsound condition,\" and named the FDIC receiver. First Citizens Bank of Raleigh, N.C., agreed to take over substantially all deposits and assets, so customers keep their money and insurance coverage without doing anything; United Fidelity's 22 branches in Indiana, Illinois, Florida, Colorado and the U.S. Virgin Islands reopen as First Citizens branches Saturday or Monday. The FDIC estimates the failure will cost its Deposit Insurance Fund $1.83 billion. It is the largest failure since Philadelphia's Republic First Bank closed in April 2024 with about $6 billion in assets, Reuters reported.",
+   "why": "A multibillion-dollar bank failure tests the deposit-insurance fund and draws attention to strains in regional lenders.",
+   "impact": 3,
+   "topic": "banks",
+   "region": "US",
+   "time": "2026-11-27T18:00:00-05:00",
+   "time_known": false,
+   "source": "FDIC; Reuters",
+   "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-01",
+   "when": "December",
+   "branch": "judicial",
+   "text": "Supreme Court hears the challenge to third-country deportations (date to be set).",
+   "detail": "Deportations can continue in the meantime; a decision is expected by summer 2027."
+  },
+  {
+   "date": "2026-12-01",
+   "when": "Secret ballot",
+   "text": "Senate Democrats vote on their leader for the new majority: Chuck Schumer vs. Chris Van Hollen.",
+   "detail": "Leadership election date per the Washington Post and Los Angeles Times; Schumer says he has the votes.",
+   "buzz": true
+  },
+  {
+   "date": "2026-12-04",
+   "when": "8:30 a.m. ET",
+   "text": "November jobs report (Employment Situation), 8:30 a.m. ET.",
+   "detail": "Release date per the BLS December 2026 schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

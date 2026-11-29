@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T21:35:00-05:00",
+  "updated": "2026-11-28T21:50:00-05:00",
   "audits": [
     {
       "run": "2026-09-29T21:41:09-04:00",
@@ -455,6 +455,42 @@
       "checklist_changes": [
         "Wars/attacks line widened to mass-casualty accidents with Wikipedia Current events cross-check (Cairo tanker fire)",
         "Leaders line adds security-treaty check via pm.gov.au/Reuters Asia-Pacific (Australia-Solomons treaty)"
+      ]
+    },
+    {
+      "run": "2026-11-28T21:50:00-05:00",
+      "day": "2026-11-27/2026-11-28",
+      "reference_events": 14,
+      "missed": [
+        {
+          "id": "2026-11-28-netanyahu-eisenkot-rotation",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "Netanyahu offered to let Eisenkot serve first as PM in a unity rotation; talks set for Sunday (Reuters https://www.reuters.com/world/middle-east/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-2026-11-28/, BBC). Not in Nov 28 evening."
+        },
+        {
+          "id": "2026-11-27-air-force-cloud-one-breach",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "Reuters exclusive: hackers breached the Air Force's Cloud One platform; Cyber Command assessing (https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/). Not in Nov 27 evening or either Nov 28 edition."
+        },
+        {
+          "id": "2026-11-28-victoria-election",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "Coalition under Jess Wilson ousted Victoria's 12-year Labor government; premier Carroll lost his seat (Reuters https://www.reuters.com/world/asia-pacific/conservatives-set-win-government-australias-second-most-populous-state-2026-11-28/, ABC). Reuters filed ~5:38 a.m. ET, after morning lock; evening missed it."
+        },
+        {
+          "id": "2026-11-28-myanmar-airstrikes",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "Myanmar military airstrikes on a village school/wedding killed at least 30, opposition says (Reuters https://www.reuters.com/world/asia-pacific/myanmar-military-airstrike-village-school-kills-least-30-people-opposition-says-2026-11-28/, BBC). Toll is opposition-sourced."
+        }
+      ],
+      "notes": "Light audit. No new SCOTUS orders after 11/24, no OFAC actions after 11/23, no DOJ OPA releases 11/26-28, State only national-day statements, no BIS/WH actions; FDIC 11/27 First-Citizens/United Fidelity covered; Federal Register 11/27-30 rules routine (SAFE III correction, CFTC event-contract reporting). Just Security Early Edition paused after 11/25. Judged impact 2: Albania protest clashes, ITLOS Falklands ruling, Houthi missiles at Riyadh intercepted, Hayya son strike, Paraguay ex-minister arrest, Copa Libertadores.",
+      "checklist_changes": [
+        "New evening line: thin weekend/holiday sweep of reuters.com/world + Reuters exclusives (Cloud One, Victoria, Myanmar)",
+        "Next-steps line adds Netanyahu-Eisenkot rotation offer"
       ]
     }
   ]

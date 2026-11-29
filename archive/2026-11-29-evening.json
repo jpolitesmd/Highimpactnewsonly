@@ -1,0 +1,140 @@
+{
+ "date": "2026-11-29",
+ "edition": "evening",
+ "subject": "Sunday, Nov 29 - Evening edition",
+ "published": "2026-11-29T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-11-29-spain-election-pp-vox-majority",
+   "section": "news",
+   "text": "Spain's conservative People's Party and far-right Vox were on track for a parliamentary majority in Sunday's snap election, partial results showed.",
+   "detail": "With about 81% of votes counted, Interior Ministry figures gave the People's Party (PP) 133 seats, Prime Minister Pedro Sánchez's Socialists 117 and Vox 51 — 184 together, or 186 with Navarre's allied UPN, above the 176 needed in the 350-seat Congress. Turnout was about 79%, the highest since the late 1970s. PP leader Alberto Núñez Feijóo is expected to need Vox to govern; the two already run four regions together. A PP-Vox government would bring the far right into Spain's national government for the first time since the dictatorship ended after Franco's death in 1975 and end Sánchez's eight years in power. Sánchez called the vote eight months early after the PP, Vox and Catalan Junts defeated his housing bill in October. Results are provisional; votes from Spaniards abroad are counted later and can shift a seat.",
+   "why": "One of Europe's largest economies and most prominent left-wing governments is set to swing right, with the far right likely in power.",
+   "impact": 4,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-11-29T16:25:00-05:00",
+   "time_known": false,
+   "source": "Reuters; Spain's Interior Ministry",
+   "url": "https://www.reuters.com/live/spain-election-live-turnout-high-far-right-could-win-role-government-2026-11-29/"
+  },
+  {
+   "id": "2026-11-29-israel-approves-gaza-stabilization-force",
+   "section": "news",
+   "text": "Israel's security cabinet approved letting a first, pilot contingent of the International Stabilization Force into Gaza Sunday, with a mission to disarm Hamas.",
+   "detail": "The cabinet said reconstruction cannot begin until Hamas is disarmed and Gaza demilitarized, accused Hamas of violating agreements, and thanked President Trump and the Board of Peace. Board of Peace High Representative for Gaza Nikolay Mladenov called it a \"critical and meaningful step\" that paves the way for the initial deployment. Trump envoy Jared Kushner had pressed Netanyahu on the plan; last week the Board of Peace said Hamas and other factions agreed to a roadmap to give up their weapons and hand authority to a transitional administration.",
+   "why": "The force is the core of Trump's Gaza plan, and its entry is the first concrete step toward disarming Hamas and rebuilding Gaza.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-11-29T14:45:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29/"
+  },
+  {
+   "id": "2026-11-29-spacex-denies-starlink-iran-report",
+   "section": "tech",
+   "text": "SpaceX denied a Washington Post report that Iran used its Starlink network to attack U.S. forces, calling it \"patently false\" and demanding a retraction.",
+   "detail": "\"We have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened,\" SpaceX said, adding that it disputed the reporting weeks before publication. Pentagon spokesman Sean Parnell said the department has no record of a Central Command report to the secretary's office on the subject, but did not say whether Iranian forces used Starlink. Rep. Jim Himes, incoming House Intelligence Committee chairman, told CNN the alleged use is \"on the list of things that SpaceX needs to answer for.\"",
+   "why": "The dispute adds to congressional scrutiny of SpaceX's billions in federal contracts as Democrats take over Congress in January.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-11-29T12:00:00-05:00",
+   "time_known": false,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+  },
+  {
+   "id": "2026-11-29-eisenkot-netanyahu-unity-talks-stall",
+   "section": "news",
+   "text": "Israel's unity-government talks between Gadi Eisenkot and Benjamin Netanyahu ended Sunday without a deal and with no further meetings planned.",
+   "detail": "The two met for about two hours at the Kirya military headquarters in Tel Aviv, a day after Netanyahu offered to let Eisenkot serve first as prime minister in a rotation. Their parties called the talks \"businesslike\" but said substantial gaps remain; Ynet reported Netanyahu wanted the rotation to start only after a coming \"sensitive security event,\" which Eisenkot's Yashar party rejects. Eisenkot said he stays committed to his own bloc and that Likud could join after his government forms. He has until Dec. 6 to form a government, with a possible 14-day extension; his bloc won 48 seats and Netanyahu's 53, short of the 61 needed.",
+   "why": "Without a deal, Israel's path out of its post-election deadlock runs through Eisenkot's narrow bloc or another election.",
+   "impact": 3,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-11-29T09:40:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-2026-11-29/"
+  },
+  {
+   "id": "2026-11-29-cygnus-ng25-launches-to-iss",
+   "section": "tech",
+   "text": "Northrop Grumman's Cygnus XL cargo ship launched on a SpaceX Falcon 9 Sunday with about 11,000 pounds of science and supplies for the space station.",
+   "detail": "The NG-25 (CRS-25) mission lifted off at 10:47 a.m. ET from Cape Canaveral Space Force Station. NASA astronauts Jessica Watkins and Luke Delaney plan to capture the spacecraft with the Canadarm2 robotic arm around 2:35 a.m. ET Tuesday, Dec. 1.",
+   "why": "It restocks the International Space Station's crew and experiments.",
+   "impact": 2,
+   "topic": "rocket",
+   "region": "US",
+   "time": "2026-11-29T10:47:00-05:00",
+   "time_known": true,
+   "source": "NASA",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/"
+  },
+  {
+   "id": "2026-11-29-opec-plus-no-2027-decision",
+   "section": "money",
+   "text": "OPEC+ ended its meeting Sunday without deciding 2027 oil production levels, delaying key output and capacity decisions amid rifts over the Iran war.",
+   "detail": "Seven leading members — Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman — met by videoconference, reaffirmed their commitment to market stability and cited \"attacks on energy infrastructure\" and \"disruption of international maritime routes\" without naming causes. They will keep consulting on output levels. Brent rose about 3% last week on tanker attacks near Hormuz and Houthi strikes on Saudi energy sites.",
+   "why": "With Hormuz shipping disrupted, the cartel's choices shape gasoline and heating costs worldwide.",
+   "impact": 2,
+   "topic": "energy",
+   "region": "World",
+   "time": "2026-11-29T09:15:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
+  },
+  {
+   "id": "2026-11-29-swiss-votes-fireworks-arms-exports",
+   "section": "news",
+   "text": "Swiss voters approved curbs on noisy fireworks and easier arms exports Sunday, and rejected a VAT increase to pay for a 13th monthly pension.",
+   "detail": "Final results: the fireworks initiative passed with 59.8% and every canton; the War Materiel Act amendment easing export rules passed with 54.3%; the VAT increase to fund the 13th OASI pension payment failed with 55.2% voting no; and the Centre party's initiative on federal taxes for married couples failed with 58.9% no. Turnout was about 48%.",
+   "why": "The arms vote loosens a neutral country's export limits, and the pension vote leaves the new benefit without its planned funding.",
+   "impact": 2,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-11-29T09:00:00-05:00",
+   "time_known": false,
+   "source": "Swiss Federal Statistical Office",
+   "url": "https://abstimmungen.admin.ch/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 7
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-01",
+   "when": "December",
+   "branch": "judicial",
+   "text": "Supreme Court hears the challenge to third-country deportations (date to be set).",
+   "detail": "Deportations can continue in the meantime; a decision is expected by summer 2027."
+  },
+  {
+   "date": "2026-12-01",
+   "when": "Secret ballot",
+   "text": "Senate Democrats vote on their leader for the new majority: Chuck Schumer vs. Chris Van Hollen.",
+   "detail": "Leadership election date per the Washington Post and Los Angeles Times; Schumer says he has the votes.",
+   "buzz": true
+  },
+  {
+   "date": "2026-12-04",
+   "when": "8:30 a.m. ET",
+   "text": "November jobs report (Employment Situation), 8:30 a.m. ET.",
+   "detail": "Release date per the BLS December 2026 schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

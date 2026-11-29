@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-11-29-evening",
+   "date": "2026-11-29",
+   "edition": "evening",
+   "count": 7,
+   "lead": "Spain's conservative People's Party and far-right Vox were on track for a parliamentary majority in Sunday's snap election, partial results showed."
+  },
+  {
    "key": "2026-11-29-morning",
    "date": "2026-11-29",
    "edition": "morning",
@@ -841,5 +848,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-11-29T05:33:18-05:00"
+ "updated": "2026-11-29T16:31:03-05:00"
 }

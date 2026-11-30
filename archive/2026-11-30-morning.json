@@ -1,0 +1,173 @@
+{
+ "date": "2026-11-30",
+ "edition": "morning",
+ "subject": "Monday, Nov 30 - Morning edition",
+ "published": "2026-11-30T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-11-29-sanchez-concedes-spain-pp-vox-majority",
+   "section": "news",
+   "text": "Spain's Prime Minister Pedro Sánchez conceded defeat after the People's Party and far-right Vox won a clear majority in Sunday's election, ending his eight years in power.",
+   "detail": "With almost all votes counted (the overseas vote is still pending), Alberto Núñez Feijóo's People's Party won 132 seats with 32.5% of the vote, five fewer than in 2023. Vox won 52, 19 more than in 2023 and matching its best result, with a record 16.1% share. With the two seats of Navarre's UPN, the right-wing bloc holds 186 seats, 10 more than the 176 needed in the 350-seat Congress. Sánchez's Socialists won 116 seats and move into opposition. Turnout was a record of nearly 80%. Sánchez called Feijóo to congratulate him and stays on as acting prime minister. Feijóo, expected to become prime minister, said \"Spain has spoken, and spoken clearly.\" Neither party announced a coalition deal Sunday night, and Vox is expected to drive a hard bargain.",
+   "why": "Vox's role would bring the far right into Spain's national government for the first time since the end of the Franco dictatorship.",
+   "impact": 4,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-11-29T17:30:00-05:00",
+   "time_known": false,
+   "source": "EFE (Spain's national news agency)",
+   "url": "https://efe.com/english/latest-news/2026-11-30/spain-election-pp-wins-majority-vox/"
+  },
+  {
+   "id": "2026-11-30-kim-jong-un-state-visit-china",
+   "section": "news",
+   "text": "North Korea's Kim Jong Un is making a state visit to China at Xi Jinping's invitation, the first time Beijing has given one of his trips that top rank.",
+   "detail": "North Korea's KCNA and China's Xinhua announced the trip Monday without dates. South Korea's spy agency said Kim would leave Pyongyang by train Monday afternoon, pass through the border city of Dandong early Tuesday and return home Thursday, Dec. 3. It is Kim's seventh visit to China since 2018 and the first state visit to China by a North Korean leader since his grandfather Kim Il Sung in 1982. The agency said Kim aims to coordinate a message to the United States before Xi meets President Trump at the G20 summit in Miami in mid-December. Xi visited Pyongyang in June.",
+   "why": "China's closer embrace of Kim comes as Trump seeks to restart nuclear talks with North Korea.",
+   "impact": 3,
+   "topic": "globe",
+   "region": "World",
+   "time": "2026-11-29T20:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-visit-china-xis-invitation-2026-11-30/"
+  },
+  {
+   "id": "2026-11-29-alaska-aleutians-magnitude-7-4-quake",
+   "section": "news",
+   "text": "A magnitude 7.4 earthquake off Alaska's western Aleutian Islands triggered a tsunami warning Sunday night that was cancelled within two hours; no tsunami was observed.",
+   "detail": "The quake struck at 6:07 p.m. Alaska time (10:07 p.m. ET) about 295 km (183 miles) east-southeast of Attu Station, at a shallow depth of about 10 km, the U.S. Geological Survey said; its first estimate was 7.5. The National Tsunami Warning Center warned the coast from Samalga Pass to Attu, including the Pribilof Islands, then downgraded it to an advisory and cancelled it at 8 p.m. Alaska time, saying no destructive tsunami was recorded. There was no threat to Hawaii or the West Coast. USGS rated the risk of damage or casualties low; aftershocks reached magnitude 6.0.",
+   "why": "It was one of the strongest U.S. earthquakes this year, though it hit a remote, thinly populated area.",
+   "impact": 2,
+   "topic": "disaster",
+   "region": "US",
+   "time": "2026-11-29T22:07:00-05:00",
+   "time_known": true,
+   "source": "U.S. Geological Survey; National Tsunami Warning Center",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
+  },
+  {
+   "id": "2026-11-29-spain-election-pp-vox-majority",
+   "section": "news",
+   "text": "Spain's conservative People's Party and far-right Vox were on track for a parliamentary majority in Sunday's snap election, partial results showed.",
+   "detail": "With about 81% of votes counted, Interior Ministry figures gave the People's Party (PP) 133 seats, Prime Minister Pedro Sánchez's Socialists 117 and Vox 51 — 184 together, or 186 with Navarre's allied UPN, above the 176 needed in the 350-seat Congress. Turnout was about 79%, the highest since the late 1970s. PP leader Alberto Núñez Feijóo is expected to need Vox to govern; the two already run four regions together. A PP-Vox government would bring the far right into Spain's national government for the first time since the dictatorship ended after Franco's death in 1975 and end Sánchez's eight years in power. Sánchez called the vote eight months early after the PP, Vox and Catalan Junts defeated his housing bill in October. Results are provisional; votes from Spaniards abroad are counted later and can shift a seat.",
+   "why": "One of Europe's largest economies and most prominent left-wing governments is set to swing right, with the far right likely in power.",
+   "impact": 4,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-11-29T16:25:00-05:00",
+   "time_known": false,
+   "source": "Reuters; Spain's Interior Ministry",
+   "url": "https://www.reuters.com/live/spain-election-live-turnout-high-far-right-could-win-role-government-2026-11-29/"
+  },
+  {
+   "id": "2026-11-29-israel-approves-gaza-stabilization-force",
+   "section": "news",
+   "text": "Israel's security cabinet approved letting a first, pilot contingent of the International Stabilization Force into Gaza Sunday, with a mission to disarm Hamas.",
+   "detail": "The cabinet said reconstruction cannot begin until Hamas is disarmed and Gaza demilitarized, accused Hamas of violating agreements, and thanked President Trump and the Board of Peace. Board of Peace High Representative for Gaza Nikolay Mladenov called it a \"critical and meaningful step\" that paves the way for the initial deployment. Trump envoy Jared Kushner had pressed Netanyahu on the plan; last week the Board of Peace said Hamas and other factions agreed to a roadmap to give up their weapons and hand authority to a transitional administration.",
+   "why": "The force is the core of Trump's Gaza plan, and its entry is the first concrete step toward disarming Hamas and rebuilding Gaza.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-11-29T14:45:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29/"
+  },
+  {
+   "id": "2026-11-29-spacex-denies-starlink-iran-report",
+   "section": "tech",
+   "text": "SpaceX denied a Washington Post report that Iran used its Starlink network to attack U.S. forces, calling it \"patently false\" and demanding a retraction.",
+   "detail": "\"We have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened,\" SpaceX said, adding that it disputed the reporting weeks before publication. Pentagon spokesman Sean Parnell said the department has no record of a Central Command report to the secretary's office on the subject, but did not say whether Iranian forces used Starlink. Rep. Jim Himes, incoming House Intelligence Committee chairman, told CNN the alleged use is \"on the list of things that SpaceX needs to answer for.\"",
+   "why": "The dispute adds to congressional scrutiny of SpaceX's billions in federal contracts as Democrats take over Congress in January.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-11-29T12:00:00-05:00",
+   "time_known": false,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+  },
+  {
+   "id": "2026-11-29-centcom-destroys-irgc-mine-drone",
+   "section": "news",
+   "text": "An Iranian sea drone trying to lay mines in the Strait of Hormuz was destroyed by a U.S. military aircraft Sunday before it dropped any, Central Command said.",
+   "detail": "CENTCOM said U.S. forces watched Iran's Revolutionary Guards launch the unmanned surface vessel and a U.S. aircraft destroyed it with a precision munition. CENTCOM said the main shipping routes through the strait remain clear of mines and that more than 4,000 commercial vessels have crossed under U.S. military protection in recent months. Separately, the Revolutionary Guards' navy claimed Sunday that a third tanker had struck a mine about 2 kilometers off Oman's Ghanam Island and was abandoned after an explosion and fire; it did not name the ship, and there was no independent confirmation from UKMTO or other maritime authorities.",
+   "why": "Iran is trying to re-mine the world's most important oil chokepoint, which U.S. forces cleared earlier this year.",
+   "impact": 3,
+   "topic": "ship",
+   "region": "US",
+   "time": "2026-11-29T12:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. Central Command",
+   "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/"
+  },
+  {
+   "id": "2026-11-29-eisenkot-netanyahu-unity-talks-stall",
+   "section": "news",
+   "text": "Israel's unity-government talks between Gadi Eisenkot and Benjamin Netanyahu ended Sunday without a deal and with no further meetings planned.",
+   "detail": "The two met for about two hours at the Kirya military headquarters in Tel Aviv, a day after Netanyahu offered to let Eisenkot serve first as prime minister in a rotation. Their parties called the talks \"businesslike\" but said substantial gaps remain; Ynet reported Netanyahu wanted the rotation to start only after a coming \"sensitive security event,\" which Eisenkot's Yashar party rejects. Eisenkot said he stays committed to his own bloc and that Likud could join after his government forms. He has until Dec. 6 to form a government, with a possible 14-day extension; his bloc won 48 seats and Netanyahu's 53, short of the 61 needed.",
+   "why": "Without a deal, Israel's path out of its post-election deadlock runs through Eisenkot's narrow bloc or another election.",
+   "impact": 3,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-11-29T09:40:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-2026-11-29/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 3
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-11-29-iran-used-starlink-attacks-us-forces",
+   "section": "tech",
+   "text": "Elon Musk's Starlink satellite internet was used by Iran to help run attacks on U.S. forces early in the war, The Washington Post reported Saturday.",
+   "detail": "Citing people familiar with the matter, the Post said Iran used Starlink for command and control and to oversee attack-drone operations, that Defense Secretary Pete Hegseth was briefed in a classified war update, and that Musk was enraged when he learned of it. The Post also reported Musk found in early March that the U.S. military had flown one-way attack drones over Starshield, SpaceX's defense version of the network, while paying for a lower-tier ground-use plan. Pentagon press secretary Kingsley Wilson said the Pentagon was not aware of a report made to the defense secretary's office and did not say whether Iran used Starlink. SpaceX did not immediately comment. Musk has said Starlink's terms bar its use in offensive weapons.",
+   "why": "It raises questions about how a U.S. company's satellite network ended up aiding an enemy in a war that has killed 23 U.S. troops, and how SpaceX polices military use.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-11-28T18:00:00-05:00",
+   "time_known": false,
+   "source": "The Washington Post",
+   "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/"
+  }
+ ],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-01",
+   "when": "December",
+   "branch": "judicial",
+   "text": "Supreme Court hears the challenge to third-country deportations (date to be set).",
+   "detail": "Deportations can continue in the meantime; a decision is expected by summer 2027."
+  },
+  {
+   "date": "2026-12-01",
+   "when": "Secret ballot",
+   "text": "Senate Democrats vote on their leader for the new majority: Chuck Schumer vs. Chris Van Hollen.",
+   "detail": "Leadership election date per the Washington Post and Los Angeles Times; Schumer says he has the votes.",
+   "buzz": true
+  },
+  {
+   "date": "2026-12-04",
+   "when": "8:30 a.m. ET",
+   "text": "November jobs report (Employment Situation), 8:30 a.m. ET.",
+   "detail": "Release date per the BLS December 2026 schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

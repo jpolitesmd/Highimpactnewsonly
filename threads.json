@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-11-30",
  "threads": [
   {
    "id": "iran-war",
@@ -125,6 +125,12 @@
    "id": "iowa-detonation",
    "title": "Iowa Army explosives detonation",
    "summary": "The Army's plan to blow up degraded lead azide at the Iowa Army Ammunition Plant and the court and political fight over it.",
+   "status": "active"
+  },
+  {
+   "id": "spain-government",
+   "title": "Spain's new government",
+   "summary": "Spain's People's Party and far-right Vox won a majority in the Nov. 29 election and must now agree on a government to replace Pedro Sánchez.",
    "status": "active"
   }
  ]

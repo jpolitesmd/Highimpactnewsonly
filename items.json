@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:40:00-05:00",
+ "updated": "2026-11-30T05:35:36-05:00",
  "items": [
   {
    "id": "2026-11-29-spain-election-pp-vox-majority",
@@ -25,7 +25,8 @@
     "feijoo"
    ],
    "added_at": "2026-11-29T16:40:00-05:00",
-   "notes": "Seat counts at 80.78% counted (22:29 Madrid) via Interior Ministry data as relayed by elconstitucional.es, BBC and Al Jazeera live pages; provisional. History add deferred to final count/concession."
+   "notes": "Seat counts at 80.78% counted (22:29 Madrid) via Interior Ministry data as relayed by elconstitucional.es, BBC and Al Jazeera live pages; provisional. History add deferred to final count/concession.",
+   "thread": "spain-government"
   },
   {
    "id": "2026-11-29-israel-approves-gaza-stabilization-force",
@@ -19460,6 +19461,164 @@
    ],
    "added_at": "2026-11-28T05:50:00-05:00",
    "notes": "Update to 2026-11-27-storm-outages-halved-macys-parade-saturday; AP News Summary 5:15 a.m. ET via Union-Bulletin."
+  },
+  {
+   "id": "2026-11-29-sanchez-concedes-spain-pp-vox-majority",
+   "section": "news",
+   "topic": "ballot",
+   "region": "World",
+   "world_region": "europe",
+   "impact": 4,
+   "thread": "spain-government",
+   "time": "2026-11-29T17:30:00-05:00",
+   "time_known": false,
+   "pin": "2026-11-30 morning",
+   "pin_order": 1,
+   "text": "Spain's Prime Minister Pedro Sánchez conceded defeat after the People's Party and far-right Vox won a clear majority in Sunday's election, ending his eight years in power.",
+   "detail": "With almost all votes counted (the overseas vote is still pending), Alberto Núñez Feijóo's People's Party won 132 seats with 32.5% of the vote, five fewer than in 2023. Vox won 52, 19 more than in 2023 and matching its best result, with a record 16.1% share. With the two seats of Navarre's UPN, the right-wing bloc holds 186 seats, 10 more than the 176 needed in the 350-seat Congress. Sánchez's Socialists won 116 seats and move into opposition. Turnout was a record of nearly 80%. Sánchez called Feijóo to congratulate him and stays on as acting prime minister. Feijóo, expected to become prime minister, said \"Spain has spoken, and spoken clearly.\" Neither party announced a coalition deal Sunday night, and Vox is expected to drive a hard bargain.",
+   "why": "Vox's role would bring the far right into Spain's national government for the first time since the end of the Franco dictatorship.",
+   "source": "EFE (Spain's national news agency)",
+   "url": "https://efe.com/english/latest-news/2026-11-30/spain-election-pp-wins-majority-vox/",
+   "tags": [
+    "spain",
+    "election",
+    "vox",
+    "sanchez",
+    "feijoo"
+   ],
+   "added_at": "2026-11-30T05:35:36-05:00",
+   "notes": "Updates the Nov 29 evening item (partial results). EFE page behind a JS challenge; facts checked against EFE article text, AP News Summary 4:57 a.m. EST (Sánchez conceded) and SMH full report."
+  },
+  {
+   "id": "2026-11-30-kim-jong-un-state-visit-china",
+   "section": "news",
+   "topic": "globe",
+   "region": "World",
+   "world_region": "asia",
+   "impact": 3,
+   "time": "2026-11-29T20:00:00-05:00",
+   "time_known": false,
+   "text": "North Korea's Kim Jong Un is making a state visit to China at Xi Jinping's invitation, the first time Beijing has given one of his trips that top rank.",
+   "detail": "North Korea's KCNA and China's Xinhua announced the trip Monday without dates. South Korea's spy agency said Kim would leave Pyongyang by train Monday afternoon, pass through the border city of Dandong early Tuesday and return home Thursday, Dec. 3. It is Kim's seventh visit to China since 2018 and the first state visit to China by a North Korean leader since his grandfather Kim Il Sung in 1982. The agency said Kim aims to coordinate a message to the United States before Xi meets President Trump at the G20 summit in Miami in mid-December. Xi visited Pyongyang in June.",
+   "why": "China's closer embrace of Kim comes as Trump seeks to restart nuclear talks with North Korea.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-visit-china-xis-invitation-2026-11-30/",
+   "tags": [
+    "north-korea",
+    "china",
+    "kim-jong-un",
+    "xi-jinping"
+   ],
+   "added_at": "2026-11-30T05:35:36-05:00",
+   "notes": "Reuters 401; verified via Reuters text in search, full AP copy (NewsNation) and Herald Business (Yonhap/NIS)."
+  },
+  {
+   "id": "2026-11-29-centcom-destroys-irgc-mine-drone",
+   "section": "news",
+   "topic": "ship",
+   "region": "US",
+   "impact": 3,
+   "thread": "iran-war",
+   "time": "2026-11-29T12:00:00-05:00",
+   "time_known": false,
+   "text": "An Iranian sea drone trying to lay mines in the Strait of Hormuz was destroyed by a U.S. military aircraft Sunday before it dropped any, Central Command said.",
+   "detail": "CENTCOM said U.S. forces watched Iran's Revolutionary Guards launch the unmanned surface vessel and a U.S. aircraft destroyed it with a precision munition. CENTCOM said the main shipping routes through the strait remain clear of mines and that more than 4,000 commercial vessels have crossed under U.S. military protection in recent months. Separately, the Revolutionary Guards' navy claimed Sunday that a third tanker had struck a mine about 2 kilometers off Oman's Ghanam Island and was abandoned after an explosion and fire; it did not name the ship, and there was no independent confirmation from UKMTO or other maritime authorities.",
+   "why": "Iran is trying to re-mine the world's most important oil chokepoint, which U.S. forces cleared earlier this year.",
+   "source": "U.S. Central Command",
+   "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+   "tags": [
+    "iran",
+    "hormuz",
+    "centcom",
+    "mines",
+    "irgc"
+   ],
+   "added_at": "2026-11-30T05:35:36-05:00",
+   "notes": "IRGC tanker claim attributed only (Mehr/WANA/Shafaq/CNBC); no UKMTO/JMIC confirmation found by lock."
+  },
+  {
+   "id": "2026-11-29-alaska-aleutians-magnitude-7-4-quake",
+   "section": "news",
+   "topic": "disaster",
+   "region": "US",
+   "impact": 2,
+   "time": "2026-11-29T22:07:00-05:00",
+   "time_known": true,
+   "text": "A magnitude 7.4 earthquake off Alaska's western Aleutian Islands triggered a tsunami warning Sunday night that was cancelled within two hours; no tsunami was observed.",
+   "detail": "The quake struck at 6:07 p.m. Alaska time (10:07 p.m. ET) about 295 km (183 miles) east-southeast of Attu Station, at a shallow depth of about 10 km, the U.S. Geological Survey said; its first estimate was 7.5. The National Tsunami Warning Center warned the coast from Samalga Pass to Attu, including the Pribilof Islands, then downgraded it to an advisory and cancelled it at 8 p.m. Alaska time, saying no destructive tsunami was recorded. There was no threat to Hawaii or the West Coast. USGS rated the risk of damage or casualties low; aftershocks reached magnitude 6.0.",
+   "why": "It was one of the strongest U.S. earthquakes this year, though it hit a remote, thinly populated area.",
+   "source": "U.S. Geological Survey; National Tsunami Warning Center",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+   "tags": [
+    "earthquake",
+    "alaska",
+    "tsunami"
+   ],
+   "added_at": "2026-11-30T05:35:36-05:00",
+   "notes": "Cancellation time from NTWC final message as reported by Alaska's News Source/KTUU and Reuters."
+  },
+  {
+   "id": "2026-11-29-myanmar-school-bus-crash-24-dead",
+   "section": "news",
+   "topic": "disaster",
+   "region": "World",
+   "world_region": "asia",
+   "impact": 2,
+   "time": "2026-11-29T07:30:00-05:00",
+   "time_known": false,
+   "text": "A bus carrying students and staff from a Mandalay private school plunged into a ravine in Myanmar Sunday evening, killing 24 people, rescuers said.",
+   "detail": "The bus from Shwe Kant Kaw Private High School overturned on a mountain road about 18 km (11 miles) southeast of Mandalay as it returned from a Buddhist ceremony in Pyin Oo Lwin, a rescuer with the Myanmar Rescue Federation said; 14 people were hurt. Local outlet Voice of Myanmar reported the dead included 10 students, aged 16 to 18 according to rescuers, three teachers, a deputy headmaster, the driver and nine kitchen staff.",
+   "why": "It is one of Myanmar's deadliest road crashes this year, on a route with repeated fatal accidents.",
+   "source": "AP",
+   "url": "https://apnews.com/article/myanmar-bus-crash-0d2dd80892b9ab7737399fc9092134e4",
+   "tags": [
+    "myanmar",
+    "bus-crash"
+   ],
+   "added_at": "2026-11-30T05:35:36-05:00",
+   "notes": "Verified against full AP copy at WRAL."
+  },
+  {
+   "id": "2026-11-29-iran-intelligence-ministry-overhaul",
+   "section": "news",
+   "topic": "agency",
+   "region": "World",
+   "world_region": "mideast",
+   "impact": 2,
+   "thread": "iran-war",
+   "time": "2026-11-29T09:00:00-05:00",
+   "time_known": false,
+   "text": "Iran's intelligence ministry is being overhauled on the supreme leader's orders, and parliament voted Sunday to let non-clerics run it for the first time since 1983.",
+   "detail": "Parliament speaker Mohammad Bagher Ghalibaf said Supreme Leader Mojtaba Khamenei ordered the shake-up after security failures. Lawmakers approved the bill's outline; it lets the minister be a non-cleric with a master's degree, intelligence expertise and at least 10 years of senior management experience, instead of requiring advanced Islamic legal training. The bill still needs Guardian Council approval. The post has had only an acting minister since Esmail Khatib was killed in an Israeli strike on March 18.",
+   "why": "The change follows deep Israeli intelligence penetration of Iran exposed during the war.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/irans-supreme-leader-orders-intelligence-ministry-overhaul-2026-11-29/",
+   "tags": [
+    "iran",
+    "intelligence",
+    "khamenei"
+   ],
+   "added_at": "2026-11-30T05:35:36-05:00",
+   "notes": "Missed Nov 29; Reuters 401, verified via full agency copy at Times of Israel."
+  },
+  {
+   "id": "2026-11-29-cortez-colorado-mcdonalds-shooting",
+   "section": "news",
+   "topic": "security",
+   "region": "US",
+   "impact": 2,
+   "time": "2026-11-29T03:00:00-05:00",
+   "time_known": true,
+   "text": "Three young adults were shot dead at a McDonald's in Cortez, Colo., early Sunday; the 24-year-old suspect was later found dead, police said.",
+   "detail": "The shooting happened about 1 a.m. local time at the restaurant on East Main Street. Police named the dead as John Haselroth, 18, Esperanza Martinez, 20, and Dakota Townsend, 18; a fourth victim was treated and released. The suspect, Isaiah Cordova, was found dead in a remote part of Montezuma County after a multi-agency search. No motive was given; the investigation continues.",
+   "why": "It is the latest mass shooting at a public business.",
+   "source": "Cortez Police Department",
+   "url": "https://crimewatch.net/us/co/montezuma/cortez-pd/178700/cases/law-enforcement-investigates-fatal-shooting-cortez-co",
+   "tags": [
+    "shooting",
+    "colorado"
+   ],
+   "added_at": "2026-11-30T05:35:36-05:00"
   }
  ]
 }

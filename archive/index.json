@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-11-30-morning",
+   "date": "2026-11-30",
+   "edition": "morning",
+   "count": 8,
+   "lead": "Spain's Prime Minister Pedro Sánchez conceded defeat after the People's Party and far-right Vox won a clear majority in Sunday's election, ending his eight years in power."
+  },
+  {
    "key": "2026-11-29-evening",
    "date": "2026-11-29",
    "edition": "evening",
@@ -848,5 +855,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-11-29T16:31:03-05:00"
+ "updated": "2026-11-30T05:35:43-05:00"
 }

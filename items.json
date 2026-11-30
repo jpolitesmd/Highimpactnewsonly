@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:35:36-05:00",
+ "updated": "2026-11-30T16:50:00-05:00",
  "items": [
   {
    "id": "2026-11-29-spain-election-pp-vox-majority",
@@ -19619,6 +19619,268 @@
     "colorado"
    ],
    "added_at": "2026-11-30T05:35:36-05:00"
+  },
+  {
+   "id": "2026-11-30-us-china-business-advisory",
+   "section": "news",
+   "topic": "trade",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-11-30T15:00:00-05:00",
+   "time_known": false,
+   "text": "A new U.S. business advisory warns American companies that six recent Chinese decrees could punish them in China for following U.S. law.",
+   "detail": "The State Department, the Department of Homeland Security and the U.S. Trade Representative issued the joint China Business Advisory Monday. It says the decrees could subject Chinese assets of foreign firms to seizure for complying with foreign sanctions and export controls, block companies from moving supply chains out of China, penalize firms for actions Beijing deems discriminatory toward its outbound investment, impose entry and exit bans over alleged export-control or technology-transfer violations, and weaken intellectual-property protection for chip designs. \"All U.S. companies with business-related interests in China should be concerned,\" the notice says. A senior State Department official said the timing was not tied to the Nvidia controversy or to President Trump's planned mid-December G20 meeting with Xi Jinping in Miami.",
+   "why": "It tells thousands of U.S. companies that doing business in China now carries legal risks for their property and their staff.",
+   "source": "U.S. State Department",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/china-business-advisory-recent-china-state-council-decrees-represent-heightened-risks-for-american-businesses-operating-in-or-doing-business-with-the-peoples-republic-of-china",
+   "thread": "trade-tariffs",
+   "tags": [
+    "china",
+    "business",
+    "advisory",
+    "export-controls"
+   ],
+   "pin": "2026-11-30 evening",
+   "pin_order": 1,
+   "notes": "state.gov returned server errors at scan time; facts verified against AP (Matthew Lee) and Reuters copies.",
+   "added_at": "2026-11-30T16:50:00-05:00"
+  },
+  {
+   "id": "2026-11-30-southern-california-flood-high-risk",
+   "section": "news",
+   "topic": "weather",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-11-30T14:29:00-05:00",
+   "time_known": true,
+   "text": "Southern California is under a rare Level 4 of 4 flash-flood risk for Tuesday, with evacuation warnings in fire burn areas and Los Angeles under a local emergency.",
+   "detail": "The National Weather Service's Weather Prediction Center put the Los Angeles Basin and the San Bernardino Mountains under a \"high risk\" of excessive rainfall from 4 a.m. Tuesday to 4 a.m. Wednesday Pacific time, warning of widespread, life-threatening flash flooding; the category is used on fewer than 4% of days. NWS Los Angeles issued a flood watch for Los Angeles, Ventura and Santa Barbara counties, with 2 to 6 inches possible in the valleys and up to 10 or more in the mountains, plus gusts to 60 mph. Los Angeles and the county ordered some high-risk homes evacuated and issued evacuation warnings from 6 p.m. Monday to 8 a.m. Wednesday for the Palisades, Eaton, Sunset, Hurst, Franklin and other burn scars because of debris-flow risk. Mayor Karen Bass signed a local emergency declaration and urged residents to stay off the roads Tuesday. Orange County, the Inland Empire and San Diego are at Level 3.",
+   "why": "Millions of people in the Los Angeles area face a dangerous flood threat, especially near last year's burn scars.",
+   "source": "NOAA Weather Prediction Center",
+   "url": "https://www.wpc.ncep.noaa.gov/qpf/excessive_rainfall_outlook_ero.php",
+   "tags": [
+    "flooding",
+    "california",
+    "los-angeles",
+    "storm"
+   ],
+   "added_at": "2026-11-30T16:50:00-05:00"
+  },
+  {
+   "id": "2026-11-30-netanyahu-held-off-iran-strike",
+   "section": "news",
+   "topic": "war",
+   "region": "World",
+   "world_region": "mideast",
+   "impact": 3,
+   "time": "2026-11-30T09:24:00-05:00",
+   "time_known": true,
+   "text": "Israel's Prime Minister Benjamin Netanyahu held off on a new strike on Iran this week after the Trump administration discouraged it, officials told the AP.",
+   "detail": "Officials from two Middle Eastern countries said Netanyahu sought U.S. permission and, when he said Israel would strike alone, asked for U.S. help defending against a counterattack, which met resistance in the administration. A regional security official said Israel was \"a step away\" from striking. A person familiar with the matter said U.S. officials have pressed Netanyahu not to strike before a new Israeli government is formed; Trump told Axios Sunday, \"You have to find out who the (Israeli) government is before you go on a strike against Iran.\" Netanyahu's office and the White House did not immediately comment. Netanyahu's coalition lost its majority in October's election, and his unity talks with rival Gadi Eisenkot ended Sunday without a deal.",
+   "why": "A new Israeli strike could restart full-scale war with Iran and push energy prices up again.",
+   "source": "AP",
+   "url": "https://apnews.com/28df857a8d51388d7fc00c06fbdd1bd7",
+   "thread": "iran-war",
+   "tags": [
+    "israel",
+    "iran",
+    "netanyahu",
+    "trump"
+   ],
+   "notes": "AP report based on anonymous regional officials; verified via full AP copy (Seattle Times).",
+   "added_at": "2026-11-30T16:50:00-05:00"
+  },
+  {
+   "id": "2026-11-30-sarkozy-loses-libya-appeal",
+   "section": "news",
+   "topic": "court",
+   "region": "World",
+   "world_region": "europe",
+   "impact": 3,
+   "time": "2026-11-30T08:00:00-05:00",
+   "time_known": false,
+   "text": "Former French President Nicolas Sarkozy lost his appeal of his conviction for seeking Libyan money for his 2007 campaign; his five-year prison sentence stands.",
+   "detail": "The Paris Court of Appeal upheld Sarkozy's criminal-conspiracy conviction Monday, saying he played a \"decisive role\" in seeking funding from Muammar Gaddafi in exchange for help restoring the Libyan leader's image. It kept the five-year sentence and a 100,000-euro fine, added a five-year loss of voting rights and a five-year ban on holding office, but did not send him back to prison immediately. Prosecutors had sought seven years. Sarkozy, 71, served 20 days in La Santé prison last year, the first former French president jailed, and will appeal to France's top court. Former interior minister Brice Hortefeux's sentence was upheld; aide Claude Guéant's was cut to five years.",
+   "why": "A second court has now found a former French president guilty of taking a foreign dictator's money.",
+   "source": "AP",
+   "url": "https://apnews.com/article/sarkozy-prison-verdict-trial-president-0560104971826bbd05787f2cae492209",
+   "tags": [
+    "france",
+    "sarkozy",
+    "libya",
+    "court"
+   ],
+   "notes": "AP page blocked fetching; verified via Al Jazeera (AFP/Reuters) and France 24.",
+   "added_at": "2026-11-30T16:50:00-05:00"
+  },
+  {
+   "id": "2026-11-30-anthropic-delays-next-model",
+   "section": "tech",
+   "topic": "tech",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-11-30T09:00:00-05:00",
+   "time_known": false,
+   "text": "Anthropic's next AI model is delayed at least six weeks, to January, so the company can tighten security and safety, CEO Dario Amodei said.",
+   "detail": "In a blog post Monday, Amodei said the pretraining delay was proactive, not a response to a specific incident: it gives Anthropic time to fix newly found security problems in its internal systems, replace outside software with its own code and build \"highly restricted\" computing clusters meant to make model weights harder to steal. Dozens of technical staff have moved from pretraining to safety and security work and more than 100 more are moving now; if the goals are not met by January the model will slip further. Anthropic will also try a 14-day waiting period after training before using a new model for research to improve future models, and Amodei urged laws requiring a 60- to 90-day pause. Anthropic's shares rose about 11% Monday, AP said.",
+   "why": "One of the leading AI labs is slowing its own frontier work and asking Congress to require pauses for everyone.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+   "tags": [
+    "ai",
+    "anthropic",
+    "safety"
+   ],
+   "notes": "Reuters blocked fetching; details verified via Ars Technica and TechCrunch.",
+   "added_at": "2026-11-30T16:50:00-05:00"
+  },
+  {
+   "id": "2026-11-30-sweden-kristersson-second-term",
+   "section": "news",
+   "topic": "ballot",
+   "region": "World",
+   "world_region": "europe",
+   "impact": 3,
+   "time": "2026-11-30T08:20:00-05:00",
+   "time_known": true,
+   "text": "Sweden's parliament gave Prime Minister Ulf Kristersson a second term Monday, ending more than two months of talks after the September election.",
+   "detail": "The Riksdag approved the Speaker's nomination with 127 yes votes, 158 no and 63 abstentions; under Swedish rules a nominee fails only if a majority of 175 votes against. The Moderates, Christian Democrats, Liberals and 16 Centre Party members voted yes, the far-right Sweden Democrats abstained, and the Social Democrats, Left and Greens voted no. Kristersson must now name his ministers; the new government takes office at a Council of State with the King. His minority government will likely need the Sweden Democrats' support to pass laws, AP reported.",
+   "why": "It settles who governs a NATO member after weeks of uncertainty.",
+   "source": "Sveriges riksdag",
+   "url": "https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/",
+   "tags": [
+    "sweden",
+    "election",
+    "kristersson"
+   ],
+   "added_at": "2026-11-30T16:50:00-05:00"
+  },
+  {
+   "id": "2026-11-30-duterte-icc-trial-opens",
+   "section": "news",
+   "topic": "court",
+   "region": "World",
+   "world_region": "asia",
+   "impact": 3,
+   "time": "2026-11-30T04:00:00-05:00",
+   "time_known": false,
+   "text": "Former Philippine President Rodrigo Duterte pleaded not guilty as his crimes-against-humanity trial over drug-war killings opened at the International Criminal Court.",
+   "detail": "Duterte, 81, is the first former Asian leader to stand trial at the ICC in The Hague. He faces three counts of co-perpetrating murder in his anti-drug crackdown as mayor of Davao and as president; prosecutors selected 84 killings to show what they call a \"widespread and systematic attack\" that killed at least thousands, and said he led a \"slaughter of civilians.\" The defense says the killings do not amount to crimes against humanity and that Duterte's memory is impaired. The trial, with up to 100 prosecution witnesses, is expected to last months or years.",
+   "why": "It is the highest-profile trial in the court's history, at a time when the U.S. is sanctioning the ICC.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/ex-philippine-leader-duterte-faces-icc-murder-trial-2026-11-30/",
+   "tags": [
+    "philippines",
+    "duterte",
+    "icc"
+   ],
+   "notes": "Reuters blocked fetching; verified via France 24 (AFP) and USA Today (Reuters copy).",
+   "added_at": "2026-11-30T16:50:00-05:00"
+  },
+  {
+   "id": "2026-11-30-india-satna-bus-crash-26-dead",
+   "section": "news",
+   "topic": "disaster",
+   "region": "World",
+   "world_region": "asia",
+   "impact": 3,
+   "time": "2026-11-30T03:00:00-05:00",
+   "time_known": false,
+   "text": "A gravel-laden dump truck collided with and overturned onto a passenger bus in central India's Madhya Pradesh state Monday, killing at least 26 people, police said.",
+   "detail": "The crash happened near the Kachnar turn on National Highway 39 in the Nagod area of Satna district. The bus was carrying about 40 passengers; 12 were injured, and two police officers were among the dead, Indian media reported. The cause was not immediately known. Prime Minister Narendra Modi and the state's chief minister announced payments to victims' families.",
+   "why": "It is one of India's deadliest road crashes this year.",
+   "source": "Xinhua",
+   "url": "https://english.news.cn/20261130/4d19a88ef79b423cac86c23111931ebb/c.html",
+   "tags": [
+    "india",
+    "crash"
+   ],
+   "added_at": "2026-11-30T16:50:00-05:00"
+  },
+  {
+   "id": "2026-11-30-wall-street-ends-losing-november",
+   "section": "money",
+   "money_beat": "markets",
+   "topic": "markets",
+   "region": "US",
+   "impact": 2,
+   "time": "2026-11-30T16:00:00-05:00",
+   "time_known": true,
+   "text": "U.S. stocks rose Monday but still ended November with losses, after a month in which all three major indexes fell into a correction before rebounding.",
+   "detail": "The S&P 500 gained 0.65% to 7,344.73, the Nasdaq rose 1.45% to 24,479.21 and the Dow added 0.1% to 50,823.73. For November the Nasdaq fell about 3.8%, the S&P 500 3.1% and the Dow 1.8%; it was the S&P 500's third straight monthly loss. The S&P 500 is about 6% below its October record after falling more than 11% to its Nov. 20 low. Micron, Seagate and Western Digital led AI-related gains; Brent crude fell 0.9% to about $91. Traders expect the Fed to resume raising rates at its Dec. 8-9 meeting.",
+   "why": "November's swings hit retirement accounts across the country ahead of a likely Fed rate hike.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/transactional/ai-trades-wild-november-ride-batters-nasdaq-2026-11-30/",
+   "tags": [
+    "stocks",
+    "markets"
+   ],
+   "notes": "Closing figures per CNBC and AP (Stan Choe); Reuters blocked fetching.",
+   "added_at": "2026-11-30T16:50:00-05:00"
+  },
+  {
+   "id": "2026-11-30-iraq-weighs-opec-suspension",
+   "section": "money",
+   "money_beat": "prices",
+   "topic": "energy",
+   "region": "World",
+   "world_region": "mideast",
+   "impact": 2,
+   "time": "2026-11-30T10:00:00-05:00",
+   "time_known": false,
+   "text": "Iraq is weighing suspending or ending its OPEC membership after a clash with Saudi Arabia over its production quota, sources told Reuters; Iraq's oil ministry denied it.",
+   "detail": "Three people told Reuters that Baghdad, OPEC's second-largest producer, leans toward suspension after Saudi officials rejected its request for a higher ceiling. Iraq's deputy prime minister for energy said Iraq is seeking a quota of 5.9 million barrels a day, against a current 4.431 million and a preliminary capacity assessment of 4.9 million. Hours later the oil ministry said reports of a dispute or a move to suspend or leave \"do not reflect the reality,\" called its position \"purely technical\" and said it faces no outside pressure. OPEC+ left first-quarter 2027 targets unchanged Sunday. The UAE left OPEC earlier this year.",
+   "why": "Another big producer leaving would weaken OPEC's grip on oil prices.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/",
+   "tags": [
+    "oil",
+    "opec",
+    "iraq"
+   ],
+   "notes": "Verified via Reuters copy on Zawya; ministry denial via Kurdistan24.",
+   "added_at": "2026-11-30T16:50:00-05:00"
+  },
+  {
+   "id": "2026-11-30-mexico-chiapas-quake-6-8",
+   "section": "news",
+   "topic": "disaster",
+   "region": "World",
+   "world_region": "americas",
+   "impact": 2,
+   "time": "2026-11-30T08:36:00-05:00",
+   "time_known": true,
+   "text": "A magnitude 6.8 earthquake struck southern Mexico Monday morning, setting off alarms in Mexico City, but President Claudia Sheinbaum said there were no deaths or major damage.",
+   "detail": "Mexico's National Seismological Service placed the epicenter near Arriaga, Chiapas, on the Isthmus of Tehuantepec. State oil company Pemex halted some refinery units as a precaution. There was no tsunami threat. The quake followed strong weekend earthquakes off Alaska and in California.",
+   "why": "It shook a wide area of southern Mexico, including the capital's alarm system.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/environment/magnitude-68-quake-hits-southern-mexico-triggering-seismic-alarm-capital-2026-11-30/",
+   "tags": [
+    "earthquake",
+    "mexico"
+   ],
+   "added_at": "2026-11-30T16:50:00-05:00"
+  },
+  {
+   "id": "2026-11-30-india-delimitation-womens-quota-bills",
+   "section": "news",
+   "topic": "ballot",
+   "region": "World",
+   "world_region": "asia",
+   "impact": 2,
+   "time": "2026-11-30T02:30:00-05:00",
+   "time_known": false,
+   "text": "India's government reintroduced bills to expand parliament by 50% and reserve a third of seats for women, with a vote set for Tuesday.",
+   "detail": "Law Minister Arjun Ram Meghwal introduced the Constitution (132nd Amendment) Bill, a new delimitation bill and a union-territories bill in the Lok Sabha Monday after withdrawing versions defeated in April. The lower house would grow to as many as 850 seats from 543 and state assemblies would be capped at 650, using the 2011 census, with each state's share frozen until 2051. Women's reservation would be delinked from the next census and last 15 years. The constitutional amendment needs a two-thirds majority; the vote is set for 4 p.m. India time Tuesday (5:30 a.m. ET).",
+   "why": "It would redraw the world's largest democracy's parliament before the 2029 election.",
+   "source": "The Tribune (India)",
+   "url": "https://www.tribuneindia.com/news/india/delimitation-and-womens-quota-bills-introduced-in-lok-sabha-what-do-they-propose/",
+   "tags": [
+    "india",
+    "parliament",
+    "women"
+   ],
+   "added_at": "2026-11-30T16:50:00-05:00"
   }
  ]
 }

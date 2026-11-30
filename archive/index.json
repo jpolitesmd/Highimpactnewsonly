@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-11-30-evening",
+   "date": "2026-11-30",
+   "edition": "evening",
+   "count": 8,
+   "lead": "A new U.S. business advisory warns American companies that six recent Chinese decrees could punish them in China for following U.S. law."
+  },
+  {
    "key": "2026-11-30-morning",
    "date": "2026-11-30",
    "edition": "morning",
@@ -855,5 +862,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-11-30T05:35:43-05:00"
+ "updated": "2026-11-30T16:32:22-05:00"
 }

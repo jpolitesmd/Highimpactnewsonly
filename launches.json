@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T05:35:36-05:00",
+  "updated": "2026-11-30T16:50:00-05:00",
   "block": {
     "start": "2026-11-23",
     "end": "2026-12-06",
@@ -7,6 +7,16 @@
   },
   "source": "SpaceX launch schedule (spacex.com/launches) and SpaceX mission pages; NASA launch schedule",
   "launches": [
+    {
+      "date": "2026-12-02",
+      "sort": "15:30",
+      "time": "3:30–6:30 p.m. window",
+      "rocket": "Falcon 9",
+      "mission": "NROL-132",
+      "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
+      "url": "https://www.spacex.com/launches/nrol132",
+      "note": "Backup: Thu., Dec. 3, 3:16 p.m."
+    },
     {
       "date": "2026-12-04",
       "sort": "07:55",

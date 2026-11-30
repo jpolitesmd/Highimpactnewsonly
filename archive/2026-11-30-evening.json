@@ -1,0 +1,150 @@
+{
+ "date": "2026-11-30",
+ "edition": "evening",
+ "subject": "Monday, Nov 30 - Evening edition",
+ "published": "2026-11-30T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-11-30-us-china-business-advisory",
+   "section": "news",
+   "text": "A new U.S. business advisory warns American companies that six recent Chinese decrees could punish them in China for following U.S. law.",
+   "detail": "The State Department, the Department of Homeland Security and the U.S. Trade Representative issued the joint China Business Advisory Monday. It says the decrees could subject Chinese assets of foreign firms to seizure for complying with foreign sanctions and export controls, block companies from moving supply chains out of China, penalize firms for actions Beijing deems discriminatory toward its outbound investment, impose entry and exit bans over alleged export-control or technology-transfer violations, and weaken intellectual-property protection for chip designs. \"All U.S. companies with business-related interests in China should be concerned,\" the notice says. A senior State Department official said the timing was not tied to the Nvidia controversy or to President Trump's planned mid-December G20 meeting with Xi Jinping in Miami.",
+   "why": "It tells thousands of U.S. companies that doing business in China now carries legal risks for their property and their staff.",
+   "impact": 3,
+   "topic": "trade",
+   "region": "US",
+   "time": "2026-11-30T15:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. State Department",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/china-business-advisory-recent-china-state-council-decrees-represent-heightened-risks-for-american-businesses-operating-in-or-doing-business-with-the-peoples-republic-of-china"
+  },
+  {
+   "id": "2026-11-30-southern-california-flood-high-risk",
+   "section": "news",
+   "text": "Southern California is under a rare Level 4 of 4 flash-flood risk for Tuesday, with evacuation warnings in fire burn areas and Los Angeles under a local emergency.",
+   "detail": "The National Weather Service's Weather Prediction Center put the Los Angeles Basin and the San Bernardino Mountains under a \"high risk\" of excessive rainfall from 4 a.m. Tuesday to 4 a.m. Wednesday Pacific time, warning of widespread, life-threatening flash flooding; the category is used on fewer than 4% of days. NWS Los Angeles issued a flood watch for Los Angeles, Ventura and Santa Barbara counties, with 2 to 6 inches possible in the valleys and up to 10 or more in the mountains, plus gusts to 60 mph. Los Angeles and the county ordered some high-risk homes evacuated and issued evacuation warnings from 6 p.m. Monday to 8 a.m. Wednesday for the Palisades, Eaton, Sunset, Hurst, Franklin and other burn scars because of debris-flow risk. Mayor Karen Bass signed a local emergency declaration and urged residents to stay off the roads Tuesday. Orange County, the Inland Empire and San Diego are at Level 3.",
+   "why": "Millions of people in the Los Angeles area face a dangerous flood threat, especially near last year's burn scars.",
+   "impact": 3,
+   "topic": "weather",
+   "region": "US",
+   "time": "2026-11-30T14:29:00-05:00",
+   "time_known": true,
+   "source": "NOAA Weather Prediction Center",
+   "url": "https://www.wpc.ncep.noaa.gov/qpf/excessive_rainfall_outlook_ero.php"
+  },
+  {
+   "id": "2026-11-30-netanyahu-held-off-iran-strike",
+   "section": "news",
+   "text": "Israel's Prime Minister Benjamin Netanyahu held off on a new strike on Iran this week after the Trump administration discouraged it, officials told the AP.",
+   "detail": "Officials from two Middle Eastern countries said Netanyahu sought U.S. permission and, when he said Israel would strike alone, asked for U.S. help defending against a counterattack, which met resistance in the administration. A regional security official said Israel was \"a step away\" from striking. A person familiar with the matter said U.S. officials have pressed Netanyahu not to strike before a new Israeli government is formed; Trump told Axios Sunday, \"You have to find out who the (Israeli) government is before you go on a strike against Iran.\" Netanyahu's office and the White House did not immediately comment. Netanyahu's coalition lost its majority in October's election, and his unity talks with rival Gadi Eisenkot ended Sunday without a deal.",
+   "why": "A new Israeli strike could restart full-scale war with Iran and push energy prices up again.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-11-30T09:24:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/28df857a8d51388d7fc00c06fbdd1bd7"
+  },
+  {
+   "id": "2026-11-30-anthropic-delays-next-model",
+   "section": "tech",
+   "text": "Anthropic's next AI model is delayed at least six weeks, to January, so the company can tighten security and safety, CEO Dario Amodei said.",
+   "detail": "In a blog post Monday, Amodei said the pretraining delay was proactive, not a response to a specific incident: it gives Anthropic time to fix newly found security problems in its internal systems, replace outside software with its own code and build \"highly restricted\" computing clusters meant to make model weights harder to steal. Dozens of technical staff have moved from pretraining to safety and security work and more than 100 more are moving now; if the goals are not met by January the model will slip further. Anthropic will also try a 14-day waiting period after training before using a new model for research to improve future models, and Amodei urged laws requiring a 60- to 90-day pause. Anthropic's shares rose about 11% Monday, AP said.",
+   "why": "One of the leading AI labs is slowing its own frontier work and asking Congress to require pauses for everyone.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-11-30T09:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
+  },
+  {
+   "id": "2026-11-30-sweden-kristersson-second-term",
+   "section": "news",
+   "text": "Sweden's parliament gave Prime Minister Ulf Kristersson a second term Monday, ending more than two months of talks after the September election.",
+   "detail": "The Riksdag approved the Speaker's nomination with 127 yes votes, 158 no and 63 abstentions; under Swedish rules a nominee fails only if a majority of 175 votes against. The Moderates, Christian Democrats, Liberals and 16 Centre Party members voted yes, the far-right Sweden Democrats abstained, and the Social Democrats, Left and Greens voted no. Kristersson must now name his ministers; the new government takes office at a Council of State with the King. His minority government will likely need the Sweden Democrats' support to pass laws, AP reported.",
+   "why": "It settles who governs a NATO member after weeks of uncertainty.",
+   "impact": 3,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-11-30T08:20:00-05:00",
+   "time_known": true,
+   "source": "Sveriges riksdag",
+   "url": "https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/"
+  },
+  {
+   "id": "2026-11-30-sarkozy-loses-libya-appeal",
+   "section": "news",
+   "text": "Former French President Nicolas Sarkozy lost his appeal of his conviction for seeking Libyan money for his 2007 campaign; his five-year prison sentence stands.",
+   "detail": "The Paris Court of Appeal upheld Sarkozy's criminal-conspiracy conviction Monday, saying he played a \"decisive role\" in seeking funding from Muammar Gaddafi in exchange for help restoring the Libyan leader's image. It kept the five-year sentence and a 100,000-euro fine, added a five-year loss of voting rights and a five-year ban on holding office, but did not send him back to prison immediately. Prosecutors had sought seven years. Sarkozy, 71, served 20 days in La Santé prison last year, the first former French president jailed, and will appeal to France's top court. Former interior minister Brice Hortefeux's sentence was upheld; aide Claude Guéant's was cut to five years.",
+   "why": "A second court has now found a former French president guilty of taking a foreign dictator's money.",
+   "impact": 3,
+   "topic": "court",
+   "region": "World",
+   "time": "2026-11-30T08:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/sarkozy-prison-verdict-trial-president-0560104971826bbd05787f2cae492209"
+  },
+  {
+   "id": "2026-11-30-wall-street-ends-losing-november",
+   "section": "money",
+   "text": "U.S. stocks rose Monday but still ended November with losses, after a month in which all three major indexes fell into a correction before rebounding.",
+   "detail": "The S&P 500 gained 0.65% to 7,344.73, the Nasdaq rose 1.45% to 24,479.21 and the Dow added 0.1% to 50,823.73. For November the Nasdaq fell about 3.8%, the S&P 500 3.1% and the Dow 1.8%; it was the S&P 500's third straight monthly loss. The S&P 500 is about 6% below its October record after falling more than 11% to its Nov. 20 low. Micron, Seagate and Western Digital led AI-related gains; Brent crude fell 0.9% to about $91. Traders expect the Fed to resume raising rates at its Dec. 8-9 meeting.",
+   "why": "November's swings hit retirement accounts across the country ahead of a likely Fed rate hike.",
+   "impact": 2,
+   "topic": "markets",
+   "region": "US",
+   "time": "2026-11-30T16:00:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/transactional/ai-trades-wild-november-ride-batters-nasdaq-2026-11-30/"
+  },
+  {
+   "id": "2026-11-30-iraq-weighs-opec-suspension",
+   "section": "money",
+   "text": "Iraq is weighing suspending or ending its OPEC membership after a clash with Saudi Arabia over its production quota, sources told Reuters; Iraq's oil ministry denied it.",
+   "detail": "Three people told Reuters that Baghdad, OPEC's second-largest producer, leans toward suspension after Saudi officials rejected its request for a higher ceiling. Iraq's deputy prime minister for energy said Iraq is seeking a quota of 5.9 million barrels a day, against a current 4.431 million and a preliminary capacity assessment of 4.9 million. Hours later the oil ministry said reports of a dispute or a move to suspend or leave \"do not reflect the reality,\" called its position \"purely technical\" and said it faces no outside pressure. OPEC+ left first-quarter 2027 targets unchanged Sunday. The UAE left OPEC earlier this year.",
+   "why": "Another big producer leaving would weaken OPEC's grip on oil prices.",
+   "impact": 2,
+   "topic": "energy",
+   "region": "World",
+   "time": "2026-11-30T10:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 8
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-01",
+   "when": "December",
+   "branch": "judicial",
+   "text": "Supreme Court hears the challenge to third-country deportations (date to be set).",
+   "detail": "Deportations can continue in the meantime; a decision is expected by summer 2027."
+  },
+  {
+   "date": "2026-12-01",
+   "when": "Secret ballot",
+   "text": "Senate Democrats vote on their leader for the new majority: Chuck Schumer vs. Chris Van Hollen.",
+   "detail": "Leadership election date per the Washington Post and Los Angeles Times; Schumer says he has the votes.",
+   "buzz": true
+  },
+  {
+   "date": "2026-12-01",
+   "when": "Closed-door",
+   "text": "Nvidia CEO Jensen Huang sits for transcribed interviews with three House committees; Senate Banking public hearing follows Thursday.",
+   "detail": "House Foreign Affairs, Intelligence and China Select committees; Nvidia general counsel Tim Teter appears Wednesday (AP, CBS)."
+  }
+ ]
+}

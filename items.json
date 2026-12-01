@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:50:00-05:00",
+ "updated": "2026-12-01T05:35:00-05:00",
  "items": [
   {
    "id": "2026-11-29-spain-election-pp-vox-majority",
@@ -19881,6 +19881,185 @@
     "women"
    ],
    "added_at": "2026-11-30T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-01-socal-storm-evacuations",
+   "section": "news",
+   "topic": "weather",
+   "region": "US",
+   "impact": 3,
+   "pin": "2026-12-01 morning",
+   "pin_order": 1,
+   "time": "2026-12-01T05:00:00-05:00",
+   "time_known": false,
+   "text": "Southern California's rare Level 4 flash-flood storm has arrived, with heavy rain falling and nearly 500 Los Angeles-area homes under evacuation orders.",
+   "detail": "The National Weather Service's top-level \"high risk\" of flooding rain covers Los Angeles, Ventura, southern Santa Barbara, southwestern San Bernardino and northern Orange counties, an area home to about 13.2 million people, for 24 hours from 4 a.m. PT Tuesday. Forecasters expect 2 to 5 inches of rain along the coast and 5 to 10 inches in the mountains, with rates above an inch an hour, and warn of possibly catastrophic flash floods and debris flows, especially in wildfire burn scars. Los Angeles Mayor Karen Bass signed a local emergency declaration and urged residents to work from home. Evacuation orders cover nearly 500 homes in the city and county, mostly near burn areas, the Office of Emergency Management said. A lower Level 3 risk extends to San Diego.",
+   "why": "Storms this strong hit Los Angeles only once or twice a decade, and the heaviest rain falls during Tuesday's commute.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/environment/southern-california-braces-widespread-flooding-cyclonic-storm-2026-12-01/",
+   "tags": [
+    "california",
+    "flooding",
+    "storm",
+    "los-angeles"
+   ],
+   "notes": "Rain amounts and risk area from NWS Weather Prediction Center discussion 3:34 a.m. ET Dec 1; ~500 homes under evacuation orders per LA Office of Emergency Management to CNN.",
+   "added_at": "2026-12-01T05:35:00-05:00"
+  },
+  {
+   "id": "2026-11-30-dea-telemedicine-special-registration-rule",
+   "section": "health",
+   "health_beat": "drugs",
+   "topic": "health",
+   "region": "US",
+   "impact": 4,
+   "time": "2026-11-30T16:15:00-05:00",
+   "time_known": true,
+   "text": "Telehealth prescribing of controlled drugs like Adderall will require a new DEA \"special registration\" under a final rule taking effect Jan. 1, 2027.",
+   "detail": "The Drug Enforcement Administration's final rule, posted for public inspection Monday and set for publication Wednesday, creates two registrations for clinicians who prescribe to patients they have never examined in person: one for schedule III-V drugs and an \"advanced\" one for specialists such as psychiatrists, hospice doctors and oncologists that also covers schedule II drugs. Prescribers also need a DEA-issued registration for each state where patients are treated and must check prescription-monitoring databases in the patient's and prescriber's states. Pandemic-era flexibilities, extended through Dec. 31, 2026, give way to a transition period that lets clinicians keep prescribing by video through Aug. 15, 2027; those who apply by then can continue while their applications are pending. Some record and reporting requirements phase in from 2028. Clinicians who have seen a patient in person are not affected. DEA dropped a proposed registration for telemedicine platforms.",
+   "why": "It sets the long-term rules for millions of patients who get ADHD, anxiety, pain and addiction medicines through telehealth.",
+   "source": "Drug Enforcement Administration (Federal Register)",
+   "url": "https://www.federalregister.gov/public-inspection/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+   "tags": [
+    "dea",
+    "telehealth",
+    "controlled-substances",
+    "final-rule"
+   ],
+   "added_at": "2026-12-01T05:35:00-05:00"
+  },
+  {
+   "id": "2026-11-30-sara-brenner-acting-fda-commissioner",
+   "section": "health",
+   "health_beat": "policy",
+   "topic": "agency",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-11-30T19:00:00-05:00",
+   "time_known": false,
+   "text": "Sara Brenner will become acting FDA commissioner, Health Secretary Robert F. Kennedy Jr. said, replacing Kyle Diamantas, who is leaving the agency.",
+   "detail": "Brenner, a preventive-medicine physician, was acting commissioner from January to March 2025 and the FDA's principal deputy commissioner until this spring, when she became a senior counselor to Kennedy. Diamantas, a lawyer who has led the agency on an acting basis since May, submitted his resignation effective Dec. 4, STAT reported. Kennedy also named oncologist Jeff Vacirca as deputy commissioner for drugs starting early next year. The FDA has had no confirmed commissioner since Marty Makary resigned in May; President Trump withdrew Heidi Overton's nomination this month.",
+   "why": "The FDA gets its third leader this year as it decides on drugs, vaccines and food rules.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/sara-brenner-serve-acting-commissioner-fda-rfk-jr-says-2026-12-01/",
+   "tags": [
+    "fda",
+    "hhs",
+    "kennedy"
+   ],
+   "added_at": "2026-12-01T05:35:00-05:00"
+  },
+  {
+   "id": "2026-11-30-judge-pauses-nidal-hasan-execution",
+   "section": "news",
+   "topic": "court",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-11-30T18:00:00-05:00",
+   "time_known": false,
+   "text": "Nidal Hasan's firing-squad execution for the 2009 Fort Hood killings was paused by a federal judge; the Justice Department appealed.",
+   "detail": "U.S. District Judge Tony Mattivi in Kansas, a Trump appointee, ruled late Monday that Hasan may have time to file a habeas corpus petition, saying that \"without a stay the Army will execute him before any court can consider his claims.\" Hasan, a former Army psychiatrist who killed 13 people, was set to die Thursday in what would have been the U.S. military's first execution since 1961. His ACLU lawyers say the petition will take six months to prepare and will argue, among other things, that Trump and Defense Secretary Pete Hegseth acted with unlawful command influence. The Justice Department had called the request meritless and said delay harms victims' families.",
+   "why": "It halts what would have been the first U.S. military execution in 65 years.",
+   "source": "AP",
+   "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-443201f980dbeb3b5a81c2230861853b",
+   "tags": [
+    "death-penalty",
+    "military",
+    "fort-hood"
+   ],
+   "notes": "Verified against full AP copy on latimes.com.",
+   "added_at": "2026-12-01T05:35:00-05:00"
+  },
+  {
+   "id": "2026-12-01-un-israel-war-crimes-lebanon",
+   "section": "news",
+   "topic": "conflict",
+   "region": "World",
+   "world_region": "mideast",
+   "impact": 3,
+   "time": "2026-12-01T04:30:00-05:00",
+   "time_known": false,
+   "text": "Israel likely committed war crimes in Lebanon this year, some possibly crimes against humanity, the U.N. human rights office said; Israel's envoy rejected it.",
+   "detail": "The 188-page report covers March to June and draws on interviews with more than 350 people. It found reasonable grounds to believe Israel committed the war crimes of murder and forcible transfer, citing deliberate drone strikes on clearly marked paramedics and strikes on more than 100 locations in 10 minutes on April 8 that Lebanon says killed at least 370 people. It says some 200,000 people remain displaced from the south and recommends criminal investigations. U.N. rights chief Volker Türk called the findings \"extraordinarily distressing.\" Israel's ambassador in Geneva, Jonathan Peled, called the report \"nothing more than an Ode to Hezbollah\"; Israel says it targeted Hezbollah and acts within international law. A U.S.-brokered ceasefire took effect in June.",
+   "why": "It is the U.N.'s most serious finding yet on the Lebanon front of the Iran war and could feed future prosecutions.",
+   "source": "AP",
+   "url": "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c",
+   "tags": [
+    "israel",
+    "lebanon",
+    "united-nations",
+    "war-crimes"
+   ],
+   "notes": "AP page partially fetched; details verified against Reuters copy on CNN.",
+   "added_at": "2026-12-01T05:35:00-05:00"
+  },
+  {
+   "id": "2026-11-30-estonia-closes-russia-border",
+   "section": "news",
+   "topic": "security",
+   "region": "World",
+   "world_region": "europe",
+   "impact": 3,
+   "time": "2026-11-30T17:00:00-05:00",
+   "time_known": true,
+   "text": "Estonia's land border with Russia is now closed to all people and vehicles, after officials blamed Moscow for sabotage plots against Estonian defense companies.",
+   "detail": "Border guards shut the Narva, Koidula, Luhamaa and Saatse crossings at 7 p.m. local time Monday, and all land crossings are closed as of Dec. 1 until the government decides otherwise, with a review after six months. Estonia's internal security service blamed Russian intelligence for an August arson attack on a Tallinn company that builds military vehicles for Ukraine; an attempted attack on a drone maker in November led to the decision. Russia's foreign ministry called it an \"anti-Russian stunt,\" and Kremlin spokesman Dmitry Peskov denied any sabotage campaign. Finland closed its border with Russia in 2023.",
+   "why": "It cuts the main overland route between Russia and the European Union.",
+   "source": "Estonian Police and Border Guard Board",
+   "url": "https://www.politsei.ee/en/news/estonia-closed-land-border-crossing-points-with-russia-13981",
+   "tags": [
+    "estonia",
+    "russia",
+    "nato",
+    "sabotage"
+   ],
+   "notes": "Background and Russian response from AP (Burrows/Manenkov) via Express & Star copy.",
+   "added_at": "2026-12-01T05:35:00-05:00"
+  },
+  {
+   "id": "2026-11-30-sanchez-quits-socialist-leader",
+   "section": "news",
+   "topic": "ballot",
+   "region": "World",
+   "world_region": "europe",
+   "impact": 3,
+   "thread": "spain-government",
+   "time": "2026-11-30T06:00:00-05:00",
+   "time_known": false,
+   "text": "Spain's Pedro Sánchez resigned as Socialist Party leader after Sunday's election defeat and will not take his seat in parliament.",
+   "detail": "Sánchez announced the move Monday after a meeting of the party leadership, saying, \"As of today, I am just another rank-and-file member.\" He also steps down as head of the Socialist International. A caretaker team will run the party until an extraordinary congress after May's local elections. He remains acting prime minister until parliament picks a successor; People's Party leader Alberto Núñez Feijóo is expected to form a government with Vox. The Socialists won 116 seats.",
+   "why": "It ends the eight-year era of Europe's most prominent center-left leader.",
+   "source": "POLITICO Europe",
+   "url": "https://www.politico.eu/article/spain-sanchez-resigns-socialist-leader-after-election-defeat/",
+   "tags": [
+    "spain",
+    "sanchez",
+    "election"
+   ],
+   "added_at": "2026-12-01T05:35:00-05:00"
+  },
+  {
+   "id": "2026-12-01-russia-daytime-strike-kyiv",
+   "section": "news",
+   "topic": "war",
+   "region": "World",
+   "world_region": "europe",
+   "impact": 2,
+   "thread": "russia-ukraine",
+   "time": "2026-12-01T04:20:00-05:00",
+   "time_known": false,
+   "text": "Kyiv was hit by a rare daytime Russian missile and drone attack that killed at least four people, city officials said, after bridges were closed for three hours.",
+   "detail": "Strikes and debris hit residential buildings in the Obolonskyi district, where two people were killed, plus an unfinished apartment building next to a kindergarten in the Solomianskyi district and an educational building. Mayor Vitali Klitschko put the number injured at about 20. Ukraine's air force said Tu-160 bombers fired cruise missiles alongside ballistic missiles and drones; police closed all Dnipro River bridges from 9 a.m. local time. Earlier, a Russian strike on a Zaporizhzhia apartment building killed one man, regional officials said.",
+   "why": "Russia keeps hitting Ukraine's capital as cease-fire talks continue.",
+   "source": "RBC-Ukraine",
+   "url": "https://www.rbc.ua/rus/news/perekriti-mosti-palayut-budinki-i-avto-naslidki-1796118664.html",
+   "tags": [
+    "ukraine",
+    "russia",
+    "kyiv"
+   ],
+   "notes": "Toll still rising at publication; Zaporizhzhia death per Kyiv Post.",
+   "added_at": "2026-12-01T05:35:00-05:00"
   }
  ]
 }

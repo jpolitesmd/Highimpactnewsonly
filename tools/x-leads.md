@@ -1,40 +1,46 @@
 # X big-story leads
 
-Scan: Tuesday, Dec. 1, 2026, about 4:30 a.m. EST (pre-morning scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's news feed and post counts since about 4 a.m. EST Nov. 30.
+Scan: Tuesday, Dec. 1, 2026, about 12:30 p.m. EST (midday scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's news feed and post counts since about noon EST Nov. 30.
 
-Already in items.json (not repeated as new leads): everything through the Nov. 30 evening edition, including the Aleutian M7.4 quake, CENTCOM's destruction of an Iranian mine-laying sea drone, the Southern California Level 4 flash-flood risk and the China Business Advisory.
+Already in items.json (not repeated as new leads): everything through the Dec. 1 morning edition, including Sara Brenner as acting FDA commissioner, the daytime Kyiv attack (four dead), the Southern California flash-flood storm, the DEA telehealth rule, the Hasan execution pause and the 22-state HUD mixed-status lawsuit.
 
 ## New this scan
 
-- **New (Health/Government): Sara Brenner, the FDA's principal deputy commissioner, becomes acting FDA commissioner, HHS Secretary Kennedy said, replacing Kyle Diamantas, who resigned.** Confirmed fact: Reuters, Dec. 1 (https://www.reuters.com/business/healthcare-pharmaceuticals/sara-brenner-serve-acting-commissioner-fda-rfk-jr-says-2026-12-01/ ); STAT (https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/ ). X summaries say effective Dec. 4; confirm the date and Diamantas's reason in an HHS or FDA release (hhs.gov, fda.gov) before writing. Suggested section: Health. Trending: moderate (about 1,400 posts; on X's news feed). Seen 4:30 a.m. EST.
+- **New (World/War): Iran says three tankers hit naval mines near the Strait of Hormuz, north of Oman's Khasab; reports also describe a tug hit.** Confirmed fact: Reuters, Dec. 1, attributes the claim to Iran (https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/ ). Before writing, look for a UKMTO advisory (ukmto.org) or JMIC note, and a CENTCOM response; until then frame it as Iran's claim. Suggested section: World. Trending: moderate (about 640 posts; several X news-feed stories, incl. Ghalibaf's threat to shut Hormuz exports). Seen 12:30 p.m. EST.
 
-- **New (Courts): The Supreme Court hears arguments Wednesday, Dec. 2, in challenges to state bans on AR-15-style rifles, including Connecticut's.** Confirmed fact: SCOTUSblog on the December calendar (https://www.scotusblog.com/2026/09/court-announces-cases-it-will-hear-in-december-including-challenges-to-the-constitutionality-of-/ ). Link the Court's argument calendar and the case dockets at supremecourt.gov; a preview at most today, the main story after Wednesday's argument (transcript on supremecourt.gov). Suggested section: Courts. Trending: moderate (about 6,500 posts on "Supreme Court AR-15"; on X's news feed). Seen 4:30 a.m. EST.
+- **New (Government): The House is set to vote on the Senate-passed permitting overhaul (H.R. 2347, Bipartisan American Affordability and Jobs Act); the Rules Committee granted a rule 8-5 Monday night.** Confirmed fact: Congress.gov actions (https://www.congress.gov/bill/119th-congress/house-bill/2347/all-actions ); House floor record (https://clerk.house.gov/ ). Run only on the roll-call result (clerk.house.gov roll call); passage would send it to the president. Suggested section: Government. Trending: moderate (about 700 posts; on X's news feed, plus protests at Jeffries' office). Seen 12:30 p.m. EST.
 
-- **New (Money): Robinhood plans to start weekend trading in some U.S. stocks and ETFs in January, from 8 p.m. ET Friday to 4 a.m. ET Monday.** Confirmed fact: Wall Street Journal exclusive, Nov. 30 (https://www.wsj.com/finance/stocks/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and-etfs-87b58e9a ). Needs a Robinhood release or Reuters/AP report before running; pairs with the Nasdaq/NYSE Arca 23-hour trading lead below. Suggested section: Money. Trending: low (about 440 posts). Seen 4:30 a.m. EST.
+- **New (World/Government): Trump hosted Azerbaijan's President Aliyev at the White House to sign a Comprehensive Strategic Partnership Charter and permanently end Section 907 restrictions on U.S. aid to Azerbaijan.** Confirmed fact: Reuters, Nov. 30, on the plan (https://www.reuters.com/world/trump-end-restrictions-cooperation-with-azerbaijan-us-official-says-2026-11-30/ ); Reuters via U.S. News, Dec. 1, on the meeting (https://www.usnews.com/news/world/articles/2026-12-01/trump-and-azerbaijan-leader-meet-at-white-house-to-deepen-ties ). Confirm the signing and the presidential determination at whitehouse.gov or state.gov. Suggested section: World. Trending: moderate (about 1,400 posts; on X's news feed). Seen 12:30 p.m. EST.
 
-- **New (World/War): Kyiv closed its bridges to traffic early Dec. 1 as Ukraine braced for Russian missile strikes; reports of strikes on Kyiv and a death in Zaporizhzhia.** Confirmed fact: Reuters, Dec. 1 (https://www.reuters.com/world/europe/kyiv-closes-bridges-traffic-ukraine-prepares-russian-strikes-2026-12-01/ ). Apply the Russia-Ukraine rule; wait for casualty and damage figures from Ukrainian officials or a wire report. Suggested section: World. Trending: low. Seen 4:30 a.m. EST.
+- **New (Money/Tech): Nvidia shares rose about 4% on a Semafor report that the Trump administration is weighing a government stake in the chipmaker.** Confirmed fact: Bloomberg, Dec. 1, citing Semafor (https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake ). Report only; needs a White House, Commerce or Nvidia statement or Reuters/AP confirmation before it runs as more than a market mover. Suggested section: Money. Trending: moderate (on X's news feed; QQQ record-high chatter). Seen 12:30 p.m. EST.
+
+- **New (World): India's Lok Sabha passed the Delimitation (Second) Bill 363-166, clearing the way to expand to about 850 seats and enable a one-third women's quota; it still needs the upper house.** Confirmed fact: BBC (https://www.bbc.co.uk/news/articles/cmd91k1k1x98o ); Mint (https://www.livemint.com/news/india/delimitation-bill-passed-lok-sabha-11796131645193.html ). Follows the Nov. 30 item on the bills' reintroduction; link sansad.in or PIB if available. Suggested section: World. Trending: moderate (several X news-feed stories). Seen 12:30 p.m. EST.
+
+- **New (World): The Vatican declared the Society of St. Pius X in schism and upheld the excommunications of bishops it consecrated without papal approval (decree "Gravis vulneris," approved by Pope Leo XIV).** Confirmed fact: Vatican News, Dec. 1 (https://www.vaticannews.va/en/vatican-city/news/2026-12/dicastery-doctrine-faith-priestly-fraternity-st-pius-x-bishops.html ). Optional; impact likely 2. Suggested section: World. Trending: low (about 125 posts). Seen 12:30 p.m. EST.
+
+- **Update (World/War): Kyiv's death toll from the Dec. 1 strikes; X news summaries say at least five dead and a hospital and university hit, and the UK ambassador's residence was damaged.** Confirmed fact: Reuters had four dead (https://www.reuters.com/world/europe/kyiv-closes-bridges-traffic-ukraine-prepares-russian-strikes-2026-12-01/ ); Guardian on the ambassador's residence (https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine ). Update the item only with a figure from Kyiv officials or a wire. Russia-Ukraine rule applies. Trending: moderate (about 990 posts). Seen 12:30 p.m. EST.
 
 ## Carried from earlier scans (not yet in items.json; recheck before use)
 
-- Nasdaq and NYSE Arca move to 23-hour weekday trading starting Dec. 6 (Nasdaq https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading ; Federal Register https://www.federalregister.gov/documents/2026/11/30/2026-24298/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-proposed ). Still on X's news feed. Trending: low.
-- Gaza fuel deliveries to hospitals to stop Dec. 2 for lack of funding, per Gaza health authorities (Xinhua https://english.news.cn/20261130/2155e1de33f24973b2c39ecc1270d261/c.html ); seek a WHO or OCHA statement. Trending: low.
-- China export licenses for some legged robots from Dec. 29 (MOFCOM https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html ; Reuters https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/ ). Trending: low.
-- Iran's rial at a record low past 3 million per dollar (Reuters https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/ ). On X's news feed again. Trending: low.
+- Supreme Court arguments Wed., Dec. 2, on state AR-15 bans (Grant v. Higgins, Connecticut; plus Illinois). Link supremecourt.gov calendar and dockets; story after argument. Trending: moderate.
+- Robinhood weekend trading from January (WSJ https://www.wsj.com/finance/stocks/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and-etfs-87b58e9a ); needs a Robinhood release or wire. Trending: low.
+- Nasdaq and NYSE Arca 23-hour weekday trading from Dec. 6 (Nasdaq https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading ; Federal Register https://www.federalregister.gov/documents/2026/11/30/2026-24298/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-proposed ). Trending: low.
+- Gaza hospital fuel deliveries to stop Dec. 2 (Xinhua https://english.news.cn/20261130/2155e1de33f24973b2c39ecc1270d261/c.html ); seek WHO or OCHA. Trending: low.
+- China export licenses for some legged robots from Dec. 29 (MOFCOM https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html ). Trending: low.
+- Iran's rial past 3 million per dollar (Reuters https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/ ). Trending: low.
 - Update: Congo Ebola deaths pass 6,000 (Reuters https://www.reuters.com/business/healthcare-pharmaceuticals/ebola-deaths-congo-exceed-6000-government-data-shows-2026-11-29/ ). Trending: low.
-- IRGC claim of a third tanker mine strike near Ghanam Island (CNBC https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html ): attributed only; no UKMTO or JMIC confirmation yet.
 - Catch-ups that need John's OK: two MSF staff killed in Gaza (Nov. 28); the Air Force Cloud One breach (Nov. 27).
 
 ## Watch (not yet a story)
 
-- Southern California storm (already in items.json as a risk): lead only on NWS flash-flood warnings, evacuations, or damage; link weather.gov.
-- Mississippi Gov. Reeves called a Dec. 2 special session to redraw state Supreme Court districts; confirm with a governor's release or AP.
-- FDIC Chair Hill's written testimony for a Dec. 2 House Financial Services hearing on stablecoin bank failures; link financialservices.house.gov once posted.
-- Ukraine's General Staff says Russian losses hit a record 68,104 in November: one side's claim; Russia-Ukraine rule applies.
-- Dec. 11 government funding deadline and the House permitting-bill vote (H.R. 2347): watch for floor action.
+- Markets: S&P 500 back above 7,400 intraday, up about 7.5% from its November low; for the evening wrap use closing figures from a wire.
+- Iran's Mohsen Rezaei told CNN that new U.S. action would bring strikes on U.S. economic targets, incl. AI data centers: one official's threat; context only.
+- Iranian truckers' strike in day 10 across about 30 cities: needs a wire report.
+- FAA/L3Harris router-clash explanation for the Nov. 13 nationwide flight halt: confirm with an FAA statement or wire before an update.
+- Mississippi special session Dec. 2 on state Supreme Court districts; FDIC Chair Hill's Dec. 2 House testimony; Dec. 11 funding deadline.
 
 ## Hold (unconfirmed or not news)
 
-- Rumors on X that AI labs solved P versus NP: no paper or lab statement. Do not run.
-- Viral BBC "leaders resign over edited Trump documentary" posts recycle a 2025 story; not new.
-- X posts on a "Democrats flip Texas" result and a Trump plan to replace the income tax with tariffs: no new confirmed action found; do not run.
-- Viral memes about Trump-portrait passports and artist boycotts: entertainment/viral, no trending bump; verify with state.gov before any use.
+- Rumors that AI labs solved P versus NP: no paper or lab statement.
+- "USAID files" disinformation posts and a Brookings population-shrink projection circulating as new: not breaking government action; do not run without a primary release.
+- Celebrity, viral and crime-video items on X's news feed (Knicks White House visit, DreamDoll Brii, CVS video): no trending bump; not for the site.

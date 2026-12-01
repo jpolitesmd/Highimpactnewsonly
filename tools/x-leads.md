@@ -1,46 +1,47 @@
 # X big-story leads
 
-Scan: Tuesday, Dec. 1, 2026, about 12:30 p.m. EST (midday scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's news feed and post counts since about noon EST Nov. 30.
+Scan: Tuesday, Dec. 1, 2026, about 4:30 p.m. EST (pre-evening scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's news feed and post counts for roughly the six hours before the scan.
 
-Already in items.json (not repeated as new leads): everything through the Dec. 1 morning edition, including Sara Brenner as acting FDA commissioner, the daytime Kyiv attack (four dead), the Southern California flash-flood storm, the DEA telehealth rule, the Hasan execution pause and the 22-state HUD mixed-status lawsuit.
+Already in items.json (not repeated as new leads): everything through the Dec. 1 morning edition, including Sara Brenner as acting FDA commissioner, the daytime Kyiv attack, the Southern California flash-flood storm, the DEA telehealth rule, the Nov. 30 China business advisory and the 22-state HUD lawsuit.
 
 ## New this scan
 
-- **New (World/War): Iran says three tankers hit naval mines near the Strait of Hormuz, north of Oman's Khasab; reports also describe a tug hit.** Confirmed fact: Reuters, Dec. 1, attributes the claim to Iran (https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/ ). Before writing, look for a UKMTO advisory (ukmto.org) or JMIC note, and a CENTCOM response; until then frame it as Iran's claim. Suggested section: World. Trending: moderate (about 640 posts; several X news-feed stories, incl. Ghalibaf's threat to shut Hormuz exports). Seen 12:30 p.m. EST.
+- **New (Government): Senate Democrats re-elected Chuck Schumer as their leader, set to be majority leader in the new Congress, defeating Chris Van Hollen's challenge (reported 38-12).** Confirmed fact: AP via the Philadelphia Inquirer, Dec. 1 (https://www.inquirer.com/wires/ap/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-van-hollen-20261201.html ). Confirm the tally in the AP text before printing it. Follows the Nov. 13 item on Van Hollen's challenge. Suggested section: Government. Trending: hard (about 2,500 posts in six hours; on X's news feed, and widely discussed by major outlets and political accounts). Seen 4:30 p.m. EST.
 
-- **New (Government): The House is set to vote on the Senate-passed permitting overhaul (H.R. 2347, Bipartisan American Affordability and Jobs Act); the Rules Committee granted a rule 8-5 Monday night.** Confirmed fact: Congress.gov actions (https://www.congress.gov/bill/119th-congress/house-bill/2347/all-actions ); House floor record (https://clerk.house.gov/ ). Run only on the roll-call result (clerk.house.gov roll call); passage would send it to the president. Suggested section: Government. Trending: moderate (about 700 posts; on X's news feed, plus protests at Jeffries' office). Seen 12:30 p.m. EST.
+- **New (Government): The House adopted the rule for the Senate-passed permitting overhaul (H.R. 2347, BAAJA) 213-210, setting up a final vote; Rep. Jared Golden was the only Democrat in favor and Rep. Victoria Spartz the only Republican against.** Confirmed fact: Washington Post, Dec. 1 (https://www.washingtonpost.com/climate-environment/2026/12/01/house-approves-fast-track-vote-permitting-bill/ ); bill page at House Rules (https://rules.house.gov/bill/119/hr-2347 ). Link the clerk.house.gov roll call for the rule vote, and for the final passage vote if it happens before lock; passage would send the bill to the president. Supersedes the midday lead. Suggested section: Government. Trending: moderate (about 430 posts; on X's news feed). Seen 4:30 p.m. EST.
 
-- **New (World/Government): Trump hosted Azerbaijan's President Aliyev at the White House to sign a Comprehensive Strategic Partnership Charter and permanently end Section 907 restrictions on U.S. aid to Azerbaijan.** Confirmed fact: Reuters, Nov. 30, on the plan (https://www.reuters.com/world/trump-end-restrictions-cooperation-with-azerbaijan-us-official-says-2026-11-30/ ); Reuters via U.S. News, Dec. 1, on the meeting (https://www.usnews.com/news/world/articles/2026-12-01/trump-and-azerbaijan-leader-meet-at-white-house-to-deepen-ties ). Confirm the signing and the presidential determination at whitehouse.gov or state.gov. Suggested section: World. Trending: moderate (about 1,400 posts; on X's news feed). Seen 12:30 p.m. EST.
+- **New (World/War): Trump said the U.S. is not looking for an agreement with Iran.** Confirmed fact: Reuters, Dec. 1 (https://www.reuters.com/markets/commodities/trump-says-us-is-not-looking-an-agreement-with-iran-2026-12-01/ ). Pair it with Ghalibaf's threat to block Gulf oil exports and Iran's tanker-mine claim if those firm up. Suggested section: World. Trending: moderate (about 350 posts; on X's news feed). Seen 4:30 p.m. EST.
 
-- **New (Money/Tech): Nvidia shares rose about 4% on a Semafor report that the Trump administration is weighing a government stake in the chipmaker.** Confirmed fact: Bloomberg, Dec. 1, citing Semafor (https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake ). Report only; needs a White House, Commerce or Nvidia statement or Reuters/AP confirmation before it runs as more than a market mover. Suggested section: Money. Trending: moderate (on X's news feed; QQQ record-high chatter). Seen 12:30 p.m. EST.
+- **Update (World/War): Kyiv's toll from the Dec. 1 daytime strike rose to five dead and 58 injured, per Kyiv officials.** Confirmed fact: Ukrinform, the state news agency (https://www.ukrinform.net/rubric-ato/4190499-injury-toll-in-russian-attack-on-kyiv-rises-to-58-five-killed.html ). Update the existing item rather than adding a new one. Russia-Ukraine rule applies. Trending: low (about 135 posts on a narrow query; on X's news feed). Seen 4:30 p.m. EST.
 
-- **New (World): India's Lok Sabha passed the Delimitation (Second) Bill 363-166, clearing the way to expand to about 850 seats and enable a one-third women's quota; it still needs the upper house.** Confirmed fact: BBC (https://www.bbc.co.uk/news/articles/cmd91k1k1x98o ); Mint (https://www.livemint.com/news/india/delimitation-bill-passed-lok-sabha-11796131645193.html ). Follows the Nov. 30 item on the bills' reintroduction; link sansad.in or PIB if available. Suggested section: World. Trending: moderate (several X news-feed stories). Seen 12:30 p.m. EST.
+## Carried from the midday scan (recheck before use)
 
-- **New (World): The Vatican declared the Society of St. Pius X in schism and upheld the excommunications of bishops it consecrated without papal approval (decree "Gravis vulneris," approved by Pope Leo XIV).** Confirmed fact: Vatican News, Dec. 1 (https://www.vaticannews.va/en/vatican-city/news/2026-12/dicastery-doctrine-faith-priestly-fraternity-st-pius-x-bishops.html ). Optional; impact likely 2. Suggested section: World. Trending: low (about 125 posts). Seen 12:30 p.m. EST.
-
-- **Update (World/War): Kyiv's death toll from the Dec. 1 strikes; X news summaries say at least five dead and a hospital and university hit, and the UK ambassador's residence was damaged.** Confirmed fact: Reuters had four dead (https://www.reuters.com/world/europe/kyiv-closes-bridges-traffic-ukraine-prepares-russian-strikes-2026-12-01/ ); Guardian on the ambassador's residence (https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine ). Update the item only with a figure from Kyiv officials or a wire. Russia-Ukraine rule applies. Trending: moderate (about 990 posts). Seen 12:30 p.m. EST.
-
-## Carried from earlier scans (not yet in items.json; recheck before use)
-
-- Supreme Court arguments Wed., Dec. 2, on state AR-15 bans (Grant v. Higgins, Connecticut; plus Illinois). Link supremecourt.gov calendar and dockets; story after argument. Trending: moderate.
+- Iran says three tankers hit naval mines north of Oman's Khasab (Reuters https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/ ). Still Iran's claim: look for a UKMTO advisory or CENTCOM response. Trending: moderate (about 220 posts).
+- Trump and Aliyev met at the White House; X news summaries say the charter was signed and Section 907 limits ended (Reuters via U.S. News https://www.usnews.com/news/world/articles/2026-12-01/trump-and-azerbaijan-leader-meet-at-white-house-to-deepen-ties ). Confirm the signing at whitehouse.gov or state.gov. Trending: moderate.
+- Nvidia up about 4% on a Semafor report of a possible government stake (Bloomberg https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake ). Report only. Trending: moderate.
+- India's Lok Sabha passed the Delimitation (Second) Bill 363-166 (BBC https://www.bbc.co.uk/news/articles/cmd91k1k1x98o ). Trending: moderate.
+- The Vatican declared the SSPX in schism (Vatican News https://www.vaticannews.va/en/vatican-city/news/2026-12/dicastery-doctrine-faith-priestly-fraternity-st-pius-x-bishops.html ). Optional; impact likely 2. Trending: low.
+- Supreme Court arguments Wed., Dec. 2, on state AR-15 bans (Connecticut, plus Illinois); link supremecourt.gov. Trending: moderate.
 - Robinhood weekend trading from January (WSJ https://www.wsj.com/finance/stocks/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and-etfs-87b58e9a ); needs a Robinhood release or wire. Trending: low.
-- Nasdaq and NYSE Arca 23-hour weekday trading from Dec. 6 (Nasdaq https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading ; Federal Register https://www.federalregister.gov/documents/2026/11/30/2026-24298/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-proposed ). Trending: low.
+- Nasdaq and NYSE Arca 23-hour weekday trading from Dec. 6 (Nasdaq https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading ). Trending: low.
 - Gaza hospital fuel deliveries to stop Dec. 2 (Xinhua https://english.news.cn/20261130/2155e1de33f24973b2c39ecc1270d261/c.html ); seek WHO or OCHA. Trending: low.
 - China export licenses for some legged robots from Dec. 29 (MOFCOM https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html ). Trending: low.
-- Iran's rial past 3 million per dollar (Reuters https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/ ). Trending: low.
 - Update: Congo Ebola deaths pass 6,000 (Reuters https://www.reuters.com/business/healthcare-pharmaceuticals/ebola-deaths-congo-exceed-6000-government-data-shows-2026-11-29/ ). Trending: low.
 - Catch-ups that need John's OK: two MSF staff killed in Gaza (Nov. 28); the Air Force Cloud One breach (Nov. 27).
 
 ## Watch (not yet a story)
 
-- Markets: S&P 500 back above 7,400 intraday, up about 7.5% from its November low; for the evening wrap use closing figures from a wire.
-- Iran's Mohsen Rezaei told CNN that new U.S. action would bring strikes on U.S. economic targets, incl. AI data centers: one official's threat; context only.
-- Iranian truckers' strike in day 10 across about 30 cities: needs a wire report.
-- FAA/L3Harris router-clash explanation for the Nov. 13 nationwide flight halt: confirm with an FAA statement or wire before an update.
-- Mississippi special session Dec. 2 on state Supreme Court districts; FDIC Chair Hill's Dec. 2 House testimony; Dec. 11 funding deadline.
+- Markets: S&P 500 above 7,400 and QQQ at a record on an Nvidia-led rally; use closing figures from a wire for the evening wrap.
+- Trump told Zelenskyy to stop striking Russian diesel refineries (X news summary); needs a wire or White House transcript.
+- Senate Democrats' proposal to bar Pentagon funds for force against Iran in the stopgap bill; House vote planned on Massie's Epstein Files Transparency Act II; Jeffries opposes the GOP stock-trading bill. Run only on votes or filed text.
+- Senate confirmed district judges Daniel Ballou (E.D. Ky., 53-46) and Kyle Reardon (Alaska, 59-36): routine, likely below the bar.
+- CDC flu: 4.6 million illnesses and 3,400 deaths so far, an early season; use the CDC FluView numbers if it runs.
+- Atlantic hurricane season ended with one hurricane; confirm with NOAA/NHC if used.
+- Iran's Rezaei threatened U.S. AI data centers (CNN interview); Iranian truckers' strike in day 10: context only, needs a wire.
 
 ## Hold (unconfirmed or not news)
 
+- A "$151M bomb sale to Israel" circulating as new: the State Department approved it in March 2026, so it is not new.
+- "USAID files" and the resurfaced 2025 USAID shredding clips: not new government action.
 - Rumors that AI labs solved P versus NP: no paper or lab statement.
-- "USAID files" disinformation posts and a Brookings population-shrink projection circulating as new: not breaking government action; do not run without a primary release.
-- Celebrity, viral and crime-video items on X's news feed (Knicks White House visit, DreamDoll Brii, CVS video): no trending bump; not for the site.
+- Celebrity, viral, media-personnel and crime-video items (Chris Jansing retiring, nursing-home video, influencer feud): no trending bump; not for the site.

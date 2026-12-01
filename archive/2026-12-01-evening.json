@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-01",
+ "edition": "evening",
+ "subject": "Tuesday, Dec 1 - Evening edition",
+ "published": "2026-12-01T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-01-schumer-reelected-democratic-leader",
+   "section": "news",
+   "text": "Chuck Schumer will stay as Senate Democratic leader and become majority leader in January after senators rejected Chris Van Hollen's challenge in a secret ballot.",
+   "detail": "The vote was 38-12, according to three people familiar with the outcome, AP reported. Van Hollen, backed by progressive groups after Democrats' big November wins, argued the party needed a new face after Schumer's decade as leader; Sens. Markey, Welch and Sanders and several senators-elect said they backed him. Afterward the two appeared together and urged unity; Schumer said he gave no assurances about retiring before 2028. Democrats will hold 56 Senate seats next year. President Trump said Schumer \"deserves it\" and that he sees room to make deals.",
+   "why": "Schumer will run the Senate, and its agenda and investigations, for the rest of Trump's term.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-01T10:30:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/live/congress-democrats-leadership-schumer-van-hollen-news-updates-12-01-2026"
+  },
+  {
+   "id": "2026-12-01-socal-storm-floods-rescues",
+   "section": "news",
+   "text": "Southern California's storm flooded streets and stranded people across the Los Angeles area Tuesday, with more than 11 million people under flash-flood warnings.",
+   "detail": "Rescuers pulled five people and a dog from a mound in the middle of the Santa Clara River, and hoisted two people from a tractor-trailer that toppled off a freeway bridge into fast water. Cars were submerged to their roofs in Thousand Oaks, which got more than 9 inches of rain since Monday; parts of Ventura and western Los Angeles counties got 3 to 8 inches. Debris flows hit ramps on Interstate 5 and Highway 118, and rockslides closed Topanga Canyon Boulevard and Mulholland Highway. Death Valley set a December rain record. The Weather Prediction Center called it a 10- to 25-year event; rain is expected to end Wednesday morning as the storm moves to Arizona and Nevada.",
+   "why": "Millions of people in the nation's second-largest metro face flooding and mudslides in last year's wildfire burn areas.",
+   "impact": 3,
+   "topic": "weather",
+   "region": "US",
+   "time": "2026-12-01T15:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/california-storm-flooding-mudslides-bass-newsom-2c208c75568c69a15bdf73b9cf826a78"
+  },
+  {
+   "id": "2026-12-01-house-permitting-bill-rule",
+   "section": "news",
+   "text": "The Senate-passed permitting overhaul cleared its last big hurdle in the House, where a 213-210 vote set up a final vote that would send it to President Trump.",
+   "detail": "The House adopted the rule for H.R. 2347, the Bipartisan American Affordability and Jobs Act (roll call 331), barring any amendments. Democrat Jared Golden of Maine voted yes and Republican Victoria Spartz of Indiana voted no. After an hour of debate the bill passed on a voice vote, but Rep. Jared Huffman demanded a recorded vote, which was postponed to a time to be announced. The bill narrows environmental reviews under NEPA, limits Clean Water Act permit reviews, speeds energy projects and expands federal power to permit interstate power lines. The Senate passed it 62-33 on Nov. 20; most House Democrats oppose it.",
+   "why": "It would be the biggest change in decades to how roads, power lines, pipelines and energy projects win federal approval.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-01T14:08:00-05:00",
+   "time_known": true,
+   "source": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347"
+  },
+  {
+   "id": "2026-12-01-trump-aliyev-azerbaijan-charter",
+   "section": "news",
+   "text": "Azerbaijan's 34-year-old limits on U.S. aid were permanently lifted by President Trump, who also signed a strategic partnership charter with President Ilham Aliyev at the White House.",
+   "detail": "Trump signed a presidential determination ending restrictions under Section 907 of the 1992 FREEDOM Support Act, which barred most direct U.S. aid to Azerbaijan over its conflict with Armenia; presidents had used yearly waivers. A White House official said the change allows long-term defense cooperation without waivers; Aliyev said Azerbaijan can now buy U.S. military equipment. The Charter on Comprehensive Strategic Partnership is to be followed by agreements on AI, critical minerals and civilian nuclear work. Interior Secretary Doug Burgum said the countries are closing in on $20 billion in commercial deals. The law itself stays on the books.",
+   "why": "It opens U.S. arms sales and defense ties with a country that borders Iran and Russia.",
+   "impact": 3,
+   "topic": "diplomacy",
+   "region": "US",
+   "time": "2026-12-01T13:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/trump-azerbaijan-leader-meet-white-house-deepen-ties-2026-12-01/"
+  },
+  {
+   "id": "2026-12-01-trump-not-seeking-iran-agreement",
+   "section": "news",
+   "text": "A deal with Iran is no longer something the U.S. is seeking, President Trump said: \"We're not looking for an agreement in any way, shape, or form.\"",
+   "detail": "Speaking alongside Azerbaijan's president, Trump said \"we don't think we need an agreement any longer\" because Iran had not lived up to its commitments, and that Washington wants a long-term end to the war, not a short-term fix. He said he is not seeking a change of leadership in Iran but it would be fine if it happened. Separately, Iran's Revolutionary Guard said three tankers hit naval mines near the Strait of Hormuz; the Joint Maritime Information Center said no official body has confirmed Iran's mine-strike claims. Brent crude rose 4.8% to $94.79.",
+   "why": "It signals no diplomatic exit soon from the war that has choked the Strait of Hormuz and raised oil prices.",
+   "impact": 3,
+   "topic": "war",
+   "region": "US",
+   "time": "2026-12-01T13:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/markets/commodities/trump-says-us-is-not-looking-an-agreement-with-iran-2026-12-01/"
+  },
+  {
+   "id": "2026-12-01-eisenkot-coalition-deal-bennett-lapid",
+   "section": "news",
+   "text": "Israel's Gadi Eisenkot reached coalition deals with Naftali Bennett and Yair Lapid, moving closer to a government that would replace Benjamin Netanyahu.",
+   "detail": "Eisenkot, the former army chief whose Yashar party won 21 seats, said all parties of his bloc had agreed on coalition terms and that he would move quickly to present a government to the Knesset. He also has deals with Israel Our Home and the Democrats but is still short of the 61 seats needed; his bloc holds 48 seats to 53 for Netanyahu's. Arab parties, which won a record 19 seats, have offered support. Eisenkot has until Dec. 6 to form a government, with a possible two-week extension, and has suspended unity talks with Netanyahu, who offered him a rotating premiership on Saturday.",
+   "why": "Israel could get its first government without Netanyahu since 2022, in the middle of the Iran war.",
+   "impact": 3,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-12-01T10:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/israels-eisenkot-reaches-coalition-agreement-with-centre-right-political-party-2026-12-01/"
+  },
+  {
+   "id": "2026-12-01-job-openings-ism-manufacturing",
+   "section": "money",
+   "text": "Job openings rose to 7.74 million in October, the most since May 2024 and above forecasts, the Labor Department said.",
+   "detail": "Openings rose from 7.53 million in September; economists expected about 7.4 million. Finance and insurance openings jumped about 162,000 while information-industry openings fell. Layoffs fell to 1.6 million and quits slipped to 3.3 million. Separately, the ISM manufacturing index was 55.4 in November, near a four-year high, with new orders up to 56.9, factory employment at its highest since August 2022 and the prices-paid gauge easing to 70.2. The strong data pushed the 10-year Treasury yield to 5.06%, raising expectations for a Fed rate hike next week. November's jobs report comes Friday.",
+   "why": "A hotter-than-expected job market makes a Fed rate hike, and higher mortgage rates, more likely.",
+   "impact": 3,
+   "topic": "chart",
+   "region": "US",
+   "time": "2026-12-01T10:00:00-05:00",
+   "time_known": true,
+   "source": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/news.release/jolts.nr0.htm"
+  },
+  {
+   "id": "2026-12-01-huang-tells-congress-alice-huang",
+   "section": "tech",
+   "text": "Nvidia CEO Jensen Huang told House lawmakers he did not believe Alice Huang was a Chinese spy and never shared sensitive information with her.",
+   "detail": "In a closed, transcribed interview with the leaders of the House Foreign Affairs Committee and the China select committee, Huang admitted to multiple affairs, said he never received a defensive intelligence briefing about the Megaspeed executive, and said Nvidia complied with export laws and did not knowingly sell chips to smugglers. The House Intelligence Committee chairman withdrew his panel Monday, angering Democrats. The White House and Justice Department said they did not tell Huang to claim executive privilege. Huang testifies publicly before Senate Banking on Thursday. Nvidia shares rose 2.8%.",
+   "why": "Congress is testing whether America's most valuable chipmaker let restricted AI chips reach China.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-12-01T10:00:00-05:00",
+   "time_known": false,
+   "source": "AFP",
+   "url": "https://www.afp.com/en/nvidias-huang-tells-congress-he-never-gave-secrets-suspected-chinese-spy"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 8
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-01",
+   "when": "December",
+   "branch": "judicial",
+   "text": "Supreme Court hears the challenge to third-country deportations (date to be set).",
+   "detail": "Deportations can continue in the meantime; a decision is expected by summer 2027."
+  },
+  {
+   "date": "2026-12-01",
+   "when": "Secret ballot",
+   "text": "Senate Democrats vote on their leader for the new majority: Chuck Schumer vs. Chris Van Hollen.",
+   "detail": "Leadership election date per the Washington Post and Los Angeles Times; Schumer says he has the votes.",
+   "buzz": true
+  },
+  {
+   "date": "2026-12-01",
+   "when": "Closed-door",
+   "text": "Nvidia CEO Jensen Huang sits for transcribed interviews with three House committees; Senate Banking public hearing follows Thursday.",
+   "detail": "House Foreign Affairs, Intelligence and China Select committees; Nvidia general counsel Tim Teter appears Wednesday (AP, CBS)."
+  }
+ ]
+}

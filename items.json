@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:35:00-05:00",
+ "updated": "2026-12-01T16:50:00-05:00",
  "items": [
   {
    "id": "2026-11-29-spain-election-pp-vox-majority",
@@ -20060,6 +20060,297 @@
    ],
    "notes": "Toll still rising at publication; Zaporizhzhia death per Kyiv Post.",
    "added_at": "2026-12-01T05:35:00-05:00"
+  },
+  {
+   "id": "2026-12-01-schumer-reelected-democratic-leader",
+   "section": "news",
+   "topic": "capitol",
+   "region": "US",
+   "impact": 4,
+   "time": "2026-12-01T10:30:00-05:00",
+   "time_known": false,
+   "text": "Chuck Schumer will stay as Senate Democratic leader and become majority leader in January after senators rejected Chris Van Hollen's challenge in a secret ballot.",
+   "detail": "The vote was 38-12, according to three people familiar with the outcome, AP reported. Van Hollen, backed by progressive groups after Democrats' big November wins, argued the party needed a new face after Schumer's decade as leader; Sens. Markey, Welch and Sanders and several senators-elect said they backed him. Afterward the two appeared together and urged unity; Schumer said he gave no assurances about retiring before 2028. Democrats will hold 56 Senate seats next year. President Trump said Schumer \"deserves it\" and that he sees room to make deals.",
+   "why": "Schumer will run the Senate, and its agenda and investigations, for the rest of Trump's term.",
+   "source": "AP",
+   "url": "https://apnews.com/live/congress-democrats-leadership-schumer-van-hollen-news-updates-12-01-2026",
+   "tags": [
+    "senate",
+    "democrats",
+    "schumer",
+    "van-hollen"
+   ],
+   "notes": "Trending: hard on X (x-leads 4:30 p.m. scan); impact 3 on substance +1 trending bump. Tally per AP's sources.",
+   "added_at": "2026-12-01T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-01-house-permitting-bill-rule",
+   "section": "news",
+   "topic": "capitol",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-01T14:08:00-05:00",
+   "time_known": true,
+   "text": "The Senate-passed permitting overhaul cleared its last big hurdle in the House, where a 213-210 vote set up a final vote that would send it to President Trump.",
+   "detail": "The House adopted the rule for H.R. 2347, the Bipartisan American Affordability and Jobs Act (roll call 331), barring any amendments. Democrat Jared Golden of Maine voted yes and Republican Victoria Spartz of Indiana voted no. After an hour of debate the bill passed on a voice vote, but Rep. Jared Huffman demanded a recorded vote, which was postponed to a time to be announced. The bill narrows environmental reviews under NEPA, limits Clean Water Act permit reviews, speeds energy projects and expands federal power to permit interstate power lines. The Senate passed it 62-33 on Nov. 20; most House Democrats oppose it.",
+   "why": "It would be the biggest change in decades to how roads, power lines, pipelines and energy projects win federal approval.",
+   "source": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
+   "tags": [
+    "congress",
+    "permitting",
+    "energy",
+    "environment"
+   ],
+   "notes": "Floor summary via clerk.house.gov; final recorded vote pending at lock. Roll call 331 per clerk.house.gov floor summary (clerk vote page erroring).",
+   "added_at": "2026-12-01T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-01-socal-storm-floods-rescues",
+   "section": "news",
+   "topic": "weather",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-01T15:00:00-05:00",
+   "time_known": false,
+   "text": "Southern California's storm flooded streets and stranded people across the Los Angeles area Tuesday, with more than 11 million people under flash-flood warnings.",
+   "detail": "Rescuers pulled five people and a dog from a mound in the middle of the Santa Clara River, and hoisted two people from a tractor-trailer that toppled off a freeway bridge into fast water. Cars were submerged to their roofs in Thousand Oaks, which got more than 9 inches of rain since Monday; parts of Ventura and western Los Angeles counties got 3 to 8 inches. Debris flows hit ramps on Interstate 5 and Highway 118, and rockslides closed Topanga Canyon Boulevard and Mulholland Highway. Death Valley set a December rain record. The Weather Prediction Center called it a 10- to 25-year event; rain is expected to end Wednesday morning as the storm moves to Arizona and Nevada.",
+   "why": "Millions of people in the nation's second-largest metro face flooding and mudslides in last year's wildfire burn areas.",
+   "source": "AP",
+   "url": "https://apnews.com/article/california-storm-flooding-mudslides-bass-newsom-2c208c75568c69a15bdf73b9cf826a78",
+   "tags": [
+    "california",
+    "storm",
+    "flooding",
+    "los-angeles"
+   ],
+   "notes": "Rain totals and 11 million figure per San Francisco Chronicle (NWS); WPC quote per Reuters.",
+   "added_at": "2026-12-01T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-01-trump-aliyev-azerbaijan-charter",
+   "section": "news",
+   "topic": "diplomacy",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-01T13:30:00-05:00",
+   "time_known": false,
+   "text": "Azerbaijan's 34-year-old limits on U.S. aid were permanently lifted by President Trump, who also signed a strategic partnership charter with President Ilham Aliyev at the White House.",
+   "detail": "Trump signed a presidential determination ending restrictions under Section 907 of the 1992 FREEDOM Support Act, which barred most direct U.S. aid to Azerbaijan over its conflict with Armenia; presidents had used yearly waivers. A White House official said the change allows long-term defense cooperation without waivers; Aliyev said Azerbaijan can now buy U.S. military equipment. The Charter on Comprehensive Strategic Partnership is to be followed by agreements on AI, critical minerals and civilian nuclear work. Interior Secretary Doug Burgum said the countries are closing in on $20 billion in commercial deals. The law itself stays on the books.",
+   "why": "It opens U.S. arms sales and defense ties with a country that borders Iran and Russia.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/trump-azerbaijan-leader-meet-white-house-deepen-ties-2026-12-01/",
+   "tags": [
+    "azerbaijan",
+    "diplomacy",
+    "defense"
+   ],
+   "notes": "Reuters blocked fetching; verified via Reuters search excerpt, Euronews and Jerusalem Post.",
+   "added_at": "2026-12-01T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-01-trump-not-seeking-iran-agreement",
+   "section": "news",
+   "topic": "war",
+   "region": "US",
+   "impact": 3,
+   "thread": "iran-war",
+   "time": "2026-12-01T13:00:00-05:00",
+   "time_known": false,
+   "text": "A deal with Iran is no longer something the U.S. is seeking, President Trump said: \"We're not looking for an agreement in any way, shape, or form.\"",
+   "detail": "Speaking alongside Azerbaijan's president, Trump said \"we don't think we need an agreement any longer\" because Iran had not lived up to its commitments, and that Washington wants a long-term end to the war, not a short-term fix. He said he is not seeking a change of leadership in Iran but it would be fine if it happened. Separately, Iran's Revolutionary Guard said three tankers hit naval mines near the Strait of Hormuz; the Joint Maritime Information Center said no official body has confirmed Iran's mine-strike claims. Brent crude rose 4.8% to $94.79.",
+   "why": "It signals no diplomatic exit soon from the war that has choked the Strait of Hormuz and raised oil prices.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/markets/commodities/trump-says-us-is-not-looking-an-agreement-with-iran-2026-12-01/",
+   "tags": [
+    "iran",
+    "trump",
+    "hormuz"
+   ],
+   "notes": "Reuters blocked; full Reuters text verified via BusinessDay copy. Oil price per AP markets story.",
+   "added_at": "2026-12-01T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-01-eisenkot-coalition-deal-bennett-lapid",
+   "section": "news",
+   "topic": "ballot",
+   "region": "World",
+   "world_region": "mideast",
+   "impact": 3,
+   "time": "2026-12-01T10:00:00-05:00",
+   "time_known": false,
+   "text": "Israel's Gadi Eisenkot reached coalition deals with Naftali Bennett and Yair Lapid, moving closer to a government that would replace Benjamin Netanyahu.",
+   "detail": "Eisenkot, the former army chief whose Yashar party won 21 seats, said all parties of his bloc had agreed on coalition terms and that he would move quickly to present a government to the Knesset. He also has deals with Israel Our Home and the Democrats but is still short of the 61 seats needed; his bloc holds 48 seats to 53 for Netanyahu's. Arab parties, which won a record 19 seats, have offered support. Eisenkot has until Dec. 6 to form a government, with a possible two-week extension, and has suspended unity talks with Netanyahu, who offered him a rotating premiership on Saturday.",
+   "why": "Israel could get its first government without Netanyahu since 2022, in the middle of the Iran war.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/israels-eisenkot-reaches-coalition-agreement-with-centre-right-political-party-2026-12-01/",
+   "tags": [
+    "israel",
+    "eisenkot",
+    "netanyahu",
+    "coalition"
+   ],
+   "notes": "Reuters blocked; details verified via Al Jazeera and Jerusalem Post.",
+   "added_at": "2026-12-01T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-01-job-openings-ism-manufacturing",
+   "section": "money",
+   "money_beat": "jobs",
+   "topic": "chart",
+   "region": "US",
+   "impact": 3,
+   "thread": "rates-inflation",
+   "time": "2026-12-01T10:00:00-05:00",
+   "time_known": true,
+   "text": "Job openings rose to 7.74 million in October, the most since May 2024 and above forecasts, the Labor Department said.",
+   "detail": "Openings rose from 7.53 million in September; economists expected about 7.4 million. Finance and insurance openings jumped about 162,000 while information-industry openings fell. Layoffs fell to 1.6 million and quits slipped to 3.3 million. Separately, the ISM manufacturing index was 55.4 in November, near a four-year high, with new orders up to 56.9, factory employment at its highest since August 2022 and the prices-paid gauge easing to 70.2. The strong data pushed the 10-year Treasury yield to 5.06%, raising expectations for a Fed rate hike next week. November's jobs report comes Friday.",
+   "why": "A hotter-than-expected job market makes a Fed rate hike, and higher mortgage rates, more likely.",
+   "source": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
+   "tags": [
+    "jobs",
+    "jolts",
+    "manufacturing",
+    "fed"
+   ],
+   "notes": "Openings per FRED/BLS; industry and layoff detail per NY Post; ISM per ISM release and Reuters.",
+   "added_at": "2026-12-01T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-01-india-lok-sabha-passes-expansion-bill",
+   "section": "news",
+   "topic": "ballot",
+   "region": "World",
+   "world_region": "asia",
+   "impact": 3,
+   "time": "2026-12-01T09:00:00-05:00",
+   "time_known": false,
+   "text": "India's plan to expand parliament by about 50% and reserve a third of seats for women passed the lower house 363-166, a win for Prime Minister Narendra Modi.",
+   "detail": "The vote met the two-thirds majority needed for a constitutional change after a failed attempt in April. The bills now go to the upper house this week. A delimitation commission headed by a Supreme Court judge would redraw constituencies using 2011 census data; the lower house would grow to 816 seats from 543. The 2023 law reserving a third of seats for women takes effect only after delimitation. Opposition parties led by Congress say the government is using the women's quota as cover to redraw the map to its advantage; Home Minister Amit Shah denied it.",
+   "why": "It would remake the political map of the world's largest democracy.",
+   "source": "AP",
+   "url": "https://apnews.com/article/india-parliament-reform-modi-expand-lok-sabha-053a707b12e36b66d565e14feedeecd4",
+   "tags": [
+    "india",
+    "parliament",
+    "modi",
+    "women"
+   ],
+   "notes": "AP page timed out; facts verified via Reuters copy (BusinessDay).",
+   "added_at": "2026-12-01T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-01-huang-tells-congress-alice-huang",
+   "section": "tech",
+   "topic": "tech",
+   "region": "US",
+   "impact": 3,
+   "thread": "nvidia-huang",
+   "time": "2026-12-01T10:00:00-05:00",
+   "time_known": false,
+   "text": "Nvidia CEO Jensen Huang told House lawmakers he did not believe Alice Huang was a Chinese spy and never shared sensitive information with her.",
+   "detail": "In a closed, transcribed interview with the leaders of the House Foreign Affairs Committee and the China select committee, Huang admitted to multiple affairs, said he never received a defensive intelligence briefing about the Megaspeed executive, and said Nvidia complied with export laws and did not knowingly sell chips to smugglers. The House Intelligence Committee chairman withdrew his panel Monday, angering Democrats. The White House and Justice Department said they did not tell Huang to claim executive privilege. Huang testifies publicly before Senate Banking on Thursday. Nvidia shares rose 2.8%.",
+   "why": "Congress is testing whether America's most valuable chipmaker let restricted AI chips reach China.",
+   "source": "AFP",
+   "url": "https://www.afp.com/en/nvidias-huang-tells-congress-he-never-gave-secrets-suspected-chinese-spy",
+   "tags": [
+    "nvidia",
+    "huang",
+    "china",
+    "congress"
+   ],
+   "notes": "Statement details per CNN live coverage; share move per AP.",
+   "added_at": "2026-12-01T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-01-kyiv-attack-uk-residence",
+   "section": "news",
+   "topic": "war",
+   "region": "World",
+   "world_region": "europe",
+   "impact": 2,
+   "thread": "russia-ukraine",
+   "time": "2026-12-01T07:40:00-05:00",
+   "time_known": false,
+   "text": "Britain's ambassador's residence in Kyiv was damaged in Tuesday's Russian attack, which killed five people in the capital, and Britain summoned Russia's envoy.",
+   "detail": "Drone fragments hit Ambassador Neil Crompton's residence; no one was hurt, and London does not believe it was directly targeted. Foreign Secretary Ed Miliband summoned Russia's charge d'affaires. Zelenskyy said Russia fired four ballistic missiles, 36 cruise missiles and nearly 100 drones at Kyiv; city officials said 54 were wounded. A strike in Zaporizhzhia killed one more person, a bridge was hit in Cherkasy, and attacks on energy sites cut power in nine regions.",
+   "why": "Russia's strikes on Kyiv are now hitting allied diplomatic sites as peace talks stall.",
+   "source": "AP",
+   "url": "https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5",
+   "tags": [
+    "ukraine",
+    "russia",
+    "kyiv",
+    "uk"
+   ],
+   "notes": "Follows the morning's Kyiv daytime-strike item (toll then at least four).",
+   "added_at": "2026-12-01T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-01-stocks-third-gain-yield-5-percent",
+   "section": "money",
+   "money_beat": "markets",
+   "topic": "markets",
+   "region": "US",
+   "impact": 2,
+   "time": "2026-12-01T16:00:00-05:00",
+   "time_known": true,
+   "text": "U.S. stocks rose for a third straight day as Nvidia led AI shares higher, even as the 10-year Treasury yield jumped above 5%.",
+   "detail": "The S&P 500 rose 0.8% to 7,404.20, the Nasdaq 1.3% to 24,800.05 and the Dow 0.2% to 50,935.33. Nvidia gained 2.8%, Broadcom 5.4% and AMD 8.4%. The 10-year yield rose to 5.06% from 4.93% after strong jobs and factory data and a 4.8% jump in Brent crude to $94.79; homebuilders fell. The S&P 500 is 5.3% below its October record.",
+   "why": "Higher Treasury yields feed straight into mortgage and loan rates.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/",
+   "tags": [
+    "stocks",
+    "bonds",
+    "markets"
+   ],
+   "notes": "Closing figures per AP (Durango Herald copy); Reuters blocked fetching.",
+   "added_at": "2026-12-01T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-01-kim-xi-talks-beijing",
+   "section": "news",
+   "topic": "diplomacy",
+   "region": "World",
+   "world_region": "asia",
+   "impact": 2,
+   "time": "2026-12-01T07:00:00-05:00",
+   "time_known": false,
+   "text": "China's Xi Jinping pledged \"steadfast support\" for Kim Jong Un in Beijing talks, and Kim called ties with China North Korea's top strategic task.",
+   "detail": "Xi called for more cross-border infrastructure, travel and trade, Chinese state media said; Kim praised China as North Korea's \"most friendly, trustworthy and reliable neighbor\" and backed Beijing's position on Taiwan, per Xinhua. It is Kim's seventh trip to China but the first designated a state visit; his sister Kim Yo Jong is with him. Seoul's spy agency expects him home Thursday. Xi is set to meet President Trump at the G20 summit in Miami this month.",
+   "why": "China is tightening ties with North Korea just before Xi meets Trump.",
+   "source": "AFP",
+   "url": "https://www.afp.com/en/xi-tells-north-koreas-kim-he-has-chinas-steadfast-support",
+   "tags": [
+    "china",
+    "north-korea",
+    "kim",
+    "xi"
+   ],
+   "added_at": "2026-12-01T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-01-michael-caine-dies",
+   "section": "news",
+   "topic": "globe",
+   "region": "World",
+   "world_region": "europe",
+   "impact": 2,
+   "time": "2026-12-01T12:00:00-05:00",
+   "time_known": false,
+   "text": "Michael Caine, the two-time Oscar-winning British actor of \"Alfie,\" \"The Italian Job\" and the \"Dark Knight\" films, died at home Tuesday at 93, his agent said.",
+   "detail": "Caine appeared in more than 130 films over nearly eight decades and won best supporting actor Oscars for \"Hannah and Her Sisters\" and \"The Cider House Rules.\" Born Maurice Micklewhite in London, he broke through in \"Zulu\" in 1964 and later played Alfred the butler in Christopher Nolan's Batman trilogy. He was knighted in 2000.",
+   "why": "One of the most familiar faces in film history has died.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/uk/british-film-actor-michael-caine-dies-93-independent-reports-2026-12-01/",
+   "tags": [
+    "obituary",
+    "film"
+   ],
+   "notes": "Agent statement per CBS News; Reuters blocked fetching.",
+   "added_at": "2026-12-01T16:50:00-05:00"
   }
  ]
 }

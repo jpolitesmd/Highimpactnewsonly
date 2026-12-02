@@ -1,47 +1,44 @@
 # X big-story leads
 
-Scan: Tuesday, Dec. 1, 2026, about 4:30 p.m. EST (pre-evening scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's news feed and post counts for roughly the six hours before the scan.
+Scan: Wednesday, Dec. 2, 2026, about 4:25 a.m. EST (pre-morning scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's news feed and post counts for roughly the six hours before the scan (overnight volumes run low).
 
-Already in items.json (not repeated as new leads): everything through the Dec. 1 morning edition, including Sara Brenner as acting FDA commissioner, the daytime Kyiv attack, the Southern California flash-flood storm, the DEA telehealth rule, the Nov. 30 China business advisory and the 22-state HUD lawsuit.
+Already in items.json (not repeated as new leads): everything through the Dec. 1 evening edition, including Schumer's re-election as Democratic leader, the 213-210 House rule vote on H.R. 2347, Trump saying the U.S. is not seeking an Iran deal, the Trump-Aliyev charter, Jensen Huang's House testimony, the India delimitation vote and the Kyiv strike.
 
 ## New this scan
 
-- **New (Government): Senate Democrats re-elected Chuck Schumer as their leader, set to be majority leader in the new Congress, defeating Chris Van Hollen's challenge (reported 38-12).** Confirmed fact: AP via the Philadelphia Inquirer, Dec. 1 (https://www.inquirer.com/wires/ap/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-van-hollen-20261201.html ). Confirm the tally in the AP text before printing it. Follows the Nov. 13 item on Van Hollen's challenge. Suggested section: Government. Trending: hard (about 2,500 posts in six hours; on X's news feed, and widely discussed by major outlets and political accounts). Seen 4:30 p.m. EST.
+- **Update (Government): The House passed the Senate-passed permitting overhaul (H.R. 2347, BAAJA) 249-176, sending it to President Trump, who is expected to sign it.** Confirmed fact: AP (https://apnews.com/article/permitting-bill-house-power-grid-data-centers-83383dc30f5eabd8d75fd65d8d228cb7 ); NYT and Washington Post also report the 249-176 tally. Link the clerk.house.gov roll call for final passage. Update or supersede the Dec. 1 evening rule-vote item; passage is a turning point that may merit impact 4 and a History check if signed. Suggested section: Government. Trending: moderate (about 45 posts on a narrow query overnight; on X's news feed and covered by every major outlet). Seen 4:25 a.m. EST.
 
-- **New (Government): The House adopted the rule for the Senate-passed permitting overhaul (H.R. 2347, BAAJA) 213-210, setting up a final vote; Rep. Jared Golden was the only Democrat in favor and Rep. Victoria Spartz the only Republican against.** Confirmed fact: Washington Post, Dec. 1 (https://www.washingtonpost.com/climate-environment/2026/12/01/house-approves-fast-track-vote-permitting-bill/ ); bill page at House Rules (https://rules.house.gov/bill/119/hr-2347 ). Link the clerk.house.gov roll call for the rule vote, and for the final passage vote if it happens before lock; passage would send the bill to the president. Supersedes the midday lead. Suggested section: Government. Trending: moderate (about 430 posts; on X's news feed). Seen 4:30 p.m. EST.
+- **New (World/War): Russian state space and rocket engineers are helping Iran build key components of intercontinental ballistic missiles, including the RD-250 engine design, Western officials told the Wall Street Journal.** Confirmed fact: WSJ, Dec. 2 (https://www.wsj.com/world/russian-experts-are-helping-iran-with-icbm-technologies-f2e4df66 ). Report only, attributed to Western officials; seek a Reuters/AP follow or a Kremlin/Iranian response. Suggested section: World. Trending: low (about 40 posts; on X's news feed). Seen 4:25 a.m. EST.
 
-- **New (World/War): Trump said the U.S. is not looking for an agreement with Iran.** Confirmed fact: Reuters, Dec. 1 (https://www.reuters.com/markets/commodities/trump-says-us-is-not-looking-an-agreement-with-iran-2026-12-01/ ). Pair it with Ghalibaf's threat to block Gulf oil exports and Iran's tanker-mine claim if those firm up. Suggested section: World. Trending: moderate (about 350 posts; on X's news feed). Seen 4:30 p.m. EST.
+- **New (Courts): A federal judge (Sparkle Sooknanan, D.D.C.) ruled the president lacks absolute power to fire immigration judges, denying the Justice Department's motion to dismiss a fired judge's suit.** Confirmed fact: Reuters, Dec. 1 (https://www.reuters.com/legal/government/trump-doesnt-have-absolute-power-fire-immigration-judges-us-judge-rules-2026-12-01/ ); opinion on the D.D.C. docket (https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2025cv4170-28 ). Suggested section: Courts. Trending: low (few posts). Seen 4:25 a.m. EST.
 
-- **Update (World/War): Kyiv's toll from the Dec. 1 daytime strike rose to five dead and 58 injured, per Kyiv officials.** Confirmed fact: Ukrinform, the state news agency (https://www.ukrinform.net/rubric-ato/4190499-injury-toll-in-russian-attack-on-kyiv-rises-to-58-five-killed.html ). Update the existing item rather than adding a new one. Russia-Ukraine rule applies. Trending: low (about 135 posts on a narrow query; on X's news feed). Seen 4:30 p.m. EST.
+- **New (World): Suspected Israeli settlers set fire to a church in Taybeh, the West Bank's last all-Christian village, and attacked church buildings in Aboud and an Orthodox monastery.** Confirmed fact: Reuters, Dec. 1 (https://www.reuters.com/world/middle-east/israeli-settlers-set-fire-church-palestinian-christian-village-2026-12-01/ ). Suggested section: World. Trending: low to moderate (about 125 posts; on X's news feed). Seen 4:25 a.m. EST.
 
-## Carried from the midday scan (recheck before use)
+- **New (Health): A Grant County infant infected before birth became Wisconsin's fourth measles death this year; the state outbreak is at about 1,141 cases.** Confirmed fact: Wisconsin DHS health alert (https://content.govdelivery.com/accounts/WIDHS/bulletins/43490ad ); use DHS's case count. Suggested section: Health. Trending: low (about 10 posts). Seen 4:25 a.m. EST.
 
-- Iran says three tankers hit naval mines north of Oman's Khasab (Reuters https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/ ). Still Iran's claim: look for a UKMTO advisory or CENTCOM response. Trending: moderate (about 220 posts).
-- Trump and Aliyev met at the White House; X news summaries say the charter was signed and Section 907 limits ended (Reuters via U.S. News https://www.usnews.com/news/world/articles/2026-12-01/trump-and-azerbaijan-leader-meet-at-white-house-to-deepen-ties ). Confirm the signing at whitehouse.gov or state.gov. Trending: moderate.
-- Nvidia up about 4% on a Semafor report of a possible government stake (Bloomberg https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake ). Report only. Trending: moderate.
-- India's Lok Sabha passed the Delimitation (Second) Bill 363-166 (BBC https://www.bbc.co.uk/news/articles/cmd91k1k1x98o ). Trending: moderate.
-- The Vatican declared the SSPX in schism (Vatican News https://www.vaticannews.va/en/vatican-city/news/2026-12/dicastery-doctrine-faith-priestly-fraternity-st-pius-x-bishops.html ). Optional; impact likely 2. Trending: low.
-- Supreme Court arguments Wed., Dec. 2, on state AR-15 bans (Connecticut, plus Illinois); link supremecourt.gov. Trending: moderate.
-- Robinhood weekend trading from January (WSJ https://www.wsj.com/finance/stocks/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and-etfs-87b58e9a ); needs a Robinhood release or wire. Trending: low.
+- **New (Government): House Republican leaders pulled their congressional stock-trading bill (Steil's Stop Insider Trading Act) after a conservative revolt.** Confirmed fact: The Hill (https://thehill.com/homenews/house/6252206-house-gop-stock-ban-revolt/ ) and Deseret News (https://www.deseret.com/politics/2026/12/01/republicans-punt-effort-to-restrict-stock-trading-for-lawmakers/ ); prefer an AP/Reuters version if available. Likely impact 2 (no vote held). Suggested section: Government. Trending: low. Seen 4:25 a.m. EST.
+
+## Carried from earlier scans (recheck before use)
+
+- Supreme Court arguments today, Dec. 2, on Connecticut and Cook County, Ill., AR-15 bans; link supremecourt.gov. Trending: moderate.
+- Iran says three tankers hit naval mines near Khasab (Reuters https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/ ). Still Iran's claim: need UKMTO or CENTCOM.
 - Nasdaq and NYSE Arca 23-hour weekday trading from Dec. 6 (Nasdaq https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading ). Trending: low.
-- Gaza hospital fuel deliveries to stop Dec. 2 (Xinhua https://english.news.cn/20261130/2155e1de33f24973b2c39ecc1270d261/c.html ); seek WHO or OCHA. Trending: low.
-- China export licenses for some legged robots from Dec. 29 (MOFCOM https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html ). Trending: low.
-- Update: Congo Ebola deaths pass 6,000 (Reuters https://www.reuters.com/business/healthcare-pharmaceuticals/ebola-deaths-congo-exceed-6000-government-data-shows-2026-11-29/ ). Trending: low.
+- Robinhood weekend trading from January (WSJ); needs a Robinhood release or wire.
+- Gaza hospital generator fuel cutoff Dec. 2 per WHO/UN; link who.int or OCHA. Trending: low.
+- Congo Ebola deaths pass 6,000 (Reuters https://www.reuters.com/business/healthcare-pharmaceuticals/ebola-deaths-congo-exceed-6000-government-data-shows-2026-11-29/ ).
+- Vatican declared the SSPX in schism (Vatican News); optional, impact likely 2.
 - Catch-ups that need John's OK: two MSF staff killed in Gaza (Nov. 28); the Air Force Cloud One breach (Nov. 27).
 
 ## Watch (not yet a story)
 
-- Markets: S&P 500 above 7,400 and QQQ at a record on an Nvidia-led rally; use closing figures from a wire for the evening wrap.
-- Trump told Zelenskyy to stop striking Russian diesel refineries (X news summary); needs a wire or White House transcript.
-- Senate Democrats' proposal to bar Pentagon funds for force against Iran in the stopgap bill; House vote planned on Massie's Epstein Files Transparency Act II; Jeffries opposes the GOP stock-trading bill. Run only on votes or filed text.
-- Senate confirmed district judges Daniel Ballou (E.D. Ky., 53-46) and Kyle Reardon (Alaska, 59-36): routine, likely below the bar.
-- CDC flu: 4.6 million illnesses and 3,400 deaths so far, an early season; use the CDC FluView numbers if it runs.
-- Atlantic hurricane season ended with one hurricane; confirm with NOAA/NHC if used.
-- Iran's Rezaei threatened U.S. AI data centers (CNN interview); Iranian truckers' strike in day 10: context only, needs a wire.
+- Southern California storm: Ventura County totals over 9 inches and a roof collapse at a Norwalk plant; use NWS or county officials for a toll or damage update.
+- UN General Assembly adopted a resolution 151-8 demanding Israel end its "unlawful presence" in Palestinian territory (Al Jazeera); annual-type vote, likely below the bar; use press.un.org if run.
+- Nasdaq 100 futures fell about 0.7% overnight, tied to national-security concerns after Huang's testimony; use wire market copy.
+- Senate Democrats' amendment barring Pentagon funds for force against Iran without authorization; Thune pushing 120 nominee confirmations before January. Run only on votes.
+- Thailand's appeals court upheld Thaksin's lese-majeste acquittal; Kenya began commercial oil production; Iranian cargo ship Darya Pearl sank off Anzali (state media). Likely below the bar.
 
 ## Hold (unconfirmed or not news)
 
-- A "$151M bomb sale to Israel" circulating as new: the State Department approved it in March 2026, so it is not new.
-- "USAID files" and the resurfaced 2025 USAID shredding clips: not new government action.
-- Rumors that AI labs solved P versus NP: no paper or lab statement.
-- Celebrity, viral, media-personnel and crime-video items (Chris Jansing retiring, nursing-home video, influencer feud): no trending bump; not for the site.
+- "USAID funding to media" documents and USAID clips: not new government action.
+- Rezaei's AI data-center threat: a month-old CNN interview, context only.
+- Celebrity, viral and media-personnel items (Rick Stroud layoff, LA River rafting video, campus speaker cancellation): no trending bump; not for the site.

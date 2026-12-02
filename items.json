@@ -1,6 +1,261 @@
 {
- "updated": "2026-12-02T05:50:00-05:00",
+ "updated": "2026-12-02T16:50:00-05:00",
  "items": [
+  {
+   "id": "2026-12-02-senate-passes-epstein-files-act-ii",
+   "section": "news",
+   "topic": "capitol",
+   "region": "US",
+   "impact": 4,
+   "time": "2026-12-02T11:47:00-05:00",
+   "time_known": true,
+   "text": "The second Epstein files bill passed Congress, as the Senate approved it without objection, sending President Trump a measure letting victims and prosecutors sue over withheld records.",
+   "detail": "Sen. Jeff Merkley (D-Ore.) won unanimous consent for H.R. 185, the Epstein Files Transparency Act II, at 11:47 a.m., less than a day after the House passed it 419-4. The bill would let Epstein survivors, state prosecutors and members of Congress sue the Justice Department for delaying, redacting or withholding files the 2025 law required it to release. Senate Democratic leader Chuck Schumer said the administration still has not released more than half the files. Trump has not said whether he will sign or veto it; if he does neither, it becomes law after 10 days, not counting Sundays. The White House says the department has released millions of documents.",
+   "why": "It gives Epstein victims and prosecutors a way to force the release of the remaining files in court.",
+   "source": "U.S. Senate Daily Press Gallery",
+   "url": "https://www.dailypress.senate.gov/wednesday-december-2-2026/",
+   "tags": [
+    "epstein",
+    "congress"
+   ],
+   "notes": "Reaction and veto timing per USA Today.",
+   "added_at": "2026-12-02T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-02-scotus-hears-ar15-ban-case",
+   "section": "news",
+   "topic": "court",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-02T12:30:00-05:00",
+   "time_known": false,
+   "text": "AR-15 bans in Connecticut and Cook County, Ill., drew a closely divided Supreme Court in arguments Wednesday over whether they violate the Second Amendment.",
+   "detail": "Over more than two hours, Chief Justice John Roberts and Justice Amy Coney Barrett appeared to hold the deciding votes. Justices Thomas and Alito seemed ready to strike the bans down; Justices Sotomayor and Jackson seemed ready to uphold them. Several justices, including Gorsuch and Roberts, questioned the gun owners' argument that rifles in \"common use\" cannot be banned, while Barrett and Kagan floated letting states regulate the guns heavily without banning them outright. Solicitor General D. John Sauer argued for the Trump administration against the bans. About 10 other states and D.C. have similar laws. A decision is expected by early July.",
+   "why": "The ruling will decide whether about a dozen states can keep their bans on the most popular rifle in the U.S.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/supreme-court-ar-15-semiautomatic-weapons-bans-connecticut-cook-county/",
+   "tags": [
+    "supreme-court",
+    "guns",
+    "second-amendment"
+   ],
+   "notes": "Arguments only; no ruling.",
+   "added_at": "2026-12-02T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-02-judge-dismisses-doj-maine-title-ix-suit",
+   "section": "news",
+   "topic": "court",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-02T14:00:00-05:00",
+   "time_known": false,
+   "text": "The Justice Department's Title IX lawsuit against Maine over transgender girls in school sports was dismissed by a federal judge.",
+   "detail": "U.S. District Judge Stacey Neumann ruled that nothing in Title IX, its regulations, executive orders or case law gave Maine \"clear and unambiguous notice\" that it had to bar transgender girls from girls' teams to keep federal school funding. Maine Attorney General Aaron Frey called it another rejection of the administration's attempts to force its policies on states. The Justice Department said it is reviewing the order and weighing an appeal, and vowed to keep fighting \"to protect female athletes.\"",
+   "why": "It is a setback for the administration's push to use federal school funding to bar transgender athletes from girls' sports.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/us-judge-rejects-trump-administrations-case-against-maine-over-transgender-2026-12-02/",
+   "tags": [
+    "title-ix",
+    "transgender",
+    "maine"
+   ],
+   "notes": "Facts checked against Portland Press Herald; Reuters blocks fetching.",
+   "added_at": "2026-12-02T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-02-nvidia-subpoenas-megaspeed-probe",
+   "section": "news",
+   "topic": "doj",
+   "region": "US",
+   "impact": 3,
+   "thread": "nvidia-huang",
+   "time": "2026-12-02T13:13:00-05:00",
+   "time_known": true,
+   "text": "Nvidia has been served Justice Department subpoenas in the criminal probe of Megaspeed, the firm accused of smuggling its chips to China; prosecutors are pushing toward charges.",
+   "detail": "The subpoenas, served over the past two to three weeks, seek information on alleged export-control violations by Megaspeed, Alice Huang's former employer. Nvidia received them as a witness and is not the subject of the probe, a person familiar told NBC News; Nvidia said it cooperates with all government requests. CNN reported prosecutors have stepped up the push for charges against people tied to Megaspeed, which could come in the coming weeks, and some have advocated charging Alice Huang, though that inquiry is at an early stage. Secretary of State Marco Rubio said Nvidia told the government it will cooperate. Nvidia shares fell and pulled the Nasdaq down 0.4% Wednesday.",
+   "why": "The investigation into how restricted AI chips reached China is moving toward criminal charges.",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280",
+   "tags": [
+    "nvidia",
+    "export-controls",
+    "china"
+   ],
+   "notes": "Bloomberg first reported the subpoenas Dec 1 evening; new today: CNN on charges push, Rubio comment (Reuters).",
+   "added_at": "2026-12-02T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-02-lng-tanker-hit-hormuz",
+   "section": "news",
+   "topic": "ship",
+   "region": "World",
+   "world_region": "mideast",
+   "impact": 3,
+   "thread": "iran-war",
+   "time": "2026-12-02T09:22:00-05:00",
+   "time_known": false,
+   "text": "An LNG tanker leaving the Strait of Hormuz was struck by an unknown projectile, Britain's UKMTO said; the crew is safe.",
+   "detail": "UKMTO said damage and environmental impact were still being assessed and urged ships to transit with caution. India's ports minister named the ship as the Liberia-flagged MT Glasgow. Iran separately said a tanker caught fire after hitting a sea mine in the strait, a claim not independently confirmed. Iran's armed forces chief Ali Abdollahi said on state TV that if Iran's power plants or refineries are attacked, Iran will hit energy infrastructure and oil terminals across the region; Iran's Foreign Ministry called the U.S. blockade of its ports an act of aggression.",
+   "why": "Attacks on tankers in Hormuz threaten global oil and gas supplies and energy prices.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-by-projectile-strait-hormuz-ukmto-says-2026-12-02/",
+   "tags": [
+    "hormuz",
+    "shipping",
+    "iran"
+   ],
+   "notes": "UKMTO advisory via Reuters/SANA; ship name per Indian ports minister (AFP via New Arab). No CENTCOM statement found.",
+   "added_at": "2026-12-02T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-02-treasury-cuts-off-ubl-uae-iran",
+   "section": "news",
+   "topic": "sanctions",
+   "region": "US",
+   "impact": 3,
+   "thread": "iran-war",
+   "time": "2026-12-02T10:00:00-05:00",
+   "time_known": true,
+   "text": "United Bank Limited's UAE branches would be cut off from U.S. dollar banking under a Treasury proposal accusing them of moving $775 million for Iranian networks.",
+   "detail": "Treasury's FinCEN named United Bank Limited UAE a primary money laundering concern and proposed barring U.S. banks from keeping correspondent accounts for it; the Pakistan-based parent and its other branches are excluded. Treasury says the branches processed more than $775 million since January 2024 for companies likely tied to Iranian shadow banking, including front companies of the Hossein Shamkhani network. OFAC also sanctioned bank employee Omer Farooq Butt, accusing him of coaching front companies past compliance checks. Comments close 30 days after Federal Register publication. The action is part of Treasury's \"Operation Economic Outcast.\"",
+   "why": "It tightens the squeeze on Iran's access to dollars as the war continues.",
+   "source": "U.S. Treasury",
+   "url": "https://ofac.treasury.gov/recent-actions/20261202",
+   "tags": [
+    "sanctions",
+    "iran",
+    "treasury"
+   ],
+   "added_at": "2026-12-02T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-02-uae-quits-sudan-quad",
+   "section": "news",
+   "topic": "globe",
+   "region": "World",
+   "world_region": "africa",
+   "impact": 3,
+   "time": "2026-12-02T11:00:00-05:00",
+   "time_known": false,
+   "text": "The United Arab Emirates quit the four-nation Quad seeking to end Sudan's war, saying the U.S., Saudi Arabia and Egypt did not back its priorities.",
+   "detail": "The UAE Foreign Ministry said the withdrawal is effective immediately and that its role in Sudan will now be \"solely humanitarian.\" It said the group had not agreed on its call for an immediate, unconditional ceasefire and a civilian-led transition. In Brussels, Secretary of State Marco Rubio said the U.S. wants a 60- to 90-day humanitarian ceasefire and urged the UAE, Egypt and Saudi Arabia to press the sides they influence. The UAE denies U.N. findings that it armed the Rapid Support Forces. The war has displaced about 14 million people.",
+   "why": "The main diplomatic effort to end one of the world's worst humanitarian crises lost a key player.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/",
+   "tags": [
+    "sudan",
+    "uae",
+    "diplomacy"
+   ],
+   "notes": "Details checked against Al Jazeera (AFP/Reuters).",
+   "added_at": "2026-12-02T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-02-bennett-rejects-joint-list-government",
+   "section": "news",
+   "topic": "ballot",
+   "region": "World",
+   "world_region": "mideast",
+   "impact": 3,
+   "time": "2026-12-02T13:00:00-05:00",
+   "time_known": false,
+   "text": "Israel's anti-Netanyahu coalition hit a snag as Naftali Bennett said he would not back a minority government that depends on the Arab-led Joint List.",
+   "detail": "A day after signing a coalition deal with Prime Minister-designate Gadi Eisenkot, Bennett told a news conference that \"a government that relies on the Joint List will fall in a short time,\" citing the party's positions on Hamas and the Gaza war, and said hurting those who serve in the military is a red line in talks with ultra-Orthodox parties. Eisenkot's four-party bloc holds 48 of 120 Knesset seats, 13 short of a majority, and he had hoped to win a confidence vote with outside support or abstentions. His deadline is Dec. 6, with a possible 14-day extension.",
+   "why": "It makes it harder for Eisenkot to form a government and end Netanyahu's time in power.",
+   "source": "Haaretz",
+   "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-02/ty-article/.premium/bennett-says-he-will-oppose-eisenkot-led-govt-reliant-on-arab-led-joint-list/000001a2-3842-d763-a5aa-78fe2b920000",
+   "tags": [
+    "israel",
+    "coalition"
+   ],
+   "notes": "Quote per AFP (Arab News); details per World Israel News; Haaretz paywalled.",
+   "added_at": "2026-12-02T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-02-trump-clears-syria-military-aid",
+   "section": "news",
+   "topic": "whitehouse",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-02T08:45:00-05:00",
+   "time_known": false,
+   "text": "Syria became eligible for U.S. weapons and military services under a presidential determination by Trump published Wednesday.",
+   "detail": "Presidential Determination No. 2027-05, signed Nov. 20 and published in the Federal Register on Dec. 2, makes Syria eligible for defense articles and services under the Foreign Assistance Act and the Arms Export Control Act. It does not name any specific aid or sales. Reuters called it the latest step toward normalizing ties with the government of President Ahmed al-Sharaa.",
+   "why": "It opens the door to U.S. arms and military help for Syria's new government.",
+   "source": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
+   "tags": [
+    "syria",
+    "defense"
+   ],
+   "added_at": "2026-12-02T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-02-kharkiv-bus-station-strike",
+   "section": "news",
+   "topic": "conflict",
+   "region": "World",
+   "world_region": "europe",
+   "impact": 2,
+   "thread": "russia-ukraine",
+   "time": "2026-12-02T08:30:00-05:00",
+   "time_known": false,
+   "text": "A Russian missile hit a crowded bus station in Kharkiv during the morning rush, killing six and wounding at least 12, the mayor said; drones also damaged Germany's Kyiv embassy.",
+   "detail": "Ukraine said Russian attacks killed eight people in Kyiv, where a drone struck outside the German Embassy a day after Britain's ambassador's residence was damaged. German Foreign Minister Johann Wadephul said the attack would not deter Germany's support for Ukraine. At a NATO foreign ministers' meeting in Brussels, allies debated a Polish call to shoot down Russian missiles over western Ukraine before they reach NATO airspace.",
+   "why": "Russia keeps hitting cities and now diplomatic buildings as NATO weighs its response.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/",
+   "tags": [
+    "ukraine",
+    "russia",
+    "kharkiv"
+   ],
+   "notes": "Kyiv toll and embassy per BBC/POLITICO Europe.",
+   "added_at": "2026-12-02T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-02-ocean-county-nj-shootings",
+   "section": "news",
+   "topic": "security",
+   "region": "US",
+   "impact": 2,
+   "time": "2026-12-02T11:00:00-05:00",
+   "time_known": false,
+   "text": "A New Jersey police officer and two children were killed in a string of shootings in Ocean County before officers killed the suspected gunman, prosecutors said.",
+   "detail": "Barnegat Township Officer Evan Sands was shot while trying to arrest Landy Acevedo-Rodriguez, the suspect in the killing of two children found at a home in the Manahawkin section of Stafford Township, Ocean County Prosecutor Brad Billhimer said. Two adults were wounded. Lacey Township police shot the suspect dead; the state attorney general's office is investigating that shooting.",
+   "why": "A police officer killed in the line of duty and two children dead in one night of violence.",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/02/nyregion/new-jersey-shootings-officer.html",
+   "tags": [
+    "shooting",
+    "new-jersey",
+    "police"
+   ],
+   "notes": "Details per New Jersey Globe (prosecutor's announcement).",
+   "added_at": "2026-12-02T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-02-adp-november-76000",
+   "section": "money",
+   "money_beat": "jobs",
+   "topic": "jobs",
+   "region": "US",
+   "impact": 2,
+   "time": "2026-12-02T08:15:00-05:00",
+   "time_known": true,
+   "text": "Private employers added 76,000 jobs in November, ADP said, about in line with forecasts and up from 67,000 in October.",
+   "detail": "Education and health services led with 40,000 jobs, followed by leisure and hospitality (18,000), financial activities (13,000) and construction (12,000); manufacturing and professional services each lost 5,000. Pay for workers who stayed in their jobs rose 3.3% from a year earlier. The government's November jobs report comes Friday, with economists expecting 86,000 jobs and a 4.1% unemployment rate.",
+   "why": "It points to steady but slow hiring ahead of Friday's official jobs report and the Fed's Dec. 9 meeting.",
+   "source": "ADP",
+   "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+   "tags": [
+    "jobs",
+    "adp"
+   ],
+   "notes": "Consensus and BLS expectations per CNBC.",
+   "added_at": "2026-12-02T16:50:00-05:00"
+  },
   {
    "id": "2026-12-02-house-passes-permitting-overhaul",
    "section": "news",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:50:00-05:00",
+  "updated": "2026-12-01T21:45:00-05:00",
   "audits": [
     {
       "run": "2026-09-29T21:41:09-04:00",
@@ -491,6 +491,35 @@
       "checklist_changes": [
         "New evening line: thin weekend/holiday sweep of reuters.com/world + Reuters exclusives (Cloud One, Victoria, Myanmar)",
         "Next-steps line adds Netanyahu-Eisenkot rotation offer"
+      ]
+    },
+    {
+      "run": "2026-12-01T21:45:00-05:00",
+      "day": "2026-11-30 (plus 11/28-12/01 follow-ups)",
+      "reference_events": 22,
+      "missed": [
+        {
+          "id": "2026-11-28-uk-dwp-cyberattack",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "UK Department for Work and Pensions cyberattack took online benefits/pensions offline for millions from Nov 26 (confirmed Nov 28, Guardian); PM Andy Burnham told MPs Nov 30 it was likely AI-enabled (BBC https://www.bbc.co.uk/news/articles/cm0evxd9x850o, Guardian). Not in any edition Nov 28-Dec 1."
+        },
+        {
+          "id": "2026-11-30-bassam-al-hassan-arrest",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "Former Syrian Gen. Bassam al-Hassan, wanted for crimes against humanity and implicated in the Austin Tice disappearance, arrested in Beirut on a French warrant after living under U.S./Lebanese protection (NPR https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice, NYT). Not in Nov 30 evening or Dec 1 editions."
+        },
+        {
+          "id": "2026-12-01-greece-ministries-hack",
+          "impact": 2,
+          "should_have_caught": "evening",
+          "reason": "Greece's foreign and justice ministries hacked; national cybersecurity agency says a Chinese group may be behind it (Reuters https://www.reuters.com/legal/litigation/greek-agency-says-chinese-group-may-be-behind-cyberattack-government-ministries-2026-12-01/). Borderline impact 2-3."
+        }
+      ],
+      "notes": "Light audit of Nov 30 editions with Wikipedia Current events 11/29-30 and Just Security Early Edition 12/1. Covered: Sarkozy appeal, Kristersson, Duterte trial, Satna bus crash, Spain, ISF, Kim-Xi, Estonia border, UN Lebanon report, Netanyahu Iran strike report. Judged impact 2: Poland president vetoes abortion bills (Reuters 11/30), Caribbean boat strike (6 killed, toll 246), Pakistan troops to Saudi, Bolivia strike deployment, West Bank church attacks, Gagauzia governor.",
+      "checklist_changes": [
+        "New all-tasks line: foreign government cyberattacks (G20/NATO ministries, AI- or China/Russia-attributed) and arrests of wanted war-crimes suspects with a U.S. link"
       ]
     }
   ]

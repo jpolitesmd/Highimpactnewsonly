@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "threads": [
   {
    "id": "iran-war",
@@ -101,13 +101,13 @@
    "id": "trump-arch",
    "title": "Trump's Memorial Circle arch",
    "summary": "Lawsuits and approvals over the 250-foot arch President Trump wants to build at Memorial Circle near Arlington National Cemetery.",
-   "status": "active"
+   "status": "closed"
   },
   {
    "id": "east-potomac-golf",
    "title": "East Potomac golf course",
    "summary": "The court fight over President Trump's plan to close and rebuild Washington's public East Potomac golf course.",
-   "status": "active"
+   "status": "closed"
   },
   {
    "id": "us-outages",

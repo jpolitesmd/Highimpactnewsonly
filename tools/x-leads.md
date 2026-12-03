@@ -16,7 +16,7 @@ Already in items.json (not repeated as new leads): everything through the Dec. 3
 
 ## Watch (not yet a story)
 
-- Trump is expected to sign the permitting overhaul (House 249-, already in items.json as passed). Run only on signing, with the whitehouse.gov release or congress.gov law status. X's news feed says it was signed, but no White House or wire confirmation found at scan time.
+- Trump is expected to sign the permitting overhaul (passage by Congress is already in items.json). Run only on signing, with the whitehouse.gov release or congress.gov law status. X's news feed says it was signed, but no White House or wire confirmation found at scan time.
 - Senate S.J. Res. 209 (California ship at-berth waiver CRA): run only on final passage, with the senate.gov roll call.
 - Democratic senators (Duckworth, Kaine, Merkley) amendment to bar Pentagon funds for offensive Iran operations without congressional approval: run only on a vote.
 - NWS Storm Prediction Center severe/tornado risk Thursday for east Texas and northwest Louisiana; run only on damage or deaths.

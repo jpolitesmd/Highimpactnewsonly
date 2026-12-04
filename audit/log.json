@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:45:00-05:00",
+  "updated": "2026-12-03T21:45:00-05:00",
   "audits": [
     {
       "run": "2026-09-29T21:41:09-04:00",
@@ -520,6 +520,35 @@
       "notes": "Light audit of Nov 30 editions with Wikipedia Current events 11/29-30 and Just Security Early Edition 12/1. Covered: Sarkozy appeal, Kristersson, Duterte trial, Satna bus crash, Spain, ISF, Kim-Xi, Estonia border, UN Lebanon report, Netanyahu Iran strike report. Judged impact 2: Poland president vetoes abortion bills (Reuters 11/30), Caribbean boat strike (6 killed, toll 246), Pakistan troops to Saudi, Bolivia strike deployment, West Bank church attacks, Gagauzia governor.",
       "checklist_changes": [
         "New all-tasks line: foreign government cyberattacks (G20/NATO ministries, AI- or China/Russia-attributed) and arrests of wanted war-crimes suspects with a U.S. link"
+      ]
+    },
+    {
+      "run": "2026-12-03T21:45:00-05:00",
+      "day": "2026-12-03 (plus 12/02 cross-check)",
+      "reference_events": 30,
+      "missed": [
+        {
+          "id": "2026-12-03-scotus-maine-vaccine-emergency",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "SCOTUS denied an emergency application to force Maine to let an unvaccinated eighth grader attend school despite no religious exemption; Alito and Gorsuch would have granted (USA Today https://www.usatoday.com/story/news/politics/2026/12/03/supreme-court-religious-vaccination-exemption-school/93026355007/, 12/03/26 miscellaneous order). Posted ~4:26 p.m. ET, near lock."
+        },
+        {
+          "id": "2026-12-03-edmundo-gonzalez-returns",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "Edmundo González, recognized by the U.S. as winner of Venezuela's 2024 election, ended 27 months of exile in Spain and arrived in Caracas (NYT https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html, Bloomberg, El País). We ran Machado's return."
+        },
+        {
+          "id": "2026-12-03-kim-keon-hee-sentence-final",
+          "impact": 2,
+          "should_have_caught": "morning",
+          "reason": "South Korea's Supreme Court upheld ex-first lady Kim Keon Hee's 5-year prison term in the gifts-for-favors case (AP https://apnews.com/article/south-korea-kim-keon-hee-prison-gifts-874fa43cb39ad60ebffcd7fc0a6b8951, Reuters, Yonhap). Borderline."
+        }
+      ],
+      "checklist_changes": [
+        "Supreme Court evening line: emergency-application rulings with dissents = impact 3; near-lock orders go next morning",
+        "Leaders line: exiled opposition leaders returning and top-court final rulings on ex-leaders/families"
       ]
     }
   ]

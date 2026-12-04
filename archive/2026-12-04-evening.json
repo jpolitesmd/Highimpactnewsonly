@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-04",
+ "edition": "evening",
+ "subject": "Friday, Dec 4 - Evening edition",
+ "published": "2026-12-04T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-04-bolton-sentenced-six-months",
+   "section": "news",
+   "text": "John Bolton, President Trump's former national security adviser, was sentenced to six months in federal prison for mishandling classified information.",
+   "detail": "U.S. District Judge Theodore Chuang in Greenbelt, Md., also ordered the 78-year-old to pay a $2.25 million fine, the Justice Department said. Bolton had pleaded guilty in June to retaining national defense information; prosecutors said he put Top Secret material into diary-style notes and sent them to two family members over personal email and a messaging app, and kept copies at his Bethesda home. Prosecutors sought five years; his lawyers sought probation. The judge called probation \"insufficient.\" Bolton told the court he had \"erred seriously\" and was sorry. His lawyer, Abbe Lowell, said the term was \"far below what the government sought.\"",
+   "why": "A former national security adviser and outspoken Trump critic is going to prison under the Espionage Act.",
+   "impact": 4,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-04T11:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. Department of Justice",
+   "url": "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act"
+  },
+  {
+   "id": "2026-12-04-stocks-fall-nvidia-filing-report",
+   "section": "money",
+   "text": "Stocks fell sharply Friday as Nvidia sank 7.8% on a report it will delay its quarterly SEC filing, with the Nasdaq down 2.4%.",
+   "detail": "The S&P 500 fell 1.5% to 7,297.07, the Dow lost 0.8% and the Nasdaq composite dropped 2.4% to about 24,187, AP reported; all three still posted a second straight weekly gain. Nvidia closed at $138.81 after Semafor reported the company was likely to miss Friday's deadline for its 10-Q; as of late afternoon SEC records showed neither the report nor a late-filing notice, and Nvidia did not comment. AMD fell about 8% and Intel more than 7%. A Wall Street Journal report that OpenAI's annualized revenue stalled near $50 billion also weighed on AI stocks, as did a weak jobs report.",
+   "why": "Doubts about AI spending and Nvidia's disclosures are now hitting the broad market that many retirement accounts track.",
+   "impact": 4,
+   "topic": "markets",
+   "region": "US",
+   "time": "2026-12-04T16:00:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06"
+  },
+  {
+   "id": "2026-12-04-tsmc-100-billion-arizona",
+   "section": "money",
+   "text": "TSMC will invest another $100 billion in Arizona, bringing its U.S. total to $365 billion, CEO C.C. Wei said as President Trump attended a groundbreaking.",
+   "detail": "The announcement came at the groundbreaking for the fifth phase of TSMC's Phoenix campus, which is to make chips at 2 nanometers and below and add advanced-packaging plants. Wei said the campus is expected to create 18,000 direct jobs. Trump called it \"the single largest industrial investment in American history.\" Separately, SK Hynix's U.S. unit Solidigm dropped its planned $45 billion memory-chip plant near Utica, N.Y.; Gov. Kathy Hochul's office said it was disappointed.",
+   "why": "It moves more of the world's most advanced chipmaking onto U.S. soil.",
+   "impact": 3,
+   "topic": "factory",
+   "region": "US",
+   "time": "2026-12-04T14:30:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06"
+  },
+  {
+   "id": "2026-12-04-scotus-denies-hasan-stay",
+   "section": "news",
+   "text": "Nidal Hasan's firing-squad execution for the 2009 Fort Hood killings can go ahead Saturday after the Supreme Court refused to halt it.",
+   "detail": "The unsigned order, on an application referred by Justice Gorsuch, gave no reasons and listed no dissents. Hasan, a former Army major and psychiatrist, killed 13 people and wounded more than 30. A Kansas federal judge paused the execution Monday so Hasan's new lawyers, including the ACLU, could seek post-conviction review; the 10th Circuit lifted that pause Wednesday. It would be the U.S. military's first execution since 1961.",
+   "why": "It clears the way for the first military execution in 65 years.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-04T14:15:00-05:00",
+   "time_known": false,
+   "source": "Supreme Court of the United States (order list)",
+   "url": "https://www.supremecourt.gov/orders/courtorders/120426zr_c18e.pdf"
+  },
+  {
+   "id": "2026-12-04-kennedy-center-can-close",
+   "section": "news",
+   "text": "The Kennedy Center can close for about two years of renovations, a federal judge ruled, though he kept a ban on adding President Trump's name to the building.",
+   "detail": "U.S. District Judge Christopher Cooper lifted the part of his injunction blocking the closure after finding the Trump-aligned board had considered alternatives, and warned against demolition. The board voted in September to close the center for repairs. The Kennedy Center Honors on Monday, Dec. 7, had already been moved to Capital One Arena. Cooper wrote that government lawyers had urged him to treat Trump's public statements like those of \"a splenetic uncle at Thanksgiving dinner.\"",
+   "why": "The nation's official performing arts center goes dark for two years.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-04T13:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/kennedy-center-donald-trump-07ed3d23ac606f03d5d3395ed42899c1"
+  },
+  {
+   "id": "2026-12-04-refugee-detention-policy-vacated",
+   "section": "news",
+   "text": "The Trump administration's policy of detaining refugees who lack green cards after a year in the U.S. was struck down by a federal judge in Massachusetts.",
+   "detail": "U.S. District Judge Richard Stearns vacated the DHS policy, adopted in February, and certified a class, ruling that the Refugee Act creates no stand-alone power to detain refugees just because their status has not been adjusted. He said DHS may still detain refugees under other provisions of immigration law. The policy had been paused since March; plaintiffs, including six refugees and two resettlement agencies, said more than 180,000 refugees nationwide could have been held. The government did not say whether it will appeal.",
+   "why": "Refugees waiting on stalled green-card applications can no longer be jailed for that reason alone.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-04T12:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. District Court for the District of Massachusetts (order)",
+   "url": "https://democracyforward.org/wp-content/uploads/2026/12/ECF-102-Jean-A-Order.pdf"
+  },
+  {
+   "id": "2026-12-04-flu-surges-30-states",
+   "section": "health",
+   "text": "Flu is surging across the U.S., with 30 states reporting high or very high levels of flu-like illness last week, nearly double the week before, the CDC said.",
+   "detail": "The CDC estimates at least 6.4 million illnesses and 4,800 deaths from flu so far this season. Experts said Thanksgiving gatherings likely added to the spread. Flu, COVID-19 and RSV vaccines are available, and health officials still advise getting a flu shot.",
+   "why": "Flu season is ramping up fast ahead of the December holidays.",
+   "impact": 3,
+   "topic": "health",
+   "region": "US",
+   "time": "2026-12-04T12:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/flu-season-cdc-ac45cd8839904e43aa00f332c198d1c8"
+  },
+  {
+   "id": "2026-12-04-november-jobs-report-loss",
+   "section": "money",
+   "text": "U.S. employers cut 6,000 jobs in November, the government said, far short of forecasts, while the unemployment rate edged down to 4.0%.",
+   "detail": "Economists had expected about 90,000 new jobs, AP reported. Revisions cut 78,000 jobs from September and October: September now shows +3,000 and October +144,000. Health care added 17,000 and manufacturing 13,000, while couriers and messengers lost 22,000. Average hourly pay rose 0.2% to $38.10, up 3.0% from a year earlier. Labor force participation was 61.8%. The Federal Reserve meets next week.",
+   "why": "Hiring has stalled heading into the Fed's Dec. 9 decision.",
+   "impact": 3,
+   "topic": "jobs",
+   "region": "US",
+   "time": "2026-12-04T08:30:00-05:00",
+   "time_known": true,
+   "source": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 8
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-04",
+   "when": "8:30 a.m. ET",
+   "text": "November jobs report (Employment Situation), 8:30 a.m. ET.",
+   "detail": "Release date per the BLS December 2026 schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "when": "9 p.m. ET",
+   "text": "Nasdaq begins 23-hour weekday stock trading.",
+   "detail": "Per Nasdaq's announcement; trading opens Sunday night.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "when": "2:00 p.m. ET",
+   "text": "Fed interest-rate decision and new economic projections, ending the Dec. 8-9 meeting.",
+   "detail": "Meeting dates per the Fed's FOMC calendar; this meeting includes a Summary of Economic Projections.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

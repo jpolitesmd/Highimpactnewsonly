@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-04-evening",
+   "date": "2026-12-04",
+   "edition": "evening",
+   "count": 8,
+   "lead": "John Bolton, President Trump's former national security adviser, was sentenced to six months in federal prison for mishandling classified information."
+  },
+  {
    "key": "2026-12-04-morning",
    "date": "2026-12-04",
    "edition": "morning",
@@ -911,5 +918,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-04T05:33:47-05:00"
+ "updated": "2026-12-04T16:34:19-05:00"
 }

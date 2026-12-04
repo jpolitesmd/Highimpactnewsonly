@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:50:00-05:00",
+  "updated": "2026-12-04T16:50:00-05:00",
   "block": {
     "start": "2026-11-23",
     "end": "2026-12-06",
@@ -8,34 +8,22 @@
   "source": "SpaceX launch schedule (spacex.com/launches) and SpaceX mission pages; NASA launch schedule",
   "launches": [
     {
-      "date": "2026-12-04",
-      "sort": "07:55",
-      "time": "7:55–8:24 a.m. window",
-      "rocket": "Falcon 9",
-      "mission": "MDA CHORUS",
-      "site": "SLC-40, Cape Canaveral Space Force Station, Fla.",
-      "url": "https://www.spacex.com/launches/mdachorus",
-      "note": "Backup: Sat., Dec. 5, same window"
-    },
-    {
-      "date": "2026-12-04",
-      "sort": "15:02",
-      "time": "3:02–6:02 p.m. window",
+      "date": "2026-12-05",
+      "sort": "14:48",
+      "time": "2:48 p.m.",
       "rocket": "Falcon 9",
       "mission": "NROL-132",
       "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
-      "url": "https://www.spacex.com/launches/nrol132",
-      "note": "Backup: Sun., Dec. 6, 2:48 a.m."
+      "url": "https://www.spacex.com/launches/nrol132"
     },
     {
-      "date": "2026-12-06",
-      "sort": "10:54",
-      "time": "10:54 a.m.",
+      "date": "2026-12-07",
+      "sort": "10:50",
+      "time": "10:50 a.m.",
       "rocket": "Falcon 9",
       "mission": "OneWeb Launch 21",
       "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
-      "url": "https://www.spacex.com/launches/oneweblaunch21",
-      "note": "Backup Monday, Dec. 7, at 10:50 a.m."
+      "url": "https://www.spacex.com/launches/oneweblaunch21"
     }
   ]
 }

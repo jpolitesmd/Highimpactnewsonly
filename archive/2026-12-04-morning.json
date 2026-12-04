@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-04",
+ "edition": "morning",
+ "subject": "Friday, Dec 4 - Morning edition",
+ "published": "2026-12-04T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-03-chutkan-blocks-trump-arch",
+   "section": "news",
+   "text": "President Trump's planned 250-foot triumphal arch near Arlington National Cemetery was blocked again, this time by a second federal judge.",
+   "detail": "U.S. District Judge Tanya Chutkan in Washington granted two preliminary injunctions late Thursday, in a suit by three Vietnam War veterans and a retired architectural historian and in one by Virginia and the District of Columbia; her earlier temporary restraining order ran until Dec. 3. Nine Kennedy family members joined the case, saying the arch would block views of their family's graves. A separate injunction by U.S. District Judge Leonie Brinkema in Alexandria, Va., on Nov. 20 already paused the project. Challengers say the arch needs approval from Congress; the administration says a 1925 law authorized work at Memorial Circle.",
+   "why": "Two courts now stand in the way of one of Trump's signature projects for the capital.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-03T21:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/trump-arch-lawsuit-washington-judge-b73eed213761e2a0d1eebf7b19f70d4c"
+  },
+  {
+   "id": "2026-12-04-kospi-plunges-openai-report",
+   "section": "money",
+   "text": "South Korea's main stock index plunged 5% Friday after a report that OpenAI is missing its revenue targets revived doubts about AI spending.",
+   "detail": "The KOSPI fell 276.72 points, or 5.01%, to 5,241.55, ending a six-session winning streak after opening higher; the exchange briefly halted program selling. Samsung Electronics fell 6.07% and SK hynix 6.28%, and foreign investors sold a net 957.9 billion won ($725 million) of shares. The Wall Street Journal reported that OpenAI's fourth-quarter revenue is falling short of its internal target because of sluggish sales of its latest GPT model. Bitcoin also kept sliding after hitting a two-year low Thursday.",
+   "why": "Chipmakers in Seoul are a bellwether for the AI trade that has driven U.S. stock gains.",
+   "impact": 3,
+   "topic": "markets",
+   "region": "World",
+   "time": "2026-12-04T01:30:00-05:00",
+   "time_known": true,
+   "source": "Yonhap",
+   "url": "https://en.yna.co.kr/view/AEN20261204005352320"
+  },
+  {
+   "id": "2026-12-03-edmundo-gonzalez-returns-venezuela",
+   "section": "news",
+   "text": "Edmundo González, the U.S.-recognized winner of Venezuela's 2024 presidential vote, returned to Caracas after more than two years in exile in Spain.",
+   "detail": "González, 77, arrived late Thursday at the airport in Maiquetía with his wife and was met by fellow opposition leader María Corina Machado, who returned Oct. 25, as crowds of supporters chanted \"Freedom!\" He left in September 2024 after authorities issued a warrant for his arrest. The opposition published voting records showing he beat Nicolás Maduro, and the U.S., the European Parliament and many Latin American countries recognized him as the winner. Maduro was captured in a U.S. military operation in January and is held in New York. Machado is pushing for a presidential election next year.",
+   "why": "Venezuela's two main opposition leaders are now both back home as the country weighs a new election.",
+   "impact": 3,
+   "topic": "globe",
+   "region": "World",
+   "time": "2026-12-03T19:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/americas/venezuelan-opposition-leader-gonzalez-returning-home-spain-2026-12-03/"
+  },
+  {
+   "id": "2026-12-03-senate-overturns-california-harbor-craft-rule",
+   "section": "news",
+   "text": "California's clean-air rule for tugboats, ferries and other harbor craft would be overturned under a resolution the Senate passed 50-39, sending it to President Trump.",
+   "detail": "H.J.Res. 213 uses the Congressional Review Act to cancel EPA's approval of California's commercial harbor craft regulations, part of the state's nonroad engine pollution standards; the House passed it 214-208 in September. Republicans Bill Cassidy and John Curtis voted no, as they did earlier Thursday on the companion ship-at-berth resolution. In a separate vote, the Senate rejected 36-51 a Democratic bid to take up S.J.Res. 204, which would have reversed the Trump administration's rollback of the definition of \"harm\" under the Endangered Species Act. The Senate also voted 51-36 to limit debate on S.Res. 979, a package of 103 nominees, setting a final vote for Monday at 5:30 p.m.",
+   "why": "It is the second California port-pollution rule Congress has voted to cancel in one day, both now headed to the president.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-03T18:22:00-05:00",
+   "time_known": true,
+   "source": "U.S. Senate (roll call vote 291)",
+   "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00291.htm"
+  },
+  {
+   "id": "2026-12-03-washington-trans-sports-ban-halted",
+   "section": "news",
+   "text": "Washington's voter-approved ban on transgender girls in girls school sports was put on hold by a state judge the day enforcement was to begin.",
+   "detail": "King County Superior Court Judge Maureen McKee ruled Thursday. Initiative 638, passed in November with 56% of the vote, requires every athlete in girls sports to get a health provider to certify her sex at birth, a rule not found in other states' bans. Challengers, including parents of transgender athletes and the state teachers union, say that violates Washington's Equal Rights Amendment because boys face no such check. Alliance Defending Freedom, defending the law for Female Athletes United, says federal law already protects female athletes. The U.S. Supreme Court ruled in June that such bans are constitutional but did not address sex verification.",
+   "why": "It halts mid-season rules that thousands of girls and their doctors were scrambling to follow.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-03T17:30:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/transgender-girls-sports-washington-medical-proof-2585cfa9f4998c4505e9940ad6c373d5"
+  },
+  {
+   "id": "2026-12-03-bitcoin-two-year-low-quantum-warning",
+   "section": "finance",
+   "text": "Bitcoin sank to its lowest price since August 2024 after the NSA urged an immediate move to quantum-resistant encryption, citing discoveries by AI companies.",
+   "detail": "Bitcoin fell as low as about $50,800, down roughly 15% at one point, and traded near $52,000 late Thursday, about 60% below its October 2025 record; the total crypto market dropped below $2 trillion. The NSA on Wednesday told operators of national security systems to \"immediately accelerate\" the switch to post-quantum cryptography, and a joint NSA, CISA and White House statement said AI companies had disclosed discoveries affecting some cryptography in use, while saying they are not an immediate, widespread threat. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the guidance. Strategy shares fell 15% and Coinbase 10%, while Palo Alto Networks, CrowdStrike and Zscaler rose about 14%. The S&P 500 edged up 0.1%, the Dow fell 0.2% and the Nasdaq rose 0.3%.",
+   "why": "Officials say the encryption behind banking, the internet and crypto wallets needs upgrading sooner than planned.",
+   "impact": 4,
+   "topic": "coin",
+   "region": "US",
+   "time": "2026-12-03T16:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
+  },
+  {
+   "id": "2026-12-03-trump-signs-permitting-overhaul",
+   "section": "news",
+   "text": "The permitting overhaul H.R. 2347 is now law: President Trump signed it, setting deadlines on environmental reviews to speed power lines, plants and pipelines.",
+   "detail": "Trump signed the Bipartisan American Affordability and Jobs Act of 2026 at the Interior Department on Thursday, after the Senate passed it 62-33 last month and the House cleared it Tuesday with 46 Democrats joining most Republicans. The roughly 500-page law streamlines reviews under the National Environmental Policy Act, the Clean Water Act, the Endangered Species Act and the National Historic Preservation Act, sets a two-year target for major environmental reviews, expands federal power over interstate transmission lines, speeds onshore and offshore energy projects, makes large data centers pay more of the grid upgrades they need, and limits when approvals can be revoked or challenged in court. It also makes non-punitive damages for sexual assault tax-free. Critics say it weakens environmental protections and safeguards for sacred Native American sites.",
+   "why": "Power plants, transmission lines, mines and data centers across the country should get faster approvals and face fewer lawsuits.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-03T14:45:00-05:00",
+   "time_known": false,
+   "source": "The White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+  },
+  {
+   "id": "2026-12-03-huang-senate-hearing-smuggling",
+   "section": "news",
+   "text": "Nvidia CEO Jensen Huang conceded under oath that the company's AI chips have likely been smuggled into China, as senators of both parties condemned him.",
+   "detail": "In more than three hours before the Senate Banking Committee, his first public testimony since he was ousted and then reinstated, Huang said he did not tell Nvidia's board about his affair with Alice Huang, the former Megaspeed executive described as an alleged Chinese intelligence asset, and said he \"did not believe\" Megaspeed was diverting chips. Ranking member Elizabeth Warren, due to chair the panel in January, said he appeared to have lied to the public, the government and investors; Sen. Chris Van Hollen said he should not be CEO, and Republicans including Jim Banks and John Kennedy also criticized him. Huang confirmed calls from President Trump and Vice President Vance after his ouster. Nvidia said his testimony showed its commitment to national security. Its shares ended down nearly 1%.",
+   "why": "Bipartisan anger raises the odds of new export-control laws and more pressure on the leadership of one of the world's most valuable companies.",
+   "impact": 4,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-12-03T13:30:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df"
+  },
+  {
+   "id": "2026-12-03-scotus-denies-maine-vaccine-exemption-bid",
+   "section": "news",
+   "text": "Maine's school vaccine law, which allows no religious exemption, stays in force for an unvaccinated eighth grader after the Supreme Court denied an emergency bid.",
+   "detail": "The unsigned order in We The Patriots USA v. Makin (26A701) refused to force a school district to enroll the son of James Childs, who objects to vaccines on religious grounds, while the case continues. Justices Samuel Alito and Neil Gorsuch said they would have granted the request as to Childs. Maine repealed religious and philosophical exemptions in 2019; lower courts, including a divided 1st Circuit panel on Nov. 3, refused to block the law. The court is weighing whether to hear Amish schools' challenge to New York's similar rules.",
+   "why": "It signals the justices are not yet ready to force states to restore religious opt-outs from school vaccines.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-03T16:26:00-05:00",
+   "time_known": false,
+   "source": "Supreme Court of the United States (docket 26A701)",
+   "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26a701.html"
+  },
+  {
+   "id": "2026-12-03-senate-banking-authorizes-lutnick-subpoena",
+   "section": "news",
+   "text": "Commerce Secretary Howard Lutnick can be subpoenaed if he skips a Dec. 17 hearing on Nvidia chips reaching China, the Senate Banking Committee voted.",
+   "detail": "The committee approved the authorization by voice vote after Jensen Huang's hearing Thursday, on a motion by Republican Sen. Thom Tillis; Democratic Sen. Ruben Gallego wrote the subpoena. It lets Chairman Tim Scott issue the subpoena without another vote. Lutnick had backed out of a Dec. 10 hearing and was offered for a closed-door interview before posting Wednesday that he would testify publicly on the 17th. His department enforces chip export controls and resisted listing Megaspeed, the firm tied to Huang's affair.",
+   "why": "A Republican-led panel moving to compel a sitting Cabinet secretary is rare.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-03T13:30:00-05:00",
+   "time_known": false,
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/"
+  },
+  {
+   "id": "2026-12-03-kim-keon-hee-five-year-term-final",
+   "section": "news",
+   "text": "Former South Korean first lady Kim Keon Hee's five-year prison term for taking luxury gifts in exchange for favors was made final by the Supreme Court.",
+   "detail": "The court upheld her convictions Thursday for accepting jewelry, a golden turtle ornament and a painting worth about $100,000 from people seeking posts and favors, and kept the appeals court's acquittals on a watch and a replica painting that cut her term from seven years. It came two weeks after the court finalized a separate four-year term for stock manipulation and Unification Church-linked bribery. Her husband, ex-President Yoon Suk Yeol, is serving life for his 2024 martial law declaration. Kim, in custody since August 2025, denies wrongdoing; her lawyer said they respect the ruling.",
+   "why": "It closes a major corruption case from Yoon's presidency.",
+   "impact": 2,
+   "topic": "court",
+   "region": "World",
+   "time": "2026-12-02T21:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/south-koreas-supreme-court-upholds-5-year-prison-term-former-first-lady-kim-2026-12-03/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 5
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  },
+  {
+   "heading": "Catching up",
+   "count": 1
+  }
+ ],
+ "also": [],
+ "week": [
+  {
+   "id": "2026-12-02-senate-passes-epstein-files-act-ii",
+   "section": "news",
+   "text": "The second Epstein files bill passed Congress, as the Senate approved it without objection, sending President Trump a measure letting victims and prosecutors sue over withheld records.",
+   "detail": "Sen. Jeff Merkley (D-Ore.) won unanimous consent for H.R. 185, the Epstein Files Transparency Act II, at 11:47 a.m., less than a day after the House passed it 419-4. The bill would let Epstein survivors, state prosecutors and members of Congress sue the Justice Department for delaying, redacting or withholding files the 2025 law required it to release. Senate Democratic leader Chuck Schumer said the administration still has not released more than half the files. Trump has not said whether he will sign or veto it; if he does neither, it becomes law after 10 days, not counting Sundays. The White House says the department has released millions of documents.",
+   "why": "It gives Epstein victims and prosecutors a way to force the release of the remaining files in court.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-02T11:47:00-05:00",
+   "time_known": true,
+   "source": "U.S. Senate Daily Press Gallery",
+   "url": "https://www.dailypress.senate.gov/wednesday-december-2-2026/"
+  },
+  {
+   "id": "2026-12-02-house-passes-permitting-overhaul",
+   "section": "news",
+   "text": "The permitting overhaul that speeds approvals for power lines, pipelines and data centers passed Congress, as the House voted 249-176 to send it to President Trump.",
+   "detail": "The House agreed to the Senate-passed H.R. 2347, the Bipartisan American Affordability and Jobs Act, Tuesday evening (roll call 332). 202 Republicans, 46 Democrats and one independent voted yes; 11 Republicans and 165 Democrats voted no. The Senate passed it 62-33 on Nov. 20. The bill sets deadlines for reviews under the National Environmental Policy Act, exempts projects with limited federal involvement from those reviews, generally requires lawsuits against approvals to be filed within 150 days, limits states' power to block pipelines under the Clean Water Act and speeds approval of interstate power lines. Data-center developers would have to pay for the power lines and generation they need rather than pass the costs to consumers, and report their power use to the Energy Information Administration. Trump, who backs the bill, praised the vote on Truth Social. Democratic leaders and environmental groups say it goes too far in rolling back environmental protections.",
+   "why": "It is the biggest change in decades to how energy and infrastructure projects win federal approval, and it becomes law once Trump signs it.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-01T17:53:00-05:00",
+   "time_known": true,
+   "source": "U.S. House Clerk (roll call 332)",
+   "url": "https://clerk.house.gov/Votes/2026332"
+  },
+  {
+   "id": "2026-12-01-schumer-reelected-democratic-leader",
+   "section": "news",
+   "text": "Chuck Schumer will stay as Senate Democratic leader and become majority leader in January after senators rejected Chris Van Hollen's challenge in a secret ballot.",
+   "detail": "The vote was 38-12, according to three people familiar with the outcome, AP reported. Van Hollen, backed by progressive groups after Democrats' big November wins, argued the party needed a new face after Schumer's decade as leader; Sens. Markey, Welch and Sanders and several senators-elect said they backed him. Afterward the two appeared together and urged unity; Schumer said he gave no assurances about retiring before 2028. Democrats will hold 56 Senate seats next year. President Trump said Schumer \"deserves it\" and that he sees room to make deals.",
+   "why": "Schumer will run the Senate, and its agenda and investigations, for the rest of Trump's term.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-01T10:30:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/live/congress-democrats-leadership-schumer-van-hollen-news-updates-12-01-2026"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-04",
+   "when": "8:30 a.m. ET",
+   "text": "November jobs report (Employment Situation), 8:30 a.m. ET.",
+   "detail": "Release date per the BLS December 2026 schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "when": "9 p.m. ET",
+   "text": "Nasdaq begins 23-hour weekday stock trading.",
+   "detail": "Per Nasdaq's announcement; trading opens Sunday night.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "when": "2:00 p.m. ET",
+   "text": "Fed interest-rate decision and new economic projections, ending the Dec. 8-9 meeting.",
+   "detail": "Meeting dates per the Fed's FOMC calendar; this meeting includes a Summary of Economic Projections.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

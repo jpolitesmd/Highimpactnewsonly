@@ -1,43 +1,48 @@
 # X big-story leads
 
-Scan: Friday, Dec. 4, 2026, about 12:30 p.m. EST (midday scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's U.S. trends, news feed and post counts for roughly the 12 to 24 hours before the scan. U.S. trends at midday are mostly holidays, sports and entertainment; the news-related trends are "John Bolton", "Havana/La Habana", "10-Q" (Trump Media filing) and "6,000 in November" (jobs report).
+Scan: Friday, Dec. 4, 2026, about 4:30 p.m. EST (pre-evening scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's U.S. trends, news feed and post counts for roughly the 12 hours before the scan. News-related U.S. trends now: "John Bolton" (about 35,000 posts), "Cuba" (about 88,000), "Havana", "Chip" (about 62,000), "TSMC", "Minneapolis".
 
-Already in items.json (not repeated as new leads): everything through the Dec. 4 morning edition, including Edmundo González's return, the SCOTUS Maine vaccine denial, the Lutnick subpoena authorization, the KOSPI/OpenAI selloff, Schumer's re-election as leader (Dec. 1), the school-meals/ultraprocessed-food proposal (Dec. 2) and the Dec. 2 LNG tanker hit in Hormuz.
+Already in items.json (not repeated as new leads): everything through the Dec. 4 morning edition (González's return, SCOTUS Maine vaccine denial, Lutnick subpoena authorization, KOSPI/OpenAI selloff, Kim Keon Hee sentence, Washington trans-sports injunction, Trump arch block, California harbor-craft resolution).
 
-## New this scan (12:30 p.m. EST)
+## New this scan (4:30 p.m. EST)
 
-- **New (Money/Economy), evening lead candidate: The U.S. economy lost 6,000 jobs in November (essentially unchanged), and the unemployment rate edged down to 4.0%.** Confirmed fact: BLS Employment Situation, Dec. 4 (https://www.bls.gov/news.release/empsit.nr0.htm ); Reuters (https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/ ). Pull the prior-month revisions and wage figures from the BLS release itself (X posts cite combined downward revisions of 78,000; verify before use). Fold in the Dec. 3 jobless-claims low (181,000, DOL) from the pre-morning scan. Likely impact 3-4. Suggested section: Money. Trending: moderate-to-hard (about 11,000 posts on the jobs report today; "6,000 in November" is a U.S. trend; widely covered by major outlets and market accounts). Seen 12:30 p.m. EST.
+- **New (Courts/Government), evening lead candidate: John Bolton was sentenced to six months in federal prison for keeping and sharing classified information.** Confirmed fact: Judge Theodore Chuang (D. Md.) imposed six months; prosecutors had sought five years. DOJ (https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act ); AP (https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842 ). Take the fine, forfeiture and surrender date from the DOJ release (X posts cite a $2.25 million fine; verify). Likely impact 3, +1 trending bump = 4. Suggested section: Government/Courts. Trending: hard ("John Bolton" is the top U.S. news trend, about 35,000 posts; widely covered by major outlets). Seen 4:30 p.m. EST.
 
-- **New (World/Cuba): A small, unidentified plane dropped leaflets titled "The Declaration of Independence of the Cuban People" over central Havana on Friday; President Díaz-Canel condemned it as an escalation.** Confirmed fact: Bloomberg (https://www.bloomberg.com/news/articles/2026-12-04/cuban-leader-denounces-plane-dropping-leaflets-over-havana ); Miami Herald (https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318396845.html ); CBC (https://www.cbc.ca/news/world/cuba-us-relations-flyovers-9.7448240 ). Prefer Cuba's foreign ministry (cubaminrex.cu) or Díaz-Canel's statement, plus any U.S. (State Department/FAA) response; swap to AP/Reuters if they publish. Do not say who flew it unless an official or wire source does. Likely impact 2-3. Suggested section: World. Trending: moderate (about 9,000 posts today; "La Habana" and "Havana" are U.S. trends). Seen 12:30 p.m. EST.
+- **New (Money/Markets): Stocks fell sharply Friday as Nvidia sank about 8% on a report its quarterly filing will be delayed; S&P 500 -1.47% to 7,297.07, Nasdaq -2.36% to 24,187.18, Dow -0.76% to 50,766.17.** Confirmed fact: AP index close (https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06 ); Reuters (via Investing.com https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825 ). Nvidia has NOT confirmed a delay (Semafor report); check SEC EDGAR for an NT 10-Q (Form 12b-25) before saying it is late. Pair with the jobs report below and bitcoin below $50,000 if confirmed. Likely impact 3, +1 trending = 4. Suggested section: Money. Trending: hard (about 30,000 posts on Nvidia in 12 hours; "Chip" is a U.S. trend). Seen 4:30 p.m. EST.
+
+- **New (Money/Tech): TSMC announced another $100 billion U.S. investment, bringing its planned U.S. total to $365 billion, as President Trump attended the groundbreaking of its fifth Phoenix fab phase.** Confirmed fact: Reuters (via Investing.com https://www.investing.com/news/stock-market-news/tsmc-to-invest-additional-100-billion-in-us-5067918 ); AP (https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06 ). Prefer TSMC's own release (pr.tsmc.com) or whitehouse.gov. Likely impact 3. Suggested section: Money. Trending: moderate ("TSMC" is a U.S. trend; about 750 posts on TSMC Arizona). Seen 4:30 p.m. EST.
+
+- **New (Money/Tech): SK Hynix's U.S. unit Solidigm dropped its planned $45 billion NAND chip factory in Marcy, N.Y.** Confirmed fact: CNBC (https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html ); Nikkei (https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-drops-plans-for-45bn-chip-factory-in-new-york ). Prefer Gov. Hochul's statement (governor.ny.gov) or wire. Could pair with the TSMC item. Likely impact 2-3. Suggested section: Money. Trending: low (about 90 posts). Seen 4:30 p.m. EST.
+
+- **New (World/Asia): A Seoul appeals court cut former President Yoon Suk Yeol's sentence in the North Korea drone case from 30 to 23 years.** Confirmed fact: Reuters via ThePrint (https://theprint.in/world/south-korea-court-reduces-yoons-jail-sentence-in-north-korea-drone-case-to-23-years-yonhap-reports/3117461/ ); Yonhap (https://sp.yna.co.kr/view/ASP20261204001900883 ). Likely impact 2. Suggested section: World. Trending: low. Seen 4:30 p.m. EST.
+
+- **New (World/Ukraine): Russian ballistic missiles struck Kyiv Friday evening, killing at least two and injuring up to 12, per Ukrainian officials.** Confirmed fact: Ukrinform (https://www.ukrinform.ua/rubric-regions/4191877-balisticnij-udar-po-kievu-kilkist-zagiblih-zrosla-do-dvoh-postrazdalih-do-vosmi.html ); Kyiv Independent (https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/ ). Tolls are rising; use the Kyiv City Military Administration or wire figure at lock. Apply the Russia-Ukraine rule in task-rules.md (no trending bump override). Likely impact 2. Suggested section: World. Trending: low (about 100 posts). Seen 4:30 p.m. EST.
+
+## Carried from the midday scan (still not in items.json)
+
+- **Jobs report (Money), evening lead candidate:** U.S. lost 6,000 jobs in November; unemployment edged down to 4.0%. BLS (https://www.bls.gov/news.release/empsit.nr0.htm ); Reuters (https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/ ). Pull revisions and wages from BLS. Likely impact 3-4. Trending: moderate-to-hard.
+- **Havana leaflet flight (World):** a small unidentified plane dropped "Declaration of Independence of the Cuban People" leaflets over Havana; Díaz-Canel condemned it. Bloomberg (https://www.bloomberg.com/news/articles/2026-12-04/cuban-leader-denounces-plane-dropping-leaflets-over-havana ); Miami Herald (https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318396845.html ). Do not say who flew it unless an official or wire source does. Likely impact 2-3. Trending: moderate-to-hard ("Cuba" about 88,000 posts, "Havana" about 10,500; part of the volume is a broader Free Cuba push).
+
+## Update candidates (confirmed)
+
+- Hormuz: CENTCOM said a U.S. aircraft destroyed a second IRGC mine-laying sea drone (DVIDS https://www.dvidshub.net/news/580749/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone ). Use as a line in a Hormuz update with Rezaei's "closed until seven conditions" remark. Iran's claims of strikes near Fujairah, open-source missile-launch reports, and STAR HELENA/STAR LINE claims still need CENTCOM or wire.
 
 ## Watch (not yet a story)
 
-- John Bolton sentencing, Greenbelt, Md., today before Judge Theodore Chuang; prosecutors seek five years, Bolton asks for probation (Reuters https://www.reuters.com/legal/government/trump-adviser-turned-critic-john-bolton-faces-possible-prison-sentence-2026-12-04/ ). Run on the sentence with the DOJ release (justice.gov/opa) or wire; likely impact 3. Trending: moderate ("John Bolton" is a U.S. trend; about 1,600 posts on the sentencing).
-- Tanker fire about 9 nautical miles east of Fujairah, crew injured, cause unconfirmed (UKMTO https://www.ukmto.org/ ; Al Arabiya https://english.alarabiya.net/News/gulf/2026/12/04/tanker-catches-fire-off-uae-s-fujairah-crew-members-reportedly-injured-ukmto-says ). Run only if a cause is confirmed by UKMTO, CENTCOM or wire, or if there are deaths. Trending: low.
-- Iran: SNSC Secretary Mohsen Rezaei said the Strait of Hormuz stays closed until Iran's seven conditions are met (Al Arabiya https://english.alarabiya.net/News/middle-east/2026/12/04/iran-says-strait-of-hormuz-will-remain-closed-until-seven-conditions-are-met ). Restates the existing position; use only as a line in a Hormuz update. X reports of the STAR HELENA running the U.S. blockade and U.S. forces disabling the STAR LINE need CENTCOM or wire before use.
-- Senate en bloc package of about 103 Trump nominees: run on the confirmation vote with the senate.gov roll call.
-- Nidal Hasan firing-squad execution set for Saturday; run on the outcome (Army or DOJ statement, wire).
+- Senate en bloc package of 103 Trump nominees: cloture passed 51-36 on S.Res. 979; final vote Monday, Dec. 7, 5:30 p.m. (senate.gov roll call 293 https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00293.htm ). Run on the confirmation vote.
+- Nvidia 10-Q: watch EDGAR for an NT 10-Q; run only on a filing or company statement.
+- Nidal Hasan execution set for Saturday; run on the outcome (Army/DOJ, wire).
+- NWS SPC Enhanced severe risk Saturday into Sunday, Dallas-Fort Worth, ArkLaTex: run only on damage or deaths.
+- DOJ dropping cases against 16 Minnesota "Metro Surge" protesters: need a court filing or DOJ/wire report before use; impact 2.
 - House stock-trading ban vote next week: run with the clerk.house.gov roll call.
-- NWS SPC Enhanced severe risk, southern Plains and ArkLaTex, Friday: run only on damage or deaths (NWS or local officials).
 
 ## Hold (unconfirmed or below the bar)
 
-- DEA Seattle seizure of 23.1 metric tons of China-origin precursor chemicals bound for Canada at the Port of Tacoma (46.2 tons with a September load): so far only DEA posts on X and a Substack; need a DEA (dea.gov) or DOJ release before use. Likely impact 2.
-- Russia expanding military sites near the Finnish border (Reuters satellite-imagery analysis): impact 2; use only if room.
-- Trump Media $450 million bitcoin-backed loans to repay $883.5 million in notes (10-Q filing): cite the SEC filing on sec.gov if used; impact 1-2.
-- Trump amplifying a post calling for Newsom's arrest; Trump questioning Brazil's election: reposts and remarks, not actions. No story unless an official act follows.
-- Colorado county canvass-board refusals; Florida's full school-vaccine repeal; "Perijove" COVID variant: unchanged from the pre-morning scan (see the confirmed records noted there).
-
-## Carried from earlier scans (recheck before use)
-
-- Oregon Supreme Court upholding most of Measure 114 (Oregon DOJ https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-oregon-supreme-court-upholds-most-of-voter-approved-measure-114/ ).
-- FDA accelerated approval of tirabrutinib for primary CNS lymphoma (FDA https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma ).
-- Gaza winter flooding of displacement camps (Reuters https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/ ).
-- Israel summoning Mexico's ambassador (Times of Israel https://www.timesofisrael.com/israel-summons-mexicos-envoy-alleging-threats-against-diplomats-in-the-country/ ).
-- FDA approval of 25 mg oral semaglutide (Novo release https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html ).
-- Anthropic record high; DOJ OLC opinion on parents' access to gender-identity records; Operación Enjambre mayor arrests (see the pre-morning scan's links in git history).
-- Catch-ups needing John's OK: MSF staff killed in Gaza (Nov. 28), Air Force Cloud One breach (Nov. 27).
+- Elko New Market, Minn., police chief killed confronting a car break-in suspect in Minneapolis: confirm with Minneapolis police or BCA; impact 1-2, use only if room.
+- Trump backing a 10% credit-card rate cap (Fox interview remark, no action); Trump amplifying a post calling for Newsom's arrest: remarks, not actions.
+- DEA Tacoma precursor-chemical seizure: still needs a dea.gov or DOJ release.
+- Earlier carried items (Oregon Measure 114, tirabrutinib, Gaza flooding, Israel-Mexico envoy, 25 mg oral semaglutide, catch-ups needing John's OK): see the midday scan in git history.
 
 ## Hold, not for the site
 
-- Celebrity, viral and sports-regular-season items (Chris Hemsworth, K-pop, Stephen A. Smith remarks, MLB lockout mediation talk, National Christmas Tree lighting): no trending bump.
+- Celebrity, viral and regular-season sports items (Hanukkah greetings, Josh Hart, Spider-Verse, bowl games, K-pop): no trending bump.

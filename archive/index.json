@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-05-morning",
+   "date": "2026-12-05",
+   "edition": "morning",
+   "count": 9,
+   "lead": "A U.S. Air Force F-16 went down near the Strait of Hormuz on Friday, and its pilot was rescued in good condition, U.S. Central Command said."
+  },
+  {
    "key": "2026-12-04-evening",
    "date": "2026-12-04",
    "edition": "evening",
@@ -918,5 +925,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-04T16:34:19-05:00"
+ "updated": "2026-12-05T05:33:36-05:00"
 }

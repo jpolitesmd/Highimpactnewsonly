@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "updated": "2026-12-03",
+ "updated": "2026-12-05",
  "events": [
   {
    "date": "2026-01-03",
@@ -351,6 +351,13 @@
    "topic": "capitol",
    "text": "President Trump signed the Bipartisan American Affordability and Jobs Act, the broadest overhaul of federal environmental permitting in decades, setting deadlines for reviews and limiting court challenges to speed energy, transmission and infrastructure projects.",
    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+  },
+  {
+   "date": "2026-12-05",
+   "impact": 4,
+   "topic": "court",
+   "text": "The U.S. Army executed Fort Hood gunman Nidal Hasan by firing squad at the base where he killed 13 people in 2009, the military's first execution since 1961 and its first by firing squad since 1945.",
+   "url": "https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487"
   }
  ]
 }

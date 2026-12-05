@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-05-evening",
+   "date": "2026-12-05",
+   "edition": "evening",
+   "count": 5,
+   "lead": "Nidal Hasan, the Fort Hood gunman, was executed by an Army firing squad Saturday at the base where he killed 13 people in 2009."
+  },
+  {
    "key": "2026-12-05-morning",
    "date": "2026-12-05",
    "edition": "morning",
@@ -925,5 +932,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-05T05:33:36-05:00"
+ "updated": "2026-12-05T16:35:20-05:00"
 }

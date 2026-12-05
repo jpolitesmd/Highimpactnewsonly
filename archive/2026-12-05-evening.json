@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-05",
+ "edition": "evening",
+ "subject": "Saturday, Dec 5 - Evening edition",
+ "published": "2026-12-05T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-05-nidal-hasan-executed-firing-squad",
+   "section": "news",
+   "text": "Nidal Hasan, the Fort Hood gunman, was executed by an Army firing squad Saturday at the base where he killed 13 people in 2009.",
+   "detail": "Hasan, 56, a former Army major and psychiatrist, was pronounced dead at 1:17 p.m. Central time, the Army said. It was the U.S. military's first execution since 1961 and its first by firing squad since 1945. The squad was 14 volunteer soldiers from the Army Corrections Brigade (four firing live rounds, nine blanks and an officer in charge); Hasan, paralyzed from the chest down, was seated in a chair. About 55 victims and family members watched. He said nothing before he died. The Supreme Court refused to halt the execution Friday, and President Trump approved it in October. Three other Army inmates remain on death row with no dates set.",
+   "why": "It is the first time the U.S. military has put anyone to death in 65 years.",
+   "impact": 4,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-05T14:17:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487"
+  },
+  {
+   "id": "2026-12-05-bitcoin-below-41000",
+   "section": "finance",
+   "text": "Bitcoin fell below $41,000 Saturday, its lowest price since January 2024 and about half what it was worth a month ago.",
+   "detail": "Bitcoin touched $40,906.74 early Saturday (Coin Metrics) before recovering to about $42,900; Reuters had it down 13.8% at $41,399.77 at 8:05 a.m. ET. The slide deepened after the NSA warned this week that AI models can now solve hard math problems with real implications for encryption, and big tech companies urged a fast move to post-quantum security. Standard Chartered halved its 2027 bitcoin forecast to $100,000 on Friday. Strategy, the leveraged bitcoin holder, is down 50% in a month.",
+   "why": "Fears that AI can break its encryption have wiped out half of bitcoin's value in a month.",
+   "impact": 4,
+   "topic": "coin",
+   "region": "US",
+   "time": "2026-12-05T08:05:00-05:00",
+   "time_known": true,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+  },
+  {
+   "id": "2026-12-05-russia-strikes-kaniv-dam-12-killed",
+   "section": "news",
+   "text": "The Kaniv hydroelectric dam on the Dnipro was a main target of Russian missile attacks that killed at least 12 people across Ukraine, officials said.",
+   "detail": "Prime Minister Sergii Koretskyi said the dam was one of the attack's primary targets and called strikes on it terrorism; traffic across the dam, the area's road crossing, was halted and a fire at the site was put out with no casualties there. Four people were killed in an afternoon strike on Zaporizhzhia and two by a glide bomb in the nearby village of Balabyne; deaths were also reported in Kyiv, the Kharkiv region and Rivne. Zelenskiy said Russia fired 123 drones, 25 cruise missiles and ballistic missiles overnight.",
+   "why": "Hitting a Dnipro dam risks power and flooding for a wide area.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-05T10:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/5f374b32b07b/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/"
+  },
+  {
+   "id": "2026-12-05-tankers-hit-off-fujairah-dibba",
+   "section": "news",
+   "text": "Two tankers were struck by unidentified projectiles off the UAE's east coast Saturday, outside the Strait of Hormuz, the UK's maritime agency said.",
+   "detail": "UKMTO said one tanker was hit 18 nautical miles east of Fujairah, causing a fire that was put out; all crew were safe. India's shipping minister said it was the Indian-flagged crude tanker Desh Viraat and its 33 Indian crew were unhurt. A second tanker was hit while at anchor 15 nautical miles east of Dibba, UKMTO said later, citing military authorities; its condition and crew were unknown. A projectile set a tanker's engine room on fire 9 nautical miles east of Fujairah on Friday, injuring crew. No attacker has been officially identified.",
+   "why": "Attacks are spreading to Fujairah, the Gulf's main fuel and export hub outside the strait.",
+   "impact": 3,
+   "topic": "ship",
+   "region": "World",
+   "time": "2026-12-05T05:45:00-05:00",
+   "time_known": false,
+   "source": "UKMTO",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261205-ukmto_warning_231-26.pdf"
+  },
+  {
+   "id": "2026-12-05-reko-diq-mine-attack-pakistan",
+   "section": "news",
+   "text": "Barrick's Reko Diq gold and copper mine camp in Pakistan was attacked by separatist gunmen who took hostages; eight people were killed, including three foreigners.",
+   "detail": "Pakistani officials said an Australian, two South Africans and five Pakistani civilians died, along with one soldier; all seven attackers were killed when troops ended the siege. The Balochistan Liberation Front claimed the attack. Reko Diq, run by Canada's Barrick with Pakistan's government, is one of the world's largest undeveloped copper-gold deposits.",
+   "why": "It hits a flagship foreign investment in Pakistan's restive Balochistan.",
+   "impact": 2,
+   "topic": "security",
+   "region": "World",
+   "time": "2026-12-05T09:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/pakistan-mine-attack-balochistan-foreign-hostages-4ff3de6b25722bbe7c1442e28301a68b"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 5
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-06",
+   "when": "9 p.m. ET",
+   "text": "Nasdaq begins 23-hour weekday stock trading.",
+   "detail": "Per Nasdaq's announcement; trading opens Sunday night.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "when": "2:00 p.m. ET",
+   "text": "Fed interest-rate decision and new economic projections, ending the Dec. 8-9 meeting.",
+   "detail": "Meeting dates per the Fed's FOMC calendar; this meeting includes a Summary of Economic Projections.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "when": "8:30 a.m. ET",
+   "text": "November Consumer Price Index, 8:30 a.m. ET.",
+   "detail": "Release date per the BLS December 2026 schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

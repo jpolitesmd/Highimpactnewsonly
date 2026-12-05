@@ -1,10 +1,18 @@
 # X big-story leads
 
-Scan: Saturday, Dec. 5, 2026, about 12:35 p.m. EST (midday scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's U.S. trends, news feed and recent post counts (past day). News-related U.S. trends now: "Nidal Hasan" (about 32,500 posts), "Bill Gates" (about 69,000, the Gates-Musk USAID feud, not a story). Most other U.S. trends are Premier League and college football.
+Scan: Saturday, Dec. 5, 2026, about 4:30 p.m. EST (pre-evening scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's U.S. trends, news feed and recent post counts (past day). News-related U.S. trends now: "Fort Hood" (about 96,000 posts), "Nidal Hasan" (about 82,700), "Justice" (about 198,000, largely Hasan reaction), "Secretary of War" (about 7,800). Most other U.S. trends are college football championship games, UFC and Fortnite.
 
-Already in items.json (not repeated as new leads): everything through the Dec. 5 morning edition (F-16 down near Hormuz, Nvidia late filing, Waltz as press secretary, Sarov blast, Billie Holiday pardon, and the Dec. 4 evening set).
+Already in items.json (not repeated as new leads): everything through the Dec. 5 morning edition (F-16 down near Hormuz, Nvidia late filing, Waltz as press secretary, Sarov blast, Billie Holiday pardon, and the Dec. 4 evening set, including the Dec. 4 Kyiv ballistic strike and the SCOTUS denial of Hasan's stay).
 
-## New this scan (12:35 p.m. EST)
+## New this scan (4:30 p.m. EST)
+
+- **New (News/Courts): The Army executed Fort Hood gunman Nidal Hasan by firing squad, the first U.S. military execution in decades.** Confirmed fact: the Army Corrections Brigade said Hasan, 56, was pronounced dead at 1:17 p.m. CST Dec. 5 at Fort Hood; the squad was 14 volunteer soldiers (four live, nine blank, one officer in charge). Hasan killed 13 and wounded 32 in 2009. Army release (https://pubt.io/view/859CEB4D268EDC5467913FB27C8F22BC5F43D2C5 , mirror of the Army press release; swap to the army.mil page if it posts); AP (https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487 ). Update to the Nov. 30 and Dec. 4 Hasan items; resolves the midday watch item. Likely impact 3, +1 trending = 4. History test: likely passes (first military execution since 1961, first by firing squad since WWII per X news summary; confirm the "since" claims in AP before writing them). Suggested section: News. Trending: hard ("Fort Hood" about 96,000 and "Nidal Hasan" about 82,700 posts on U.S. trends; on X's news feed). Seen 4:30 p.m. EST.
+
+- **New (World): A tanker was struck off Fujairah, UAE, outside the Strait of Hormuz, and Fujairah reportedly halted berthing.** Confirmed fact: UKMTO warning 231-26 reports a vessel hit by an unidentified projectile about 18 nautical miles east of Fujairah, causing a fire that was put out; crew safe, no environmental impact. India's shipping minister said the Indian-flagged VLCC Desh Viraat's 33 Indian crew are safe. UKMTO (https://www.ukmto.org/-/media/ukmto/products/20261205-ukmto_warning_231-26.pdf ); gCaptain citing Reuters (https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/ ). Prefer the Reuters story URL at lock. Reports of four tankers hit and of an Iranian claim rest on WANA/X accounts: attribute or omit unless a wire or official confirms; no attacker officially identified. Likely impact 3 (first attacks moving outside the strait to the main bunkering hub). Suggested section: World. Trending: moderate (about 3,650 "Fujairah" posts in the past day; on X's news feed). Seen 4:30 p.m. EST.
+
+- **New (World): Russia's overnight Dec. 4-5 attack killed at least 12 across Ukraine and damaged the Kaniv hydroelectric dam.** Confirmed fact: Reuters reports twelve killed; Zelenskiy said Russia fired 123 drones, 25 cruise missiles and ballistic missiles, all cruise missiles were downed, and ballistic missiles hit Kyiv and Kaniv; traffic across the Kaniv dam was halted. Reuters (https://www.reuters.com/5f374b32b07b/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/ ). Distinct from the Dec. 4 Kyiv strike item. Russia-Ukraine rule in task-rules.md applies (no trending bump past it). Likely impact 3. Suggested section: World. Trending: low (about 1,200 "Kaniv" posts; on X's news feed). Seen 4:30 p.m. EST.
+
+## Carried from the midday scan (12:35 p.m. EST; not yet in an edition)
 
 - **New (Money): Bitcoin fell below $41,000 Saturday, its lowest since January 2024, about half its value of a month ago.** Confirmed fact: Reuters had bitcoin down about 13.8% at $41,399.77 at 8:05 a.m. ET; CNBC says it touched $40,906.74 (Coin Metrics) amid fears AI advances threaten its encryption, after U.S. agencies urged faster post-quantum migration. Reuters (https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949 ); CNBC (https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html ). Use the latest price at lock; attribute the encryption-fear explanation to the outlet, and pull the NSA/agency guidance from its primary source if cited. Likely impact 3, +1 trending = 4. Suggested section: Money. Trending: hard (about 490,000 bitcoin posts in the past day; on X's news feed with the Buffett tributes). Seen 12:35 p.m. EST.
 
@@ -20,9 +28,9 @@ Already in items.json (not repeated as new leads): everything through the Dec. 5
 
 ## Watch (not yet a story)
 
-- Nidal Hasan firing-squad execution set for 1 p.m. CT (2 p.m. EST) today at Fort Hood: run on the outcome from the Army/DOJ or wire. Trending hard ("Nidal Hasan" about 32,500 posts).
-- Census 2030 residence/race rules: final rule went to OIRA for review Dec. 3 (TPM obtained drafts). Run only when the final rule is published or Commerce announces it.
-- NWS SPC severe risk: Level 3 Saturday evening, Dallas-Fort Worth/Shreveport; Level 3 Sunday, Tennessee Valley. Run only on damage or deaths.
+- Severe storms: NWS Shreveport issued a radar-confirmed tornado warning near Nacogdoches, Texas (2:44 p.m. CST); Level 3 risk tonight around Dallas-Fort Worth/Shreveport and Sunday in the Tennessee Valley. Run only on damage, injuries or deaths from NWS/officials or wire.
+- Trump called for Gov. Newsom's arrest after Newsom commuted 548 death sentences (X news): statement only; run only if DOJ acts.
+- Census 2030 residence/race rules: final rule at OIRA since Dec. 3. Run only when published.
 - Senate en bloc vote on 103 Trump nominees: Monday, Dec. 7, 5:30 p.m.
 - Doha Forum (Hormuz, Syria's al-Sharaa, Lavrov): run only on a concrete government action.
 
@@ -30,3 +38,5 @@ Already in items.json (not repeated as new leads): everything through the Dec. 5
 
 - Gates-Musk USAID feud (interview spat, not a news event).
 - Syrian flags at German Christmas markets, MI6 chief remarks (GB News anonymous source): viral or unconfirmed.
+- Iran said to seek UK mediation with the U.S. (Telegraph anonymous sources).
+- World Liberty Financial token record low (crypto price item, below the bar on its own).

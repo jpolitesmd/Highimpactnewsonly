@@ -1,11 +1,29 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "events": [
   {
    "date": "2026-12-06",
    "when": "9 p.m. ET",
    "text": "Nasdaq begins 23-hour weekday stock trading.",
    "detail": "Per Nasdaq's announcement; trading opens Sunday night.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "when": "5:30 p.m. ET",
+   "text": "Senate final vote on S.Res. 979, a package of 103 Trump nominees.",
+   "detail": "The Senate voted 51-36 on Dec. 3 to limit debate, setting the final vote for Monday at 5:30 p.m.",
+   "tags": [
+    "congress"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "when": "",
+   "text": "Nvidia's extended deadline to file its delayed quarterly report (10-Q).",
+   "detail": "Nvidia's Dec. 4 SEC late-filing notice (Form 12b-25) gives it a five-day extension; it said it intends to file within that period.",
    "tags": [
     "markets"
    ]
@@ -38,6 +56,12 @@
   },
   {
    "date": "2026-12-14",
+   "when": "Dec. 14-15",
+   "text": "G20 leaders' summit at Trump National Doral, Miami.",
+   "detail": "Dates per the State Department's media logistics notice; Putin has not said whether he will attend."
+  },
+  {
+   "date": "2026-12-14",
    "when": "Scheduled",
    "text": "White House hearing on whether to fire Fed Governor Lisa Cook.",
    "detail": "Cook's lawyer says she will not take part unless NEC Director Kevin Hassett is removed from the panel (Wall Street Journal).",
@@ -45,12 +69,6 @@
    "tags": [
     "markets"
    ]
-  },
-  {
-   "date": "2026-12-14",
-   "when": "Dec. 14-15",
-   "text": "G20 leaders' summit at Trump National Doral, Miami.",
-   "detail": "Dates per the State Department's media logistics notice; Putin has not said whether he will attend."
   },
   {
    "date": "2026-12-17",

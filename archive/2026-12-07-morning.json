@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-07",
+ "edition": "morning",
+ "subject": "Monday, Dec 7 - Morning edition",
+ "published": "2026-12-07T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-07-houthis-hit-riyadh-tower-farasan",
+   "section": "news",
+   "text": "Houthi attacks hit a power plant on Saudi Arabia's Farasan Island early Monday, hours after a drone struck an office tower in Riyadh, the Saudi-led coalition said.",
+   "detail": "Coalition spokesman Maj. Gen. Turki al-Maliki said no one was hurt at the Farasan Island power plant in the Red Sea and gave no details on the weapon or damage. On Sunday, a Houthi drone hit an office tower in the Saudi capital, causing limited damage and no injuries, and the coalition said it shot down another drone headed for the Riyadh area. The coalition began what it called a \"decisive military response\" to Houthi attacks on Saturday.",
+   "why": "Yemen's Iran-aligned Houthis are striking deeper into Saudi Arabia, including its capital, as the Iran war widens.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-07T00:00:00-05:00",
+   "time_known": false,
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-attack-power-plant-in-southwestern-saudi-arabia-coalition/4149944"
+  },
+  {
+   "id": "2026-12-07-siloam-springs-tornado-ef3",
+   "section": "news",
+   "text": "The Siloam Springs, Arkansas, tornado was an EF3 with winds up to 145 mph, injuring 36 people and killing no one, the National Weather Service said.",
+   "detail": "The NWS Tulsa damage survey, issued Sunday evening, found peak winds of 135 to 145 mph along a 5.4-mile path up to 900 yards wide. The tornado formed in Adair County, Okla., at 1:25 a.m. Eastern Sunday, crossed the state line and tore through Siloam Springs, damaging or destroying numerous homes and businesses along Highway 412 and snapping power poles, before lifting seven minutes later northeast of town. Earlier reports had put the injury count at 25.",
+   "why": "It is the final rating for the strongest tornado of a rare December outbreak across the South.",
+   "impact": 3,
+   "topic": "weather",
+   "region": "US",
+   "time": "2026-12-06T21:06:00-05:00",
+   "time_known": true,
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/product.php?site=TSA&issuedby=TSA&product=PNS"
+  },
+  {
+   "id": "2026-12-07-eisenkot-vote-delayed",
+   "section": "news",
+   "text": "Israel's vote on Gadi Eisenkot's new government will not happen before Thursday, Hebrew media reported, as he keeps courting the ultra-Orthodox United Torah Judaism party.",
+   "detail": "Eisenkot told President Isaac Herzog on Sunday night that he had formed a government. Channel 12 said the bloc is delaying the Knesset vote amid talks for United Torah Judaism's support; Ynet said the delay also gives Yashar lawmakers who object to a government backed by Arab or Haredi votes time to resign their seats first. Once Knesset Speaker Matan Kahana tells the chamber a government has been formed, which he had not done, the law gives a week to hold the confidence vote. The government needs only more votes for than against.",
+   "why": "The vote decides whether Benjamin Netanyahu's long run as prime minister ends.",
+   "impact": 2,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-12-07T02:59:00-05:00",
+   "time_known": false,
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-government-wont-be-sworn-in-before-thursday-reports-say/"
+  },
+  {
+   "id": "2026-12-06-f16-friendly-fire-confirmed",
+   "section": "news",
+   "text": "The F-16 that went down near the Strait of Hormuz on Friday was mistakenly targeted by another U.S. aircraft, Central Command said Sunday.",
+   "detail": "CENTCOM's preliminary assessment says the pilot ejected after \"incorrect targeting\" by another American aircraft while U.S. forces were facing Revolutionary Guards drone and missile threats near the strait. The pilot was rescued in good condition. A full investigation is under way; CENTCOM did not identify the other aircraft. U.S. officials had said Saturday that friendly fire was suspected.",
+   "why": "It confirms the first U.S. jet lost in the Hormuz standoff was downed by American fire, not Iran.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "US",
+   "time": "2026-12-06T15:30:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c"
+  },
+  {
+   "id": "2026-12-06-nsa-weighs-ai-cryptography-curbs",
+   "section": "tech",
+   "text": "The NSA is weighing sweeping limits on AI companies' code-breaking research, and Google, OpenAI and Anthropic have already paused that work at its request, Reuters reported.",
+   "detail": "According to two people familiar with the matter, the proposals include requiring government security clearances for sensitive cryptography work in the AI industry, limiting commercial AI users' ability to find weaknesses in encryption, and giving the NSA a first look at significant AI-backed code-breaking findings. Google largely halted its cryptography research in November and Anthropic has paused since October, the sources said. Reuters could not determine whether the rules would be formal requirements or how they would be enforced. It follows Wednesday's NSA and tech-industry disclosure that one or more key cryptographic protocols are weaker than believed. The NSA and the companies did not immediately comment.",
+   "why": "A clearance requirement would be the toughest U.S. control on encryption research since the 1990s.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "U.S.",
+   "time": "2026-12-06T15:02:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
+  },
+  {
+   "id": "2026-12-06-us-disables-tanker-fogas",
+   "section": "news",
+   "text": "The Fogas, an Angola-flagged tanker, was disabled by a U.S. military aircraft in the Gulf of Oman on Sunday for trying to break the blockade of Iran, Central Command said.",
+   "detail": "CENTCOM said the aircraft hit the ship with precision munitions after warning the crew, who had repeatedly ignored U.S. directions and tried several times to evade U.S. forces after leaving an Iranian port. No crew injuries were reported. CENTCOM says U.S. forces have redirected 166 commercial ships and disabled seven since July, and that the blockade has kept Iran from exporting more than $35 billion in crude this year.",
+   "why": "The U.S. is using force against merchant ships to hold the blockade as attacks on tankers near Hormuz pile up.",
+   "impact": 3,
+   "topic": "ship",
+   "region": "U.S.",
+   "time": "2026-12-06T14:50:00-05:00",
+   "time_known": false,
+   "source": "U.S. Central Command (DVIDS)",
+   "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran"
+  },
+  {
+   "id": "2026-12-06-eisenkot-forms-government",
+   "section": "news",
+   "text": "Gadi Eisenkot, Israel's opposition leader, told President Isaac Herzog on Sunday that he has formed a government, setting up a confidence vote that could end Benjamin Netanyahu's rule.",
+   "detail": "Eisenkot, a former military chief, informed Herzog hours before his mandate expired at midnight Israel time and did not seek a two-week extension; the President's Residence confirmed the call. He plans a minority \"emergency government\" built on the 47 seats of his bloc, expected to be backed from outside by most of the Arab-led parties' 19 members, and is still negotiating with the ultra-Orthodox United Torah Judaism party. The Knesset must hold a confidence vote within a week; a simple majority of those voting is enough. Eisenkot has said he will seek another election if he cannot broaden the coalition after taking office.",
+   "why": "If the Knesset approves, Netanyahu, Israel's longest-serving prime minister, would be out of office for the first time since 2022.",
+   "impact": 3,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-12-06T14:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165"
+  },
+  {
+   "id": "2026-12-06-siloam-springs-tornado",
+   "section": "news",
+   "text": "A tornado in Siloam Springs, Arkansas, injured at least 25 people and damaged or destroyed more than 200 buildings early Sunday as storms swept the South.",
+   "detail": "The radar-confirmed tornado hit the city of under 25,000 near the Oklahoma line just after midnight; no deaths were reported. Gov. Sarah Huckabee Sanders declared a state of emergency, freeing $250,000 in state disaster money. Other tornadoes were reported Sunday in Alabama, Louisiana, Mississippi and Texas, with tornado watches covering more than 100 counties across the South into the evening. The National Weather Service had not issued a final rating at lock.",
+   "why": "A rare December tornado outbreak is hitting the South, with more storms forecast into Sunday night.",
+   "impact": 3,
+   "topic": "weather",
+   "region": "U.S.",
+   "time": "2026-12-06T12:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/tornado-mississippi-storm-0d84d99bf1c8619888bd9695e3ac00b2"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 3
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-07",
+   "when": "5:30 p.m. ET",
+   "text": "Senate final vote on S.Res. 979, a package of 103 Trump nominees.",
+   "detail": "The Senate voted 51-36 on Dec. 3 to limit debate, setting the final vote for Monday at 5:30 p.m. A cloture vote on H.R. 2913 is set to follow.",
+   "tags": [
+    "congress"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "when": "",
+   "text": "Nvidia's extended deadline to file its delayed quarterly report (10-Q).",
+   "detail": "Nvidia's Dec. 4 SEC late-filing notice (Form 12b-25) gives it a five-day extension; it said it intends to file within that period.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "when": "2:00 p.m. ET",
+   "text": "Fed interest-rate decision and new economic projections, ending the Dec. 8-9 meeting.",
+   "detail": "Meeting dates per the Fed's FOMC calendar; this meeting includes a Summary of Economic Projections.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

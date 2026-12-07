@@ -1,6 +1,93 @@
 {
- "updated": "2026-12-06T16:28:00-05:00",
+ "updated": "2026-12-07T05:40:00-05:00",
  "items": [
+  {
+   "id": "2026-12-07-siloam-springs-tornado-ef3",
+   "section": "news",
+   "topic": "weather",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-06T21:06:00-05:00",
+   "time_known": true,
+   "text": "The Siloam Springs, Arkansas, tornado was an EF3 with winds up to 145 mph, injuring 36 people and killing no one, the National Weather Service said.",
+   "detail": "The NWS Tulsa damage survey, issued Sunday evening, found peak winds of 135 to 145 mph along a 5.4-mile path up to 900 yards wide. The tornado formed in Adair County, Okla., at 1:25 a.m. Eastern Sunday, crossed the state line and tore through Siloam Springs, damaging or destroying numerous homes and businesses along Highway 412 and snapping power poles, before lifting seven minutes later northeast of town. Earlier reports had put the injury count at 25.",
+   "why": "It is the final rating for the strongest tornado of a rare December outbreak across the South.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/product.php?site=TSA&issuedby=TSA&product=PNS",
+   "tags": [
+    "tornado",
+    "arkansas",
+    "storms",
+    "weather"
+   ],
+   "notes": "Verified against NWS Tulsa PNS 806 PM CST Dec 6 (IEM archive https://mesonet.agron.iastate.edu/wx/afos/p.php?e=202612070206&pil=PNSTSA). Alabama tornadoes Dec 6 (Tuskegee, Birmingham area): no deaths reported per state officials, not run separately.",
+   "added_at": "2026-12-07T05:40:00-05:00"
+  },
+  {
+   "id": "2026-12-07-eisenkot-vote-delayed",
+   "section": "news",
+   "topic": "ballot",
+   "region": "World",
+   "world_region": "mideast",
+   "impact": 2,
+   "time": "2026-12-07T02:59:00-05:00",
+   "time_known": false,
+   "text": "Israel's vote on Gadi Eisenkot's new government will not happen before Thursday, Hebrew media reported, as he keeps courting the ultra-Orthodox United Torah Judaism party.",
+   "detail": "Eisenkot told President Isaac Herzog on Sunday night that he had formed a government. Channel 12 said the bloc is delaying the Knesset vote amid talks for United Torah Judaism's support; Ynet said the delay also gives Yashar lawmakers who object to a government backed by Arab or Haredi votes time to resign their seats first. Once Knesset Speaker Matan Kahana tells the chamber a government has been formed, which he had not done, the law gives a week to hold the confidence vote. The government needs only more votes for than against.",
+   "why": "The vote decides whether Benjamin Netanyahu's long run as prime minister ends.",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-government-wont-be-sworn-in-before-thursday-reports-say/",
+   "tags": [
+    "israel",
+    "eisenkot",
+    "netanyahu",
+    "knesset"
+   ],
+   "added_at": "2026-12-07T05:40:00-05:00"
+  },
+  {
+   "id": "2026-12-07-houthis-hit-riyadh-tower-farasan",
+   "section": "news",
+   "topic": "war",
+   "region": "World",
+   "world_region": "mideast",
+   "impact": 3,
+   "time": "2026-12-07T00:00:00-05:00",
+   "time_known": false,
+   "text": "Houthi attacks hit a power plant on Saudi Arabia's Farasan Island early Monday, hours after a drone struck an office tower in Riyadh, the Saudi-led coalition said.",
+   "detail": "Coalition spokesman Maj. Gen. Turki al-Maliki said no one was hurt at the Farasan Island power plant in the Red Sea and gave no details on the weapon or damage. On Sunday, a Houthi drone hit an office tower in the Saudi capital, causing limited damage and no injuries, and the coalition said it shot down another drone headed for the Riyadh area. The coalition began what it called a \"decisive military response\" to Houthi attacks on Saturday.",
+   "why": "Yemen's Iran-aligned Houthis are striking deeper into Saudi Arabia, including its capital, as the Iran war widens.",
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-attack-power-plant-in-southwestern-saudi-arabia-coalition/4149944",
+   "tags": [
+    "houthis",
+    "saudi-arabia",
+    "yemen",
+    "riyadh"
+   ],
+   "notes": "Coalition statement via Saudi Press Agency (Asharq Al-Awsat report); Riyadh tower hit per AA.",
+   "added_at": "2026-12-07T05:40:00-05:00"
+  },
+  {
+   "id": "2026-12-07-white-house-park-closures",
+   "section": "news",
+   "topic": "capitol",
+   "region": "US",
+   "impact": 2,
+   "time": "2026-12-01T00:00:00-05:00",
+   "time_known": true,
+   "text": "Most of Lafayette Park and the streets beside the White House are closed to the public through Dec. 31 at the Secret Service's request, citing \"sensitive intelligence.\"",
+   "detail": "A National Park Service order closes Pennsylvania Avenue and E Street between 15th and 17th streets with their sidewalks, Sherman Park, First Division Park and all but the northern third of Lafayette Park from Dec. 1 through Dec. 31, behind fencing. The Park Service said the Secret Service asked for a secure perimeter with stand-off distance to protect the president and the White House, based on its assessment of sensitive intelligence; it did not describe a threat. Nearby park areas stay open, including for demonstrations.",
+   "why": "It shuts one of the country's best-known protest and tourist spots for a month.",
+   "source": "National Park Service",
+   "url": "https://www.nps.gov/whho/learn/management/rod_dec26.htm",
+   "tags": [
+    "white-house",
+    "secret-service",
+    "lafayette-park"
+   ],
+   "added_at": "2026-12-07T05:40:00-05:00"
+  },
   {
    "id": "2026-12-06-eisenkot-forms-government",
    "section": "news",
@@ -30,7 +117,7 @@
    "id": "2026-12-06-f16-friendly-fire-confirmed",
    "section": "news",
    "topic": "conflict",
-   "region": "U.S.",
+   "region": "US",
    "impact": 3,
    "time": "2026-12-06T15:30:00-05:00",
    "time_known": false,

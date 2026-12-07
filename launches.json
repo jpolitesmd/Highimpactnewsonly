@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:28:00-05:00",
+  "updated": "2026-12-07T16:50:00-05:00",
   "block": {
     "start": "2026-12-07",
     "end": "2026-12-20",
@@ -7,15 +7,6 @@
   },
   "source": "SpaceX launch schedule (spacex.com/launches) and SpaceX mission pages; NASA launch schedule",
   "launches": [
-    {
-      "date": "2026-12-07",
-      "sort": "10:50",
-      "time": "10:50 a.m.",
-      "rocket": "Falcon 9",
-      "mission": "OneWeb Launch 21",
-      "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
-      "url": "https://www.spacex.com/launches/oneweblaunch21"
-    },
     {
       "date": "2026-12-10",
       "sort": "09:01",

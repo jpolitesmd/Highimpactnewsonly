@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-08-evening",
+   "date": "2026-12-08",
+   "edition": "evening",
+   "count": 6,
+   "lead": "A House Republican stopgap bill would keep the government funded through March 19, with a House vote expected Wednesday ahead of Friday's shutdown deadline."
+  },
+  {
    "key": "2026-12-08-morning",
    "date": "2026-12-08",
    "edition": "morning",
@@ -967,5 +974,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-08T05:34:07-05:00"
+ "updated": "2026-12-08T16:30:16-05:00"
 }

@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-08",
+ "edition": "evening",
+ "subject": "Tuesday, Dec 8 - Evening edition",
+ "published": "2026-12-08T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-08-house-stopgap-march-19",
+   "section": "news",
+   "text": "A House Republican stopgap bill would keep the government funded through March 19, with a House vote expected Wednesday ahead of Friday's shutdown deadline.",
+   "detail": "Speaker Mike Johnson unveiled the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027 on Tuesday. It extends current funding for most agencies through March 19, 2027, and fully funds the Legislative Branch and Military Construction-VA bills through Sept. 30, 2027; it also adds money for Navy shipbuilding, the Artemis moon program and rural housing vouchers. Rep. Rosa DeLauro, the top Democratic appropriator, backed it, saying Democrats kept out a more than $235 billion defense supplemental. Senate leaders are still negotiating a larger package that could add the farm bill and the defense policy bill; Majority Leader John Thune said there is no deal yet. Funding runs out after midnight Friday, Dec. 11. A Pentagon official said Defense Secretary Pete Hegseth would sign his draft memo halting Ukraine support and redeploying troops from Europe immediately if a shutdown begins.",
+   "why": "It is the main vehicle to avoid a pre-Christmas shutdown that would leave troops and federal workers unpaid.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-08T12:30:00-05:00",
+   "time_known": false,
+   "source": "House Appropriations Committee",
+   "url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf"
+  },
+  {
+   "id": "2026-12-08-megaspeed-superseding-indictment",
+   "section": "news",
+   "text": "Three men are charged with conspiring to divert servers with Nvidia AI chips to China for Megaspeed, in a new federal indictment unsealed in New York.",
+   "detail": "The superseding indictment adds Shuwei \"Sam\" Shao, 52, a Chinese citizen, to the case against Yih-Shyan \"Wally\" Liaw, 71, a co-founder of a U.S. server maker, and Ruei-Tsang \"Steven\" Chang, 53, charged in March over about $2.5 billion in servers allegedly diverted to China. Prosecutors say Shao used his companies as fronts for Megaspeed, the Singapore-based firm, and for customers including a conglomerate with ties to China's military. Each faces conspiracy counts under the Export Control Reform Act (up to 20 years), smuggling and defrauding the United States. Liaw awaits trial; Shao and Chang are fugitives. The charges are allegations.",
+   "why": "It is the first criminal case naming Megaspeed, the firm at the center of this month's Nvidia chip-smuggling fight.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-08T11:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. Justice Department",
+   "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+  },
+  {
+   "id": "2026-12-08-treasury-iran-baranskyi-network",
+   "section": "news",
+   "text": "Treasury sanctioned a shipping network tied to Viktor Baranskyi that it says moved hundreds of millions of dollars in Iranian oil, marking 100 days of its Iran pressure campaign.",
+   "detail": "The Office of Foreign Assets Control designated front companies and shipping facilitators linked to Baranskyi, a former Ukrainian lawmaker now a Russian national, and identified two vessels as blocked property. Treasury says the network handled ships linked to Iran's Revolutionary Guard and ran the tanker Bella 1, seized by the Coast Guard after a North Atlantic pursuit. It says Iran has loaded no oil onto vessels under \"Operation Economic Outcast.\" The State Department also sanctioned an Iranian prison over human-rights abuses.",
+   "why": "The sanctions aim to cut Iran's last oil revenue as the U.S. blockade and war continue.",
+   "impact": 3,
+   "topic": "agency",
+   "region": "US",
+   "time": "2026-12-08T10:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. Treasury",
+   "url": "https://home.treasury.gov/news/press-releases/sb0706"
+  },
+  {
+   "id": "2026-12-08-aoc-senate-run-schumer-seat",
+   "section": "news",
+   "text": "Rep. Alexandria Ocasio-Cortez will run in 2028 for the Senate seat Chuck Schumer is giving up, passing on a presidential bid.",
+   "detail": "Ocasio-Cortez announced in a video Tuesday that she is declaring her intention to run and will formally launch the campaign in the new year. Schumer, 76, the Senate Democratic leader, announced Sunday that he will not seek reelection in 2028, ending a 50-year career in elected office; he said Tuesday he told her he was glad she is running. New York's open Senate seat is the first since 2000.",
+   "why": "It reshapes the 2028 field for both the Senate and the Democratic presidential nomination.",
+   "impact": 3,
+   "topic": "ballot",
+   "region": "US",
+   "time": "2026-12-08T08:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c"
+  },
+  {
+   "id": "2026-12-08-trade-deficit-october",
+   "section": "money",
+   "text": "The U.S. trade deficit widened to $120.3 billion in October from $104.5 billion in September as imports jumped to a record.",
+   "detail": "Imports rose $24.8 billion to $451.6 billion, led by a $14.5 billion jump in capital goods such as computer accessories and semiconductors; exports rose $9.1 billion to a record $331.4 billion. The goods deficit grew to $150.3 billion. Year to date, the deficit is down 1.3% from 2025. Next release: Jan. 7, 2027.",
+   "why": "Trade flows feed into growth estimates and the tariff debate.",
+   "impact": 2,
+   "topic": "trade",
+   "region": "US",
+   "time": "2026-12-08T08:30:00-05:00",
+   "time_known": true,
+   "source": "Census Bureau and BEA",
+   "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+  },
+  {
+   "id": "2026-12-08-state-dept-shifts-hack",
+   "section": "news",
+   "text": "The State Department confirmed a cyberattack on SHIFTS, the unclassified system embassies use to pay diplomats and overseas workers, taken offline two weeks ago.",
+   "detail": "A department spokesperson said it \"proactively protected sensitive information\" after spotting the activity; an official said the vulnerability was found and patched and a workaround keeps payments moving while the system is restored. The department did not say who was behind it. NBC News first reported the shutdown Monday evening.",
+   "why": "It adds the State Department to a string of federal agencies hit by recent breaches.",
+   "impact": 2,
+   "topic": "security",
+   "region": "US",
+   "time": "2026-12-08T06:00:00-05:00",
+   "time_known": false,
+   "source": "The Record (Recorded Future News)",
+   "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 6
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-09",
+   "when": "",
+   "text": "Nvidia's extended deadline to file its delayed quarterly report (10-Q).",
+   "detail": "Nvidia's Dec. 4 SEC late-filing notice (Form 12b-25) gives it a five-day extension; it said it intends to file within that period.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "when": "9:45 a.m. ET",
+   "text": "Bank of Canada interest-rate decision, 9:45 a.m. ET.",
+   "detail": "Date and time per the Bank of Canada's announcement schedule; the final scheduled decision of 2026.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "when": "2:00 p.m. ET",
+   "text": "Fed interest-rate decision and new economic projections, ending the Dec. 8-9 meeting.",
+   "detail": "Meeting dates per the Fed's FOMC calendar; this meeting includes a Summary of Economic Projections.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

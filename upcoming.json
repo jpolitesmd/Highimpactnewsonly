@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "events": [
-  {
-   "date": "2026-12-06",
-   "when": "9 p.m. ET",
-   "text": "Nasdaq begins 23-hour weekday stock trading.",
-   "detail": "Per Nasdaq's announcement; trading opens Sunday night.",
-   "tags": [
-    "markets"
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "when": "5:30 p.m. ET",
-   "text": "Senate final vote on S.Res. 979, a package of 103 Trump nominees.",
-   "detail": "The Senate voted 51-36 on Dec. 3 to limit debate, setting the final vote for Monday at 5:30 p.m. A cloture vote on H.R. 2913 is set to follow.",
-   "tags": [
-    "congress"
-   ]
-  },
   {
    "date": "2026-12-09",
    "when": "",
@@ -30,9 +12,29 @@
   },
   {
    "date": "2026-12-09",
+   "when": "9:45 a.m. ET",
+   "text": "Bank of Canada interest-rate decision, 9:45 a.m. ET.",
+   "detail": "Date and time per the Bank of Canada's announcement schedule; the final scheduled decision of 2026.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-09",
    "when": "2:00 p.m. ET",
    "text": "Fed interest-rate decision and new economic projections, ending the Dec. 8-9 meeting.",
    "detail": "Meeting dates per the Fed's FOMC calendar; this meeting includes a Summary of Economic Projections.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "when": "After the close",
+   "text": "Broadcom reports fourth-quarter and fiscal-year results after the close; conference call 5:00 p.m. ET.",
+   "detail": "Date and call time (2 p.m. Pacific) per Broadcom's Nov. 9 announcement.",
    "buzz": true,
    "tags": [
     "markets"
@@ -65,6 +67,36 @@
    "when": "Scheduled",
    "text": "White House hearing on whether to fire Fed Governor Lisa Cook.",
    "detail": "Cook's lawyer says she will not take part unless NEC Director Kevin Hassett is removed from the panel (Wall Street Journal).",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "when": "After the close",
+   "text": "Oracle reports fiscal second-quarter results after the close; conference call 5:00 p.m. ET.",
+   "detail": "Date per Oracle's Dec. 7 announcement; call at 4 p.m. Central.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "when": "8:30 a.m. ET",
+   "text": "November Producer Price Index, 8:30 a.m. ET.",
+   "detail": "Release date per the BLS PPI release schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "when": "8:30 a.m. ET",
+   "text": "November retail sales, 8:30 a.m. ET.",
+   "detail": "Advance Monthly Sales for Retail and Food Services, per the Census Bureau economic indicator calendar.",
    "buzz": true,
    "tags": [
     "markets"

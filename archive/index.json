@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-08-morning",
+   "date": "2026-12-08",
+   "edition": "morning",
+   "count": 8,
+   "lead": "A Pentagon draft memo would halt all U.S. military support for Ukraine and begin pulling U.S. troops out of Europe if the government shuts down after Friday."
+  },
+  {
    "key": "2026-12-07-evening",
    "date": "2026-12-07",
    "edition": "evening",
@@ -960,5 +967,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-07T16:29:10-05:00"
+ "updated": "2026-12-08T05:34:07-05:00"
 }

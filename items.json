@@ -1,6 +1,121 @@
 {
- "updated": "2026-12-07T16:50:00-05:00",
+ "updated": "2026-12-08T05:35:00-05:00",
  "items": [
+  {
+   "id": "2026-12-08-pentagon-memo-ukraine-europe-shutdown",
+   "section": "news",
+   "topic": "security",
+   "region": "US",
+   "impact": 3,
+   "thread": "government-funding",
+   "time": "2026-12-07T20:30:00-05:00",
+   "time_known": false,
+   "text": "A Pentagon draft memo would halt all U.S. military support for Ukraine and begin pulling U.S. troops out of Europe if the government shuts down after Friday.",
+   "detail": "The unsigned memo from Defense Secretary Pete Hegseth, seen by Reuters on Monday and first reported by the Wall Street Journal, would direct European Command and all other department components to \"suspend all activities in support of Ukraine\" and begin redeploying forces under the fifth of the force-posture options European Command drew up; it does not say how many troops. It cites \"insufficient funding for the Joint Force.\" About 80,000 U.S. military personnel are in Europe. Current funding runs out after midnight Friday, Dec. 11; earlier Monday, President Trump said a shutdown would force troop moves from Asia, Europe and Africa and end foreign aid. A Senate vote Monday to start work on the House bill meant to carry a stopgap was postponed to a time to be set by party leaders.",
+   "why": "It raises the stakes of this week's funding fight for Ukraine, NATO allies and U.S. troops in Europe.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/",
+   "tags": [
+    "shutdown",
+    "pentagon",
+    "ukraine",
+    "nato",
+    "congress"
+   ],
+   "notes": "Verified against full Reuters copy (Phil Stewart) at Globe and Mail/investing.com; Politico and BBC also report the memo. Senate CR cloture postponement per Senate Daily Press Dec 7 (H.R. 2913).",
+   "added_at": "2026-12-08T05:35:00-05:00",
+   "pin": "2026-12-08 morning",
+   "pin_order": 1
+  },
+  {
+   "id": "2026-12-08-senate-confirms-103-nominees",
+   "section": "news",
+   "topic": "capitol",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-07T18:25:00-05:00",
+   "time_known": true,
+   "text": "The Senate confirmed 103 of President Trump's nominees in a single vote, including a new director of the Consumer Financial Protection Bureau.",
+   "detail": "Senators adopted S.Res. 979, which bundled the nominations for en bloc approval, 51-43 on a party-line vote Monday evening, with six senators not voting. The slate includes Brian Johnson of Ohio as CFPB director for a five-year term, two Commodity Futures Trading Commission members, Sean Kaufman as HHS assistant secretary for preparedness and response, ambassadors including to Haiti, U.S. attorneys and marshals, and judges for the Court of Appeals for Veterans Claims.",
+   "why": "It fills scores of federal posts at once, including the head of the agency that polices consumer loans and credit.",
+   "source": "U.S. Senate",
+   "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00294.htm",
+   "tags": [
+    "senate",
+    "nominations",
+    "cfpb"
+   ],
+   "notes": "Tally and count per Senate Daily Press Dec 7; names from S.Res. 979 text on congress.gov.",
+   "added_at": "2026-12-08T05:35:00-05:00"
+  },
+  {
+   "id": "2026-12-08-qatar-blames-iran-umm-slal",
+   "section": "news",
+   "topic": "ship",
+   "region": "World",
+   "world_region": "mideast",
+   "impact": 3,
+   "thread": "iran-war",
+   "time": "2026-12-08T02:40:00-05:00",
+   "time_known": false,
+   "text": "Qatar blamed Iran for Monday's strike on the Qatari LNG tanker Umm Slal, calling it a hostile act and a dangerous escalation.",
+   "detail": "Qatar's Foreign Ministry said Tuesday the attack on the liquefied natural gas carrier, owned by Qatar Gas Transport Co. (Nakilat), violated international law and the U.N. Charter and threatened global energy supplies. It demanded Iran immediately stop hostile acts against neighboring countries and said Qatar reserves the right to take all necessary measures to protect its security. Nakilat said the ship was struck by an unidentified object while sailing through the Gulf on Monday and that no crew were hurt. Separately, the Saudi-led coalition said air defenses intercepted a Houthi ballistic missile fired toward the Riyadh region.",
+   "why": "A major Gulf gas exporter and U.S. partner is now publicly accusing Iran of attacking its ships.",
+   "source": "Qatar Ministry of Foreign Affairs",
+   "url": "https://mofa.gov.qa/latest-articles/%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9/%D9%82%D8%B7%D8%B1-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A8%D8%A3%D8%B4%D8%AF-%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A%D8%A9--%D8%A3%D9%85-%D8%B5%D9%84%D8%A7%D9%84",
+   "tags": [
+    "qatar",
+    "iran",
+    "lng",
+    "tankers",
+    "houthis"
+   ],
+   "notes": "Ministry statement text via The Peninsula (QNA) and Anadolu; Nakilat confirmation per Anadolu. Not stated whether Umm Slal is the LNG tanker UKMTO reported hit off Khasab. Houthi missile interception per coalition statement (Anadolu, Dec 8).",
+   "added_at": "2026-12-08T05:35:00-05:00"
+  },
+  {
+   "id": "2026-12-08-guardians-clase-ortiz-convicted",
+   "section": "news",
+   "topic": "court",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-07T13:00:00-05:00",
+   "time_known": false,
+   "text": "Emmanuel Clase, the Cleveland Guardians closer, was convicted of helping gamblers win bets on rigged pitches; teammate Luis Ortiz was convicted only of money laundering conspiracy.",
+   "detail": "A Brooklyn federal jury on Monday convicted Clase, 28, a three-time All-Star, on all four counts, including conspiracy to influence sports contests by bribery. Ortiz, 27, was acquitted of the three pitch-related charges. A third defendant, Clase associate Robinson Vasquez, was convicted of wire fraud conspiracy. Prosecutors said Clase rigged 18 pitches from 2023 to 2025 and Ortiz two in 2025, letting bettors win at least $460,000 on pitch-by-pitch wagers. No sentencing date was set; Ortiz's lawyer plans to appeal. It is the first criminal conviction of Major League Baseball players over sports betting.",
+   "why": "The verdict shows how legal prop betting has opened single pitches and plays to fixing.",
+   "source": "AP",
+   "url": "https://apnews.com/article/cleveland-guardians-emmanuel-clase-luis-ortiz-8580ab93003cd45d5545e7ec89fe205c",
+   "tags": [
+    "mlb",
+    "sports-betting",
+    "courts"
+   ],
+   "notes": "Verified against full AP copy at WTOP (Dec 7, 8:02 p.m.); 'first criminal conviction' per Los Angeles Times; Vasquez conviction per AP. Verdict Monday afternoon (LA Times first post 1:14 p.m. ET); missed by the Dec 7 evening edition.",
+   "added_at": "2026-12-08T05:35:00-05:00"
+  },
+  {
+   "id": "2026-12-08-nigeria-ebola-free",
+   "section": "health",
+   "health_beat": "public",
+   "topic": "health",
+   "region": "World",
+   "world_region": "africa",
+   "impact": 2,
+   "time": "2026-12-07T10:00:00-05:00",
+   "time_known": false,
+   "text": "Nigeria was declared Ebola-free after 42 days with no new cases following its only confirmed infection, an imported case found in Abuja in October.",
+   "detail": "All 62 identified contacts finished 21 days of monitoring with no secondary cases, no infections among health workers and no deaths, the Africa CDC said Monday. The patient, a Swiss woman who had traveled to Uganda, was evacuated to Switzerland and recovered. The Bundibugyo Ebola outbreak in Congo continues.",
+   "why": "It closes Nigeria's first Ebola scare in more than a decade without spread.",
+   "source": "Africa CDC",
+   "url": "https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/",
+   "tags": [
+    "ebola",
+    "nigeria"
+   ],
+   "notes": "Patient details per Reuters/AP Dec 7.",
+   "added_at": "2026-12-08T05:35:00-05:00"
+  },
   {
    "id": "2026-12-07-tesla-spacex-end-merger-talks",
    "section": "money",

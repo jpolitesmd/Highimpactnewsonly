@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-08",
+ "edition": "morning",
+ "subject": "Tuesday, Dec 8 - Morning edition",
+ "published": "2026-12-08T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-08-pentagon-memo-ukraine-europe-shutdown",
+   "section": "news",
+   "text": "A Pentagon draft memo would halt all U.S. military support for Ukraine and begin pulling U.S. troops out of Europe if the government shuts down after Friday.",
+   "detail": "The unsigned memo from Defense Secretary Pete Hegseth, seen by Reuters on Monday and first reported by the Wall Street Journal, would direct European Command and all other department components to \"suspend all activities in support of Ukraine\" and begin redeploying forces under the fifth of the force-posture options European Command drew up; it does not say how many troops. It cites \"insufficient funding for the Joint Force.\" About 80,000 U.S. military personnel are in Europe. Current funding runs out after midnight Friday, Dec. 11; earlier Monday, President Trump said a shutdown would force troop moves from Asia, Europe and Africa and end foreign aid. A Senate vote Monday to start work on the House bill meant to carry a stopgap was postponed to a time to be set by party leaders.",
+   "why": "It raises the stakes of this week's funding fight for Ukraine, NATO allies and U.S. troops in Europe.",
+   "impact": 3,
+   "topic": "security",
+   "region": "US",
+   "time": "2026-12-07T20:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/"
+  },
+  {
+   "id": "2026-12-08-qatar-blames-iran-umm-slal",
+   "section": "news",
+   "text": "Qatar blamed Iran for Monday's strike on the Qatari LNG tanker Umm Slal, calling it a hostile act and a dangerous escalation.",
+   "detail": "Qatar's Foreign Ministry said Tuesday the attack on the liquefied natural gas carrier, owned by Qatar Gas Transport Co. (Nakilat), violated international law and the U.N. Charter and threatened global energy supplies. It demanded Iran immediately stop hostile acts against neighboring countries and said Qatar reserves the right to take all necessary measures to protect its security. Nakilat said the ship was struck by an unidentified object while sailing through the Gulf on Monday and that no crew were hurt. Separately, the Saudi-led coalition said air defenses intercepted a Houthi ballistic missile fired toward the Riyadh region.",
+   "why": "A major Gulf gas exporter and U.S. partner is now publicly accusing Iran of attacking its ships.",
+   "impact": 3,
+   "topic": "ship",
+   "region": "World",
+   "time": "2026-12-08T02:40:00-05:00",
+   "time_known": false,
+   "source": "Qatar Ministry of Foreign Affairs",
+   "url": "https://mofa.gov.qa/latest-articles/%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9/%D9%82%D8%B7%D8%B1-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A8%D8%A3%D8%B4%D8%AF-%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A%D8%A9--%D8%A3%D9%85-%D8%B5%D9%84%D8%A7%D9%84"
+  },
+  {
+   "id": "2026-12-08-senate-confirms-103-nominees",
+   "section": "news",
+   "text": "The Senate confirmed 103 of President Trump's nominees in a single vote, including a new director of the Consumer Financial Protection Bureau.",
+   "detail": "Senators adopted S.Res. 979, which bundled the nominations for en bloc approval, 51-43 on a party-line vote Monday evening, with six senators not voting. The slate includes Brian Johnson of Ohio as CFPB director for a five-year term, two Commodity Futures Trading Commission members, Sean Kaufman as HHS assistant secretary for preparedness and response, ambassadors including to Haiti, U.S. attorneys and marshals, and judges for the Court of Appeals for Veterans Claims.",
+   "why": "It fills scores of federal posts at once, including the head of the agency that polices consumer loans and credit.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-07T18:25:00-05:00",
+   "time_known": true,
+   "source": "U.S. Senate",
+   "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00294.htm"
+  },
+  {
+   "id": "2026-12-08-guardians-clase-ortiz-convicted",
+   "section": "news",
+   "text": "Emmanuel Clase, the Cleveland Guardians closer, was convicted of helping gamblers win bets on rigged pitches; teammate Luis Ortiz was convicted only of money laundering conspiracy.",
+   "detail": "A Brooklyn federal jury on Monday convicted Clase, 28, a three-time All-Star, on all four counts, including conspiracy to influence sports contests by bribery. Ortiz, 27, was acquitted of the three pitch-related charges. A third defendant, Clase associate Robinson Vasquez, was convicted of wire fraud conspiracy. Prosecutors said Clase rigged 18 pitches from 2023 to 2025 and Ortiz two in 2025, letting bettors win at least $460,000 on pitch-by-pitch wagers. No sentencing date was set; Ortiz's lawyer plans to appeal. It is the first criminal conviction of Major League Baseball players over sports betting.",
+   "why": "The verdict shows how legal prop betting has opened single pitches and plays to fixing.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-07T13:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/cleveland-guardians-emmanuel-clase-luis-ortiz-8580ab93003cd45d5545e7ec89fe205c"
+  },
+  {
+   "id": "2026-12-07-hormuz-two-tankers-struck",
+   "section": "news",
+   "text": "A liquefied natural gas tanker caught fire after an unidentified projectile hit it leaving the Strait of Hormuz off Oman, the second tanker struck there Monday, UKMTO said.",
+   "detail": "The British military's maritime agency said the LNG tanker was hit at 11:32 a.m. Eastern (1632 GMT) about 9 nautical miles northeast of Khasab, Oman, and the fire was not yet fully contained; all crew were reported safe. Earlier Monday, at about 4:15 a.m. Eastern, another tanker in the strait reported being struck by an unknown projectile, with no damage or injuries (UKMTO warning 236). Iranian state media said a tanker hit a naval mine. UKMTO did not name either ship or say where the projectiles came from, and there was no immediate U.S. Central Command statement.",
+   "why": "Attacks on tankers in the strait threaten a major route for the world's oil and gas during the U.S. blockade of Iran.",
+   "impact": 3,
+   "topic": "ship",
+   "region": "World",
+   "time": "2026-12-07T11:32:00-05:00",
+   "time_known": true,
+   "source": "UKMTO",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_236_26.pdf"
+  },
+  {
+   "id": "2026-12-07-aca-fraud-indictment-730m",
+   "section": "news",
+   "text": "Thirty-one South American nationals were charged with enrolling more than 536,000 fake people in Obamacare plans, costing taxpayers about $730 million, the Justice Department said.",
+   "detail": "Vice President JD Vance and Attorney General Todd Blanche announced the unsealed 92-count indictment at the White House on Monday. Prosecutors in the Western District of Missouri say the defendants, 30 Venezuelans and one Colombian, used stolen identities to get 333 Missouri insurance-broker licenses, then signed fictitious people up for about 144,800 fully subsidized marketplace policies to collect at least $9 million in commissions. The Treasury paid about $730 million in premiums and would have paid $1.69 billion had the policies run their full terms. Charges include wire fraud and aggravated identity theft; the government seeks forfeiture of homes, vehicles and seven thoroughbred racehorses. An indictment is only an allegation.",
+   "why": "It is one of the largest alleged frauds against the Affordable Care Act marketplace, which millions of Americans use for health coverage.",
+   "impact": 3,
+   "topic": "doj",
+   "region": "US",
+   "time": "2026-12-07T11:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. Department of Justice",
+   "url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+  },
+  {
+   "id": "2026-12-07-somalia-baidoa-clashes",
+   "section": "news",
+   "text": "Nearly 80 Somali soldiers have been killed in two days of fighting for control of Baidoa, the capital of Somalia's South West state, an army officer said.",
+   "detail": "The clashes pit federal and South West state troops against forces loyal to former regional leader Abdiaziz Laftagareen, who residents said held most of the city Monday as government forces counterattacked. About 70 wounded soldiers were flown to Mogadishu, and reports said more than 100 fighters on the other side were also killed.",
+   "why": "Fighting between Somalia's government and a regional power base could open space for al-Shabab and further destabilize the country.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-07T09:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/somalia-clashes-baidoa-shabab-19ad64e111f10a0b29a2f5e74007099e"
+  },
+  {
+   "id": "2026-12-07-plateau-toll-98",
+   "section": "news",
+   "text": "The death toll from last week's attacks on villages in Nigeria's Plateau State rose to 98, with 11 people still missing, a local youth group said.",
+   "detail": "More bodies were found in Barkin Ladi district after the earlier count of 80, the Berom Youth Moulders Association said, and victims were buried in a mass grave. About 2,000 homes were destroyed in the attacks, according to local reports.",
+   "why": "It is among the deadliest attacks in Nigeria this year.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-07T08:00:00-05:00",
+   "time_known": false,
+   "source": "Anadolu",
+   "url": "https://aa.com.tr/en/africa/death-toll-from-attacks-in-nigeria-s-plateau-state-rises-to-98/4149979"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 3
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-08-nigeria-ebola-free",
+   "section": "health",
+   "text": "Nigeria was declared Ebola-free after 42 days with no new cases following its only confirmed infection, an imported case found in Abuja in October.",
+   "detail": "All 62 identified contacts finished 21 days of monitoring with no secondary cases, no infections among health workers and no deaths, the Africa CDC said Monday. The patient, a Swiss woman who had traveled to Uganda, was evacuated to Switzerland and recovered. The Bundibugyo Ebola outbreak in Congo continues.",
+   "why": "It closes Nigeria's first Ebola scare in more than a decade without spread.",
+   "impact": 2,
+   "topic": "health",
+   "region": "World",
+   "time": "2026-12-07T10:00:00-05:00",
+   "time_known": false,
+   "source": "Africa CDC",
+   "url": "https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/"
+  },
+  {
+   "id": "2026-12-07-oneweb-renewal-launch",
+   "section": "tech",
+   "text": "Thirty-two new Eutelsat OneWeb internet satellites launched on a SpaceX Falcon 9 from California, the first launch to renew the OneWeb network, Eutelsat said.",
+   "detail": "The rocket lifted off from Vandenberg Space Force Base on Monday, and Eutelsat confirmed signals from all 32 satellites after they separated.",
+   "why": "OneWeb is Europe's main rival to SpaceX's Starlink for satellite internet.",
+   "impact": 1,
+   "topic": "rocket",
+   "region": "US",
+   "time": "2026-12-07T10:50:00-05:00",
+   "time_known": false,
+   "source": "Eutelsat",
+   "url": "https://www.businesswire.com/news/home/20261207862028/en/Eutelsat-Successfully-Launches-32-New-Satellites-Opening-a-New-Chapter-for-Its-Global-Connectivity-Network"
+  }
+ ],
+ "week": [
+  {
+   "id": "2026-12-07-tesla-spacex-end-merger-talks",
+   "section": "money",
+   "text": "Tesla and SpaceX called off talks to merge, saying their special committees could not agree on terms including valuation; Tesla shares fell about 10%.",
+   "detail": "Both companies said Monday they had disbanded the special committees formed in October to explore a combination. A deal would have been the largest merger in history, joining Tesla (valued at about $1.62 trillion at Friday's close) with SpaceX (about $1.79 trillion), which owns Starlink and xAI. Tesla closed down 10.4% at $368.12; SpaceX shares fell 2.9%. Elon Musk controls more than 80% of SpaceX's voting power but owns only about a fifth of Tesla's stock. The two companies are jointly building Terafab, a chip plant in Texas.",
+   "why": "It ends, for now, Elon Musk's push to fold his two most valuable companies into one AI and space giant.",
+   "impact": 3,
+   "topic": "business",
+   "region": "US",
+   "time": "2026-12-07T06:45:00-05:00",
+   "time_known": false,
+   "source": "SpaceX",
+   "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/"
+  },
+  {
+   "id": "2026-12-07-houthis-hit-riyadh-tower-farasan",
+   "section": "news",
+   "text": "Houthi attacks hit a power plant on Saudi Arabia's Farasan Island early Monday, hours after a drone struck an office tower in Riyadh, the Saudi-led coalition said.",
+   "detail": "Coalition spokesman Maj. Gen. Turki al-Maliki said no one was hurt at the Farasan Island power plant in the Red Sea and gave no details on the weapon or damage. On Sunday, a Houthi drone hit an office tower in the Saudi capital, causing limited damage and no injuries, and the coalition said it shot down another drone headed for the Riyadh area. The coalition began what it called a \"decisive military response\" to Houthi attacks on Saturday.",
+   "why": "Yemen's Iran-aligned Houthis are striking deeper into Saudi Arabia, including its capital, as the Iran war widens.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-07T00:00:00-05:00",
+   "time_known": false,
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-attack-power-plant-in-southwestern-saudi-arabia-coalition/4149944"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-09",
+   "when": "",
+   "text": "Nvidia's extended deadline to file its delayed quarterly report (10-Q).",
+   "detail": "Nvidia's Dec. 4 SEC late-filing notice (Form 12b-25) gives it a five-day extension; it said it intends to file within that period.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "when": "9:45 a.m. ET",
+   "text": "Bank of Canada interest-rate decision, 9:45 a.m. ET.",
+   "detail": "Date and time per the Bank of Canada's announcement schedule; the final scheduled decision of 2026.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "when": "2:00 p.m. ET",
+   "text": "Fed interest-rate decision and new economic projections, ending the Dec. 8-9 meeting.",
+   "detail": "Meeting dates per the Fed's FOMC calendar; this meeting includes a Summary of Economic Projections.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "threads": [
   {
    "id": "iran-war",
@@ -16,8 +16,8 @@
   {
    "id": "government-funding",
    "title": "Government funding and the Dec. 11 deadline",
-   "summary": "Congress funded the government through Dec. 11 with a stopgap law; what happens to federal spending before that deadline.",
-   "status": "closed"
+   "summary": "Congress funded the government through Dec. 11 with a stopgap law; the fight over a new spending bill before that deadline and what a shutdown would mean.",
+   "status": "active"
   },
   {
    "id": "trade-tariffs",

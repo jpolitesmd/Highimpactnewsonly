@@ -1,10 +1,20 @@
 # X big-story leads
 
-Scan: Monday, Dec. 7, 2026, about 4:30 p.m. EST (pre-evening scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's U.S. trends, news feed and recent post counts (since Dec. 5 unless noted). U.S. trends this afternoon are Pearl Harbor, Tesla, NFL/Chargers and entertainment; no breaking news story is on U.S. trends.
+Scan: Tuesday, Dec. 8, 2026, about 4:25 a.m. EST (pre-morning scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's U.S. trends, news feed and recent post counts (since Dec. 6 unless noted). U.S. trends overnight are NFL (Cowboys-Seahawks), K-pop (NewJeans/ADOR) and entertainment; no breaking news story is on U.S. trends.
 
-Already in items.json (not repeated as new leads): everything through the Dec. 7 evening edition (published before this scan; email sent), including the Taiex/Nvidia selloff and Monday close, the two Hormuz tankers struck, the Tesla-SpaceX merger talks ending, the $730M ACA fraud indictment, the SCOTUS Madigan denial and the Pentagon's "incorrect targeting" wording. Leads below are candidates for the Dec. 8 morning edition.
+Already in items.json (not repeated as new leads): everything through the Dec. 7 evening edition, plus earlier items on Mike Waltz as press secretary (2026-12-05), U.S. loss of measles elimination status (Nov. 14/17), the $730M fraud indictment Blanche announced, the Siloam Springs EF-3 tornado and Nasdaq overnight trading. Leads below are candidates for the Dec. 8 morning edition; the Dec. 7 leads further down were not yet used and still qualify.
 
-## New this scan (4:30 p.m. EST)
+## New this scan (4:25 a.m. EST)
+
+- **New/Missed (Courts): A federal judge temporarily barred the administration from publishing more internal USAID records through its "USAID Files" release.** Confirmed fact: U.S. District Judge Amit Mehta granted an ex parte temporary restraining order Dec. 6 in USAID Alumni Association v. USAID (No. 26-cv-4286); it does not require removing files already posted and expires Dec. 20 at 6:40 p.m. ET unless extended. Primary: order (https://storage.courtlistener.com/recap/gov.uscourts.dcd.299498/gov.uscourts.dcd.299498.7.0.pdf ); NPR (https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid ). Likely impact 2-3. Suggested section: News (Courts). Trending: hard (about 150,000 posts on "USAID Files"/USAID judge since Dec. 6; on X's news feed; heavy volume is mostly the files release itself). Seen 4:25 a.m. EST.
+
+- **New (Government): The Senate confirmed 103 Trump nominees in one en bloc vote, 51-43, on Dec. 7.** Confirmed fact: the Senate agreed to S.Res. 979 (roll call 294) on a party-line vote, six not voting; the package includes ambassadors, U.S. attorneys and marshals and a new CFPB director (per reports; check the resolution's list). Primary: senate.gov roll call (https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00294.htm ); Senate Daily Press (https://www.dailypress.senate.gov/monday-december-7-2026/ ). Likely impact 2-3. Suggested section: News (Government). Trending: low (under 600 posts). Seen 4:25 a.m. EST.
+
+- **New (Government): The White House will use the $300 million TikTok settlement payment to fund Washington projects including Trump's proposed 250-foot arch and the White House ballroom.** Confirmed fact: AP and NBC report the administration plans to direct the TikTok payment to D.C. construction and beautification projects. AP (https://apnews.com/article/trump-tiktok-arch-ballroom-golf-course-e13fc5a55fc33ecde7366d77f4e59a00 ); NBC (https://www.nbcnews.com/politics/trump-administration/white-house-tiktok-settlement-trump-arch-rcna613292 ). Prefer a DOJ or White House statement on the settlement terms. Thread: stories/trump-arch. Likely impact 2. Suggested section: News (Government). Trending: moderate (about 17,000 posts). Seen 4:25 a.m. EST.
+
+- **New (Health): CDC FluView: high or very high flu activity in at least 30 states for the week ending Nov. 28, up from 11; at least 6.4 million illnesses, 85,000 hospitalizations and 4,800 deaths this season; one new human H5N1 case.** Confirmed fact: CDC's Dec. 4 FluView shows outpatient flu-like illness at 4.8% and test positivity 16.9%, with H1N1 predominant. Primary: CDC FluView (https://www.cdc.gov/fluview/surveillance/2026-week-47.html ; confirm the exact page); CIDRAP (https://www.cidrap.umn.edu/influenza-general/flu-season-ramping-just-time-holidays ). Check the new H5N1 case details in FluView. Likely impact 2. Suggested section: Health. Trending: low (a few hundred posts). Seen 4:25 a.m. EST.
+
+## Carried from the pre-evening scan (Dec. 7, 4:30 p.m. EST, not yet in an edition)
 
 - **New/Missed (Government): Senate Democratic leader Chuck Schumer, 76, announced Sunday he will not seek reelection in 2028, ending 50 years in elected office.** Confirmed fact: Schumer said at a Dec. 6 news conference he wants to "pass the baton" to a new generation; not in items.json (only 2026-12-01-schumer-reelected-democratic-leader). AP (https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201 ); CBS (https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/ ). Prefer schumer.senate.gov statement if posted. Likely impact 3. Suggested section: News (Government). Trending: hard (about 26,200 posts since Dec. 5; on X's news feed, widely discussed by major outlets and political accounts). Seen 4:30 p.m. EST.
 
@@ -25,11 +35,11 @@ Already in items.json (not repeated as new leads): everything through the Dec. 7
 
 ## Watch (not yet a story)
 
+- Supreme Court hears Republican National Committee v. Mi Familia Vota (Arizona proof-of-citizenship voter laws) Tuesday, Dec. 8; run only on a decision.
 - Supreme Court heard arguments Dec. 7 in the Washington youth-shelter parental-notice case and a home prayer-permit case; run only on a decision.
 - Stopgap funding deadline Dec. 11 (see the shutdown lead).
 - Sunday's outbreak set a December record of 129 NWS tornado warnings (prior record 106, 2005-2026 archive), per a forecaster's count; confirm with NWS/SPC or AP before using the number, and fold into the outbreak story with the Alabama tornadoes below.
 - Fed decision Wednesday, Dec. 9; futures price a 25 bp hike to 4.00-4.25%. Gold and silver fell Monday on hike bets. Run market moves only on a confirmed close or wire report.
-- Senate en bloc vote on 103 Trump nominees: Monday, Dec. 7, 5:30 p.m. Run on the roll-call result (senate.gov).
 - Epstein Files Transparency Act II awaits Trump's signature (passage already in items.json); run on signing or veto.
 - UN Secretary-General straw poll Dec. 11; the UK is the last permanent member objecting to the UAE's Lana Nusseibeh.
 - Hemp-derived THC product ban takes effect Dec. 11. Run on any official action.
@@ -51,6 +61,7 @@ Already in items.json (not repeated as new leads): everything through the Dec. 7
 
 ## Hold (unconfirmed or below the bar)
 
+- Bessent posted Monday that Iran will lose all oil income by the end of December, the first time in 47 years (about 1,700 posts). It is a forecast, not a confirmed fact; refined products and some shipments may still earn revenue. Run only on Treasury or wire data.
 - Open-source trackers claim Iran fired 13+ anti-ship cruise missiles from Jask, Qeshm and Sirik Monday; no CENTCOM or wire confirmation.
 - Israel's Channel 12 says Trump refused a Netanyahu call (single-outlet report citing an adviser).
 - U.S. WC-135R "nuke sniffer" flight to RAF Mildenhall after the Sarov blast (flight trackers only); check the Air Force or wire.

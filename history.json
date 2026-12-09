@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "updated": "2026-12-05",
+ "updated": "2026-12-09",
  "events": [
   {
    "date": "2026-01-03",
@@ -358,6 +358,13 @@
    "topic": "court",
    "text": "The U.S. Army executed Fort Hood gunman Nidal Hasan by firing squad at the base where he killed 13 people in 2009, the military's first execution since 1961 and its first by firing squad since 1945.",
    "url": "https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487"
+  },
+  {
+   "date": "2026-12-08",
+   "impact": 4,
+   "topic": "ballot",
+   "text": "Saxony-Anhalt's parliament elected the AfD's Ulrich Siegmund premier, the first time Germany's far right had led a state government since World War II.",
+   "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261208-930-114378/"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T21:40:00-05:00",
+  "updated": "2026-12-08T21:45:00-05:00",
   "audits": [
     {
       "run": "2026-09-29T21:41:09-04:00",
@@ -38,7 +38,7 @@
       ],
       "misrated": [],
       "checklist_changes": [
-        "- Supreme Court: open https://www.supremecourt.gov/orders/ordersofthecourt/ each window \u2014 emergency mid-afternoon orders AND that day's miscellaneous-order PDFs on non-Monday days (cert grants can land midweek). Orders/decisions count as impact 4. Missed 2026-09-29: third-country deportation stay; missed 2026-10-01: cert in Rhoney (mandatory ICE detention). [audit 2026-10-01]",
+        "- Supreme Court: open https://www.supremecourt.gov/orders/ordersofthecourt/ each window — emergency mid-afternoon orders AND that day's miscellaneous-order PDFs on non-Monday days (cert grants can land midweek). Orders/decisions count as impact 4. Missed 2026-09-29: third-country deportation stay; missed 2026-10-01: cert in Rhoney (mandatory ICE detention). [audit 2026-10-01]",
         "- Treasury/OFAC: when Iran wartime pressure is active, check home.treasury.gov press releases and ofac.treasury.gov/recent-actions same day; sectoral determinations + SDN dumps are evening Government copy even if abroad. Missed 2026-10-01: Iran auto + rail sectoral sanctions (Operation Economic Outcast). [audit 2026-10-01]"
       ]
     },
@@ -61,7 +61,7 @@
           "id": "2026-10-05-quebec-pq-minority-government",
           "impact": 3,
           "should_have_caught": "morning",
-          "reason": "Parti Qu\u00e9b\u00e9cois won Quebec's Oct. 5 election (59 of 127 seats, minority; referendum pledged after Trump leaves office); results came after the evening edition and the Oct. 6 morning edition skipped overnight election results."
+          "reason": "Parti Québécois won Quebec's Oct. 5 election (59 of 127 seats, minority; referendum pledged after Trump leaves office); results came after the evening edition and the Oct. 6 morning edition skipped overnight election results."
         },
         {
           "id": "2026-10-05-judge-blocks-dhs-migrant-fines",
@@ -74,7 +74,7 @@
       "checklist_changes": [
         "Trimmed expired one-off: Monday Oct 5 morning plague-story seed (edition shipped).",
         "- Federal district courts: search Reuters legal / The Hill court-battles for \"judge blocks\" + today's date; rulings halting nationwide Trump policies (immigration fines, rules) are Government impact 3 even when the order is dated days earlier and only reported today. Missed 2026-10-05: Boston judge stayed DHS fines up to $1.8M on migrants (100k+ fines, $84B). [audit 2026-10-05]",
-        "- Overnight foreign election results: check upcoming.json and search \"[country/province] election results\" for votes that closed after the evening edition (Canada, Europe, Latin America); a change of government is World impact 3-4 for the next morning. Missed 2026-10-05: Parti Qu\u00e9b\u00e9cois won a Quebec minority government (59 of 127 seats), CAQ wiped out. [audit 2026-10-05]"
+        "- Overnight foreign election results: check upcoming.json and search \"[country/province] election results\" for votes that closed after the evening edition (Canada, Europe, Latin America); a change of government is World impact 3-4 for the next morning. Missed 2026-10-05: Parti Québécois won a Quebec minority government (59 of 127 seats), CAQ wiped out. [audit 2026-10-05]"
       ]
     },
     {
@@ -92,13 +92,13 @@
           "id": "2026-10-06-afd-saxony-anhalt-landtag-president",
           "impact": 3,
           "should_have_caught": "morning",
-          "reason": "AfD\u2019s Tobias Rausch elected Saxony-Anhalt Landtag president Oct 6 (first AfD speaker / first far-right state legislature head since 1945); Just Security Early Edition Oct 7 flagged it; missed Oct 6 evening and Oct 7 morning."
+          "reason": "AfD’s Tobias Rausch elected Saxony-Anhalt Landtag president Oct 6 (first AfD speaker / first far-right state legislature head since 1945); Just Security Early Edition Oct 7 flagged it; missed Oct 6 evening and Oct 7 morning."
         }
       ],
       "misrated": [],
       "checklist_changes": [
         "- Gulf/Hormuz wartime: before evening lock, open UKMTO latest warnings for same-afternoon tanker hits with casualties (not only overnight UKMTO). Missed 2026-10-07 evening: Acers struck ~51NM north of Qatar at 1900 UTC / 3:00 p.m. ET. [audit 2026-10-07]",
-        "- European far-right institutional firsts: after AfD/peer election wins, check same-day or next-morning Landtag speaker / premier votes (Just Security Early Edition often flags). Missed 2026-10-06\u219207 morning: AfD\u2019s Tobias Rausch elected Saxony-Anhalt Landtag president (first for the party / first far-right state legislature head since 1945). [audit 2026-10-07]"
+        "- European far-right institutional firsts: after AfD/peer election wins, check same-day or next-morning Landtag speaker / premier votes (Just Security Early Edition often flags). Missed 2026-10-06→07 morning: AfD’s Tobias Rausch elected Saxony-Anhalt Landtag president (first for the party / first far-right state legislature head since 1945). [audit 2026-10-07]"
       ]
     },
     {
@@ -285,7 +285,7 @@
           "id": "2026-11-06-doj-eisenberg-quinones-resign",
           "impact": 3,
           "should_have_caught": "evening",
-          "reason": "DOJ National Security Division head John Eisenberg and Southern District of Florida U.S. Attorney Jason Reding Qui\u00f1ones (who oversaw the 'grand conspiracy' probe) resigned Friday Nov 6, a day after Dhillon (AP, POLITICO, Reuters, Guardian). Not in Nov 6 evening or either Nov 7 edition."
+          "reason": "DOJ National Security Division head John Eisenberg and Southern District of Florida U.S. Attorney Jason Reding Quiñones (who oversaw the 'grand conspiracy' probe) resigned Friday Nov 6, a day after Dhillon (AP, POLITICO, Reuters, Guardian). Not in Nov 6 evening or either Nov 7 edition."
         },
         {
           "id": "2026-11-06-tesla-cybertruck-wind-down",
@@ -537,7 +537,7 @@
           "id": "2026-12-03-edmundo-gonzalez-returns",
           "impact": 3,
           "should_have_caught": "evening",
-          "reason": "Edmundo Gonz\u00e1lez, recognized by the U.S. as winner of Venezuela's 2024 election, ended 27 months of exile in Spain and arrived in Caracas (NYT https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html, Bloomberg, El Pa\u00eds). We ran Machado's return."
+          "reason": "Edmundo González, recognized by the U.S. as winner of Venezuela's 2024 election, ended 27 months of exile in Spain and arrived in Caracas (NYT https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html, Bloomberg, El País). We ran Machado's return."
         },
         {
           "id": "2026-12-03-kim-keon-hee-sentence-final",
@@ -569,6 +569,25 @@
         }
       ],
       "checklist_change": "Wars/disasters line: added running riot tolls and these misses."
+    },
+    {
+      "run": "2026-12-08T21:45:00-05:00",
+      "day": "2026-12-07 evening + 2026-12-08 morning",
+      "missed": [
+        {
+          "id": "2026-12-07-tiktok-settlement-funds-trump-arch",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "VP Vance said Dec 7 (Trump and AG Blanche also defended it) that $300 million from DOJ's TikTok settlement, deposited in a National Park Service account, is paying for Trump's triumphal arch and other D.C. projects without congressional appropriation (AP via LA Times https://www.latimes.com/world-nation/story/2026-12-07/white-house-taps-300m-from-tiktok-settlement-to-pay-for-trumps-construction-projects-in-washington, Reuters https://www.reuters.com/legal/government/trump-administration-use-millions-from-tiktok-settlement-triumphal-arch-2026-12-07/). Not run through 2026-12-08 evening."
+        },
+        {
+          "id": "2026-12-07-aviation-safety-deal-ads-b",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "House and Senate committee leaders announced Dec 7 a final bipartisan aviation safety deal responding to the Jan. 2025 DCA midair collision: ADS-B In required wherever ADS-B Out is by end of 2031, narrower military exemptions, FAA-Pentagon office (AP via LA Times https://www.latimes.com/world-nation/story/2026-12-07/congress-ready-to-vote-on-aviation-safety-reforms-to-prevent-another-d-c-midair-collision, Reuters https://www.reuters.com/world/us/us-lawmakers-reach-deal-landmark-aviation-safety-legislation-2026-12-07/). Not run through 2026-12-08 evening."
+        }
+      ],
+      "checklist_change": "Senate-votes line became a Congress line with a check for final House-Senate deals on major bills; Leaders' statements line adds on-record confirmation of spending scoops; older examples there compressed."
     }
   ]
 }

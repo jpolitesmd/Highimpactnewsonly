@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "events": [
   {
    "date": "2026-12-09",
@@ -41,6 +41,16 @@
    ]
   },
   {
+   "date": "2026-12-09",
+   "when": "After the close",
+   "text": "Adobe reports fourth-quarter and fiscal-year results after the close; conference call 5:00 p.m. ET.",
+   "detail": "Date and call time (2 p.m. Pacific) per Adobe's Nov. 30 announcement.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
    "date": "2026-12-10",
    "when": "8:30 a.m. ET",
    "text": "November Consumer Price Index, 8:30 a.m. ET.",
@@ -60,7 +70,7 @@
    "date": "2026-12-14",
    "when": "Dec. 14-15",
    "text": "G20 leaders' summit at Trump National Doral, Miami.",
-   "detail": "Dates per the State Department's media logistics notice; Putin has not said whether he will attend."
+   "detail": "Dates per the State Department's media logistics notice; Kremlin spokesman Dmitry Peskov said Foreign Minister Sergey Lavrov will lead Russia's delegation (AP, Dec. 4)."
   },
   {
    "date": "2026-12-14",
@@ -116,6 +126,26 @@
    "when": "8:15 a.m. ET",
    "text": "European Central Bank rate decision, after its Dec. 16-17 meeting.",
    "detail": "Announcement at 14:15 CET per the ECB calendar; press conference follows.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "when": "4:30 p.m. ET",
+   "text": "Micron holds its fiscal first-quarter earnings conference call, 4:30 p.m. ET.",
+   "detail": "Call time (2:30 p.m. Mountain) per Micron's Nov. 19 announcement.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "when": "After the close",
+   "text": "Nike reports second-quarter fiscal 2027 results after the close, at about 4:15 p.m. ET; conference call 5:00 p.m. ET.",
+   "detail": "Release at approximately 1:15 p.m. Pacific and call at 2 p.m. Pacific, per Nike's Nov. 20 announcement.",
    "buzz": true,
    "tags": [
     "markets"

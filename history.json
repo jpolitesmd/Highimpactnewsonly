@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "events": [
   {
    "date": "2026-01-03",
@@ -365,6 +365,13 @@
    "topic": "ballot",
    "text": "Saxony-Anhalt's parliament elected the AfD's Ulrich Siegmund premier, the first time Germany's far right had led a state government since World War II.",
    "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261208-930-114378/"
+  },
+  {
+   "date": "2026-12-10",
+   "impact": 4,
+   "topic": "ballot",
+   "text": "Israel's Knesset approved Gadi Eisenkot's government 58-50, making the former military chief prime minister and ending Benjamin Netanyahu's tenure as Israel's longest-serving leader.",
+   "url": "https://main.knesset.gov.il/EN/News/PressReleases/pages/press101226e.aspx"
   }
  ]
 }

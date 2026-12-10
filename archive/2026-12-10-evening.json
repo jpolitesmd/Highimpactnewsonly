@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-10",
+ "edition": "evening",
+ "subject": "Thursday, Dec 10 - Evening edition",
+ "published": "2026-12-10T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-10-eisenkot-sworn-in-netanyahu-out",
+   "section": "news",
+   "text": "Gadi Eisenkot became Israel's prime minister after the Knesset approved his government 58-50, ending Benjamin Netanyahu's tenure.",
+   "detail": "In a special sitting Thursday, 58 lawmakers voted for the 38th government of Israel, 50 voted against and 11 abstained, the Knesset said; Eisenkot and his ministers then pledged allegiance in the chamber. The government falls short of a 61-seat majority but needed only more votes for than against. Eisenkot, a former military chief who leads the Yashar party, will also serve as interior minister; Avigdor Lieberman becomes defense minister, Yair Lapid foreign minister and Yair Golan internal security minister. The coalition agreements call for a state commission of inquiry into the Oct. 7, 2023, attack within 14 days. The Ra'am party voted for the government; the ultra-Orthodox United Torah Judaism split five to two. Netanyahu, who still faces a corruption trial, moves to the opposition; in his speech he said bringing down Iran's government remains the top priority and he would back that mission from the opposition.",
+   "why": "A new government in Israel, a U.S. ally at war with Iran, ends the long run of its longest-serving prime minister.",
+   "impact": 4,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-12-10T15:30:00-05:00",
+   "time_known": false,
+   "source": "Knesset",
+   "url": "https://main.knesset.gov.il/EN/News/PressReleases/pages/press101226e.aspx"
+  },
+  {
+   "id": "2026-12-10-house-blocks-ndaa-fisa-rule",
+   "section": "news",
+   "text": "The annual defense policy bill and a surveillance-law renewal stalled in the House, which voted 224-197 against a measure to bring them to the floor.",
+   "detail": "Fourteen Republicans joined all 210 voting Democrats to defeat the rule for the $1.15 trillion National Defense Authorization Act and the Foreign Intelligence Accountability Act, which would renew Section 702 of the Foreign Intelligence Surveillance Act. Democrats said the defense bill must limit funding for offensive operations against Iran. Congress has passed the NDAA every year for 65 years; aides told Reuters leaders will try again before the year ends. Section 702 surveillance can continue under existing court approvals until March 17. Earlier Thursday the House also rejected, 220-205, the rule for the Senate-passed Protect College Sports Act on athlete pay and transfers. In the Senate, Majority Leader John Thune set a Friday vote on the House-passed stopgap that funds the government through March 19, after dropping his broader year-end package.",
+   "why": "Military pay raises and spy-agency powers are in limbo with weeks left before Democrats take control of Congress.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-10T15:32:00-05:00",
+   "time_known": true,
+   "source": "House Clerk",
+   "url": "https://clerk.house.gov/Votes/2026351"
+  },
+  {
+   "id": "2026-12-10-trump-violent-crime-compact-order",
+   "section": "news",
+   "text": "An executive order President Trump signed Thursday tells the attorney general to draft model state crime laws and favor states that adopt them for federal grants.",
+   "detail": "The order sets up a \"National Compact to Defeat Violent Crime\" with governors and state legislatures. Model laws would include minimum terms of 30 years to life, or life without parole, for adults convicted of serious violent felonies or repeated serious felonies; pretrial detention for people with multiple felony convictions facing new serious charges; prosecuting minors who commit serious violent crimes as adults; and civil penalties for state or local officials and judges who are \"excessively lenient\" with repeat offenders. The attorney general is also to identify state constitutional provisions that could block such laws and give priority for grants, federal law enforcement deployments and training to states that join.",
+   "why": "States that sign on could get more federal money and agents, in exchange for much tougher sentencing laws.",
+   "impact": 3,
+   "topic": "whitehouse",
+   "region": "US",
+   "time": "2026-12-10T12:00:00-05:00",
+   "time_known": false,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/"
+  },
+  {
+   "id": "2026-12-10-cyber-command-networks-hacked",
+   "section": "news",
+   "text": "Two internal U.S. Cyber Command networks were hacked by a foreign adversary, NBC News reported, citing two sources; the Pentagon says it remains fully operational.",
+   "detail": "NBC did not identify the country or say how much the intrusion disrupted the command. In a separate incident, the Defense Department last Friday shut down and isolated its software-development platforms after a commercial supplier reported unauthorized changes to its source code, NBC said. A Pentagon spokesperson said planned temporary downtimes have \"no impact on critical mission capabilities, core operational platforms, and classified communications networks.\" Cyber Command did not address the intrusion directly. The reports follow recent breaches at the State Department's SHIFTS payment system and AI attacks on state unemployment systems.",
+   "why": "A breach at the military's own cyber command would be among the most serious in a wave of attacks on U.S. government systems.",
+   "impact": 3,
+   "topic": "security",
+   "region": "US",
+   "time": "2026-12-10T11:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/foreign-adversary-hacked-two-us-cyber-command-networks-nbc-reports-2026-12-10/"
+  },
+  {
+   "id": "2026-12-10-head-start-rules-immigrant-limits",
+   "section": "news",
+   "text": "Head Start preschools would be limited to U.S. citizens and certain immigrants under a proposed federal rule, as the administration also finalized looser program standards.",
+   "detail": "The Health and Human Services proposal would require each child and at least one parent to prove U.S. citizenship or qualified-immigrant status; asylum applicants, people with Temporary Protected Status and citizen children whose parents lack legal status could not enroll. HHS estimates 5,000 children would lose Head Start and 2,000 babies and expectant mothers would lose Early Head Start. Public comment runs 30 days from Friday's Federal Register publication. The separate final rule drops small-class-size requirements but abandons an earlier proposal for English-only instruction and keeps some discipline and family-support rules; most of it takes effect on publication Friday. A federal judge overturned an earlier attempt to bar some immigrants from Head Start in September.",
+   "why": "About 1,200 Head Start programs serving the nation's poorest preschoolers face new rules, and thousands of children could be shut out.",
+   "impact": 3,
+   "topic": "agency",
+   "region": "US",
+   "time": "2026-12-10T10:00:00-05:00",
+   "time_known": false,
+   "source": "Federal Register",
+   "url": "https://www.federalregister.gov/public-inspection/2026-25172/reducing-federal-burden-for-head-start-programs"
+  },
+  {
+   "id": "2026-12-10-november-cpi-3-7-stocks-drop",
+   "section": "money",
+   "text": "Consumer prices were 3.7% higher in November than a year earlier, the Labor Department said, and stocks fell sharply as investors braced for more Fed rate hikes.",
+   "detail": "The Consumer Price Index slipped 0.1% from October, when it rose 0.4%, as gasoline fell 8.6%; prices excluding food and energy rose 0.2% on the month and 2.9% over the year. The 3.7% annual rate matches September's. The S&P 500 fell 2.9% to 7,046.57, its worst day in nearly three weeks, and the Dow Jones Industrial Average dropped 1,586.58 points, or 3.1%, to 49,148.59; the Nasdaq slid 3%, AP reported. Nearly 95% of S&P 500 stocks fell. The 10-year Treasury yield touched 4.99% before easing to 4.92%. The report came a day after the Federal Reserve raised rates and signaled more hikes in 2027; President Trump again criticized the Fed.",
+   "why": "Prices are still rising well above the Fed's 2% goal, which keeps pressure on borrowing costs and retirement accounts.",
+   "impact": 3,
+   "topic": "chart",
+   "region": "US",
+   "time": "2026-12-10T08:30:00-05:00",
+   "time_known": true,
+   "source": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+  },
+  {
+   "id": "2026-12-10-mangione-double-jeopardy-denied",
+   "section": "news",
+   "text": "Luigi Mangione's state murder case can go to trial Feb. 9, a New York judge ruled, rejecting his claim that his federal guilty plea bars it.",
+   "detail": "Manhattan Judge Gregory Carro found the state charges in the December 2024 killing of UnitedHealthcare CEO Brian Thompson involve \"very different harms or evils\" from the federal stalking charges Mangione pleaded guilty to in August, so New York's double-jeopardy law does not apply. His federal-court admissions can be used against him. Defense lawyer Karen Friedman Agnifilo said they will appeal, which could delay the trial. Mangione is set to be sentenced in the federal case Dec. 18. Thompson's family said it was grateful the state case can proceed.",
+   "why": "The ruling keeps alive a second trial in one of the most watched killings in years.",
+   "impact": 2,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-10T11:30:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/mangione-double-jeopardy-unitedhealthcare-killing-d2bc68d9316c8b10a0ed28481a66628f"
+  },
+  {
+   "id": "2026-12-10-time-person-of-year-amodei",
+   "section": "tech",
+   "text": "Anthropic CEO Dario Amodei is TIME's 2026 Person of the Year, the magazine announced Thursday.",
+   "detail": "TIME's editor-in-chief, Sam Jacobs, published the magazine's explanation of the choice with the announcement. Amodei co-founded Anthropic, the maker of the Claude AI models. Reuters also reported the selection.",
+   "why": "It marks how central artificial intelligence and its builders became to 2026's biggest stories.",
+   "impact": 2,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-12-10T08:58:00-05:00",
+   "time_known": true,
+   "source": "TIME",
+   "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 8
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-10",
+   "when": "8:30 a.m. ET",
+   "text": "November Consumer Price Index, 8:30 a.m. ET.",
+   "detail": "Release date per the BLS December 2026 schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "branch": "legislative",
+   "text": "Government funding deadline.",
+   "detail": "Congress must pass funding or another stopgap by then to avoid a partial government shutdown."
+  },
+  {
+   "date": "2026-12-14",
+   "when": "Dec. 14-15",
+   "text": "G20 leaders' summit at Trump National Doral, Miami.",
+   "detail": "Dates per the State Department's media logistics notice; Kremlin spokesman Dmitry Peskov said Foreign Minister Sergey Lavrov will lead Russia's delegation (AP, Dec. 4)."
+  }
+ ]
+}

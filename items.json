@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:55:00-05:00",
+ "updated": "2026-12-10T05:50:00-05:00",
  "items": [
   {
    "id": "2026-12-09-senate-saudi-nuclear-deal",
@@ -23218,6 +23218,97 @@
     "uber"
    ],
    "added_at": "2026-12-09T16:55:00-05:00"
+  },
+  {
+   "id": "2026-12-09-education-dept-strips-aba-accreditor",
+   "section": "news",
+   "topic": "agency",
+   "region": "US",
+   "impact": 4,
+   "time": "2026-12-09T17:00:00-05:00",
+   "time_known": false,
+   "text": "The American Bar Association's law-school accrediting council lost its federal recognition, effective immediately, by order of the Education Department.",
+   "detail": "Under Secretary of Education Nicholas Kent terminated recognition of the Council of the ABA Section of Legal Education and Admissions to the Bar after finding at least 26 instances of noncompliance with federal rules, including failing to stay separate and independent from the ABA as the law requires. Kent also faulted the council for taking years to repeal diversity, equity and inclusion policies. The department said students see no immediate change: schools that rely on the council for federal student aid have up to 18 months to get accredited by another recognized agency, students keep their aid eligibility in the meantime, and veterans can still use GI Bill benefits for law school. Schools whose universities hold institutional accreditation from another recognized agency are not affected.",
+   "why": "The ABA has long been the gatekeeper for American law schools; federal student aid at some schools now hinges on finding a new accreditor.",
+   "source": "U.S. Department of Education",
+   "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-terminates-council-of-section-of-legal-education-and-admissions-bar-of-american-bar-association-federally-recognized",
+   "tags": [
+    "education",
+    "law-schools",
+    "aba",
+    "accreditation"
+   ],
+   "notes": "Impact 3 on substance + Trending bump (x-leads: Trending hard). Facts from the ed.gov release text.",
+   "added_at": "2026-12-10T05:50:00-05:00",
+   "pin": "2026-12-10 morning",
+   "pin_order": 1
+  },
+  {
+   "id": "2026-12-09-senate-blocks-megabill-turns-to-stopgap",
+   "section": "news",
+   "topic": "capitol",
+   "region": "US",
+   "impact": 3,
+   "thread": "government-funding",
+   "time": "2026-12-09T19:00:00-05:00",
+   "time_known": false,
+   "text": "The Senate's sweeping year-end funding package failed to advance, so leaders turned to the House's bare-bones stopgap ahead of Friday's shutdown deadline.",
+   "detail": "The Senate voted 45-50 on limiting debate, 15 votes short of the 60 needed. The package would have combined stopgap funding with the annual defense policy bill, a five-year farm bill and a renewal of a key surveillance authority. Democrats refused to back it without a cutoff of funding for offensive strikes in Iran and the U.S. naval blockade of Iranian ports. Six Republicans, including Majority Leader John Thune, voted no; Thune switched his vote so he could bring the package back later. Thune then filed cloture on the House-passed bill, which extends current funding through March 19 and includes full-year military construction-VA and legislative branch spending, setting up a vote Friday, hours before funding runs out after midnight. A final vote could slip into the weekend without unanimous consent to speed things up.",
+   "why": "Without Senate passage by Friday night, much of the government shuts down and federal workers go unpaid.",
+   "source": "Roll Call",
+   "url": "https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill",
+   "tags": [
+    "shutdown",
+    "senate",
+    "appropriations",
+    "iran"
+   ],
+   "added_at": "2026-12-10T05:50:00-05:00"
+  },
+  {
+   "id": "2026-12-09-house-passes-stock-trading-ban",
+   "section": "news",
+   "topic": "capitol",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-09T17:30:00-05:00",
+   "time_known": false,
+   "text": "A ban on new stock purchases by members of Congress, the president, vice president and Supreme Court justices passed the House 296-126 and goes to the Senate.",
+   "detail": "Rep. Bryan Steil's bill passed under a fast-track procedure that needs two-thirds support; nearly all Republicans and more than 80 Democrats voted yes. It blocks new purchases of individual stocks, lets officials keep stocks they own and sell them after public notice, sets fines for violators, and takes effect 180 days after becoming law. Rep. Anna Paulina Luna's broader version, which also covered Cabinet secretaries, crypto and prediction markets, failed 242-177, short of two-thirds. The House also unanimously passed the bipartisan Connected Vehicle Security Act from Reps. John Moolenaar and Debbie Dingell, which would ban importing, making or selling vehicles from China and other covered countries starting Jan. 1, 2027, and phase out their connected-car software and hardware; it also needs Senate action. Separately, the House voted 232-149 to table Rep. Al Green's resolution to impeach President Trump over the Iran war.",
+   "why": "Congressional stock trading has been a top public-trust issue; the bill now needs the Senate, where no vote is scheduled.",
+   "source": "Roll Call",
+   "url": "https://www.rollcall.com/2026/12/09/one-stock-trading-bill-passes-another-sinks",
+   "tags": [
+    "congress",
+    "stock-trading",
+    "ethics",
+    "china",
+    "vehicles"
+   ],
+   "notes": "Vehicle ban per Rep. Moolenaar release (https://moolenaar.house.gov/media-center/press-releases/house-passes-moolenaar-and-dingell-bill-ban-chinese-vehicles-united). Green tabling tally per x-leads/USA Today.",
+   "added_at": "2026-12-10T05:50:00-05:00"
+  },
+  {
+   "id": "2026-12-09-ai-attacks-state-unemployment-systems",
+   "section": "news",
+   "topic": "security",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-09T20:00:00-05:00",
+   "time_known": false,
+   "text": "State unemployment systems in at least 17 states were hit by artificial intelligence attacks, and at least seven states took their portals offline, AP reported.",
+   "detail": "An official in an affected state told the AP the attacks began Friday and brought spikes in unemployment claims filed for deceased people and unusual changes to claimants' email and banking information; the Labor Department was briefed in a meeting with states Wednesday. At one point Wednesday evening, the AP found sites offline in Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin, though it is not clear all outages were tied to the attacks. Some states told claimants to call while sites were down. The Labor Department did not immediately respond to the AP.",
+   "why": "People relying on jobless benefits in several states can't file online, and taxpayer money is the target.",
+   "source": "AP",
+   "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+   "tags": [
+    "cybersecurity",
+    "ai",
+    "unemployment",
+    "states"
+   ],
+   "notes": "Verified against full AP copy (WSLS, AP news summary) and Guardian.",
+   "added_at": "2026-12-10T05:50:00-05:00"
   }
  ]
 }

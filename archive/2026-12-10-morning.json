@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-10",
+ "edition": "morning",
+ "subject": "Thursday, Dec 10 - Morning edition",
+ "published": "2026-12-10T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-09-education-dept-strips-aba-accreditor",
+   "section": "news",
+   "text": "The American Bar Association's law-school accrediting council lost its federal recognition, effective immediately, by order of the Education Department.",
+   "detail": "Under Secretary of Education Nicholas Kent terminated recognition of the Council of the ABA Section of Legal Education and Admissions to the Bar after finding at least 26 instances of noncompliance with federal rules, including failing to stay separate and independent from the ABA as the law requires. Kent also faulted the council for taking years to repeal diversity, equity and inclusion policies. The department said students see no immediate change: schools that rely on the council for federal student aid have up to 18 months to get accredited by another recognized agency, students keep their aid eligibility in the meantime, and veterans can still use GI Bill benefits for law school. Schools whose universities hold institutional accreditation from another recognized agency are not affected.",
+   "why": "The ABA has long been the gatekeeper for American law schools; federal student aid at some schools now hinges on finding a new accreditor.",
+   "impact": 4,
+   "topic": "agency",
+   "region": "US",
+   "time": "2026-12-09T17:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. Department of Education",
+   "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-terminates-council-of-section-of-legal-education-and-admissions-bar-of-american-bar-association-federally-recognized"
+  },
+  {
+   "id": "2026-12-09-ai-attacks-state-unemployment-systems",
+   "section": "news",
+   "text": "State unemployment systems in at least 17 states were hit by artificial intelligence attacks, and at least seven states took their portals offline, AP reported.",
+   "detail": "An official in an affected state told the AP the attacks began Friday and brought spikes in unemployment claims filed for deceased people and unusual changes to claimants' email and banking information; the Labor Department was briefed in a meeting with states Wednesday. At one point Wednesday evening, the AP found sites offline in Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin, though it is not clear all outages were tied to the attacks. Some states told claimants to call while sites were down. The Labor Department did not immediately respond to the AP.",
+   "why": "People relying on jobless benefits in several states can't file online, and taxpayer money is the target.",
+   "impact": 3,
+   "topic": "security",
+   "region": "US",
+   "time": "2026-12-09T20:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+  },
+  {
+   "id": "2026-12-09-senate-blocks-megabill-turns-to-stopgap",
+   "section": "news",
+   "text": "The Senate's sweeping year-end funding package failed to advance, so leaders turned to the House's bare-bones stopgap ahead of Friday's shutdown deadline.",
+   "detail": "The Senate voted 45-50 on limiting debate, 15 votes short of the 60 needed. The package would have combined stopgap funding with the annual defense policy bill, a five-year farm bill and a renewal of a key surveillance authority. Democrats refused to back it without a cutoff of funding for offensive strikes in Iran and the U.S. naval blockade of Iranian ports. Six Republicans, including Majority Leader John Thune, voted no; Thune switched his vote so he could bring the package back later. Thune then filed cloture on the House-passed bill, which extends current funding through March 19 and includes full-year military construction-VA and legislative branch spending, setting up a vote Friday, hours before funding runs out after midnight. A final vote could slip into the weekend without unanimous consent to speed things up.",
+   "why": "Without Senate passage by Friday night, much of the government shuts down and federal workers go unpaid.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-09T19:00:00-05:00",
+   "time_known": false,
+   "source": "Roll Call",
+   "url": "https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill"
+  },
+  {
+   "id": "2026-12-09-house-passes-stock-trading-ban",
+   "section": "news",
+   "text": "A ban on new stock purchases by members of Congress, the president, vice president and Supreme Court justices passed the House 296-126 and goes to the Senate.",
+   "detail": "Rep. Bryan Steil's bill passed under a fast-track procedure that needs two-thirds support; nearly all Republicans and more than 80 Democrats voted yes. It blocks new purchases of individual stocks, lets officials keep stocks they own and sell them after public notice, sets fines for violators, and takes effect 180 days after becoming law. Rep. Anna Paulina Luna's broader version, which also covered Cabinet secretaries, crypto and prediction markets, failed 242-177, short of two-thirds. The House also unanimously passed the bipartisan Connected Vehicle Security Act from Reps. John Moolenaar and Debbie Dingell, which would ban importing, making or selling vehicles from China and other covered countries starting Jan. 1, 2027, and phase out their connected-car software and hardware; it also needs Senate action. Separately, the House voted 232-149 to table Rep. Al Green's resolution to impeach President Trump over the Iran war.",
+   "why": "Congressional stock trading has been a top public-trust issue; the bill now needs the Senate, where no vote is scheduled.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-09T17:30:00-05:00",
+   "time_known": false,
+   "source": "Roll Call",
+   "url": "https://www.rollcall.com/2026/12/09/one-stock-trading-bill-passes-another-sinks"
+  },
+  {
+   "id": "2026-12-09-fed-raises-rates-4-percent",
+   "section": "money",
+   "text": "The Federal Reserve raised its benchmark interest rate a quarter point to 4% to 4.25%, its second hike in three months, and signaled more increases in 2027.",
+   "detail": "The Federal Open Market Committee voted 12-0. Its statement said economic activity \"is expanding at a strong pace,\" inflation \"remains elevated\" and the move \"will help support a timely return of inflation\" to the 2% goal. New projections show officials expect at least another half-point of hikes in 2027: nine of 18 penciled in two more quarter-point increases and eight penciled in three, Reuters and The New York Times reported. Chair Kevin Warsh told reporters \"inflation is too high.\" President Trump had pushed for a rate cut. The Fed's full release list showed no other policy or leadership announcements Wednesday. Earlier in the day the Bank of Canada also raised its key rate a quarter point, to 2.75%, its second straight hike.",
+   "why": "Higher Fed rates push up what Americans pay on credit cards, car loans and other borrowing.",
+   "impact": 4,
+   "topic": "chart",
+   "region": "US",
+   "time": "2026-12-09T14:00:00-05:00",
+   "time_known": true,
+   "source": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "id": "2026-12-09-scotus-video-privacy-law-paramount",
+   "section": "news",
+   "text": "A 1988 video privacy law covers people who subscribe to any product from a company that offers videos, the Supreme Court ruled unanimously, reviving a suit against Paramount.",
+   "detail": "In Salazar v. Paramount Global, Justice Neil Gorsuch wrote for a 9-0 court that a \"consumer\" under the Video Privacy Protection Act includes anyone who rents, buys or subscribes to any good or service from a video provider, not only video products. Michael Salazar, who subscribed to a free newsletter from Paramount's 247Sports site, says the site's Meta Pixel shared his video viewing with Facebook. The ruling reverses the 6th Circuit and sends the case back; Salazar must still prove his claims. It is the court's first decision in an argued case this term. Justice Amy Coney Barrett filed a concurrence.",
+   "why": "It makes it easier to sue websites that share what people watch with advertisers.",
+   "impact": 4,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-09T10:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/government/us-supreme-court-broadly-interprets-1980s-video-privacy-law-digital-era-2026-12-09/"
+  },
+  {
+   "id": "2026-12-09-colombia-president-drone-attack",
+   "section": "news",
+   "text": "Colombian President Abelardo De La Espriella said a drone attack in Pasto that killed a woman was aimed at his helicopter.",
+   "detail": "De La Espriella said the drone was meant to hit the aircraft assigned to carry him during a visit to Nariño province but struck a few blocks away, killing one woman and leaving another person in critical condition. He said initial evidence points to the Jacobo Arenas group of former FARC rebels who reject the 2016 peace deal, and ordered security forces to find those responsible. About 500 drone attacks have hit Colombia since early 2024, killing 35 military members, according to official figures cited by Reuters. The United States has been helping Colombia's offensive against armed groups.",
+   "why": "An attack aimed at a sitting president marks an escalation in Colombia's fight with armed groups.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-09T14:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/"
+  },
+  {
+   "id": "2026-12-09-house-passes-stopgap-344-74",
+   "section": "news",
+   "text": "The House stopgap bill funding the government through March 19 passed 344-74, but the Senate is pursuing its own broader package ahead of Friday's shutdown deadline.",
+   "detail": "The bill passed under suspension of the rules, which requires two-thirds support; 24 Republicans and 50 Democrats voted no. It extends most current funding through March 19, 2027, and includes full-year bills for the legislative branch and military construction-veterans affairs. Senate Majority Leader John Thune wants a larger \"megabill\" that would add the farm bill, the annual defense policy bill (NDAA), a health package and a surveillance-law renewal; Senate GOP leaders postponed a first procedural vote planned for Wednesday afternoon as Democrats sought limits on funding for offensive operations against Iran. Thune would not say when the Senate might take up the House bill. Funding runs out after midnight Friday, Dec. 11.",
+   "why": "Without a deal by Friday night, much of the government shuts down and federal workers go unpaid.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-09T13:30:00-05:00",
+   "time_known": false,
+   "source": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2913"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 4
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 4
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-09-rivian-hands-free-robotaxi",
+   "section": "tech",
+   "text": "Rivian unveiled a hands-free driving system for city streets and the D2, a robotaxi built for Uber's network, at its Autonomy & AI Day.",
+   "detail": "Rivian said early access to the supervised \"Point to Point\" system begins next week for select subscribers. The lidar-equipped D2 is planned to launch on Uber in San Francisco and Miami in 2028, The Verge reported. These are company plans; the robotaxi is not yet on the road.",
+   "why": "Another automaker is racing Tesla and Waymo into driverless rides.",
+   "impact": 2,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-12-09T12:00:00-05:00",
+   "time_known": false,
+   "source": "Rivian",
+   "url": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026"
+  }
+ ],
+ "week": [
+  {
+   "id": "2026-12-08-afd-siegmund-saxony-anhalt-premier",
+   "section": "news",
+   "text": "Germany's far-right AfD won control of a state government for the first time since World War II as Saxony-Anhalt's parliament elected Ulrich Siegmund premier.",
+   "detail": "Siegmund won Tuesday's secret ballot in the Magdeburg state parliament with 44 votes, drawing support from at least five lawmakers outside his party, and was sworn in the same day. The AfD's Saxony-Anhalt branch is classified as extremist by the state's domestic intelligence agency. Protesters gathered outside the parliament during the vote.",
+   "why": "It breaks Germany's postwar barrier against the far right holding executive power.",
+   "impact": 4,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-12-08T07:30:00-05:00",
+   "time_known": false,
+   "source": "dpa",
+   "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261208-930-114378/"
+  },
+  {
+   "id": "2026-12-09-senate-saudi-nuclear-deal",
+   "section": "news",
+   "text": "President Trump's civilian nuclear deal with Saudi Arabia survived in the Senate, which voted 50-49 against taking up a resolution to block it.",
+   "detail": "Democrats forced the vote on the joint resolution of disapproval from Sens. Jeff Merkley of Oregon and Ed Markey of Massachusetts. Three Republicans, Susan Collins of Maine, John Kennedy of Louisiana and Rand Paul of Kentucky, voted with Democrats; Democratic Sen. Chris Murphy was absent after suffering a stroke, Reuters reported. Critics say the agreement lacks the Additional Protocol that allows rigorous International Atomic Energy Agency inspections. Senate Foreign Relations Chairman Jim Risch said Saudi Arabia would turn to China if the U.S. deal did not move forward. The agreement, signed in July, is slated to take effect Dec. 14; it requires a two-year Saudi study before any uranium enrichment is approved. Merkley and Markey said they will revisit the issue after Democrats take control of Congress on Jan. 3.",
+   "why": "It clears the way for a 30-year U.S. nuclear energy pact with Saudi Arabia while the Iran war continues.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-08T18:30:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/saudi-nuclear-deal-senate-vote-trump-917b545384a26f5c5f8a606d5962f81a"
+  },
+  {
+   "id": "2026-12-09-houthis-hit-kingdom-tower",
+   "section": "news",
+   "text": "Riyadh's Kingdom Tower was damaged in a Houthi attack early Wednesday that injured 13 people, Saudi authorities said.",
+   "detail": "Saudi Civil Defence said seven Saudi citizens and six residents were hurt and the type of projectile was still being determined. The Saudi-led coalition said it intercepted two ballistic missiles fired at the capital and that a tower sustained material damage. The Houthis had warned people to evacuate the 300-meter tower, calling it a legitimate target. Owner Prince Alwaleed bin Talal said repairs would begin Wednesday. It was the third building hit in Riyadh's central Olaya district in less than a week, Reuters reported.",
+   "why": "Houthi strikes are now reaching landmarks in the heart of the Saudi capital.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-08T17:20:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-10",
+   "when": "8:30 a.m. ET",
+   "text": "November Consumer Price Index, 8:30 a.m. ET.",
+   "detail": "Release date per the BLS December 2026 schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "branch": "legislative",
+   "text": "Government funding deadline.",
+   "detail": "Congress must pass funding or another stopgap by then to avoid a partial government shutdown."
+  },
+  {
+   "date": "2026-12-14",
+   "when": "Dec. 14-15",
+   "text": "G20 leaders' summit at Trump National Doral, Miami.",
+   "detail": "Dates per the State Department's media logistics notice; Kremlin spokesman Dmitry Peskov said Foreign Minister Sergey Lavrov will lead Russia's delegation (AP, Dec. 4)."
+  }
+ ]
+}

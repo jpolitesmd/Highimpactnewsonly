@@ -1,55 +1,6 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "events": [
-  {
-   "date": "2026-12-09",
-   "when": "",
-   "text": "Nvidia's extended deadline to file its delayed quarterly report (10-Q).",
-   "detail": "Nvidia's Dec. 4 SEC late-filing notice (Form 12b-25) gives it a five-day extension; it said it intends to file within that period.",
-   "tags": [
-    "markets"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "when": "9:45 a.m. ET",
-   "text": "Bank of Canada interest-rate decision, 9:45 a.m. ET.",
-   "detail": "Date and time per the Bank of Canada's announcement schedule; the final scheduled decision of 2026.",
-   "buzz": true,
-   "tags": [
-    "markets"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "when": "2:00 p.m. ET",
-   "text": "Fed interest-rate decision and new economic projections, ending the Dec. 8-9 meeting.",
-   "detail": "Meeting dates per the Fed's FOMC calendar; this meeting includes a Summary of Economic Projections.",
-   "buzz": true,
-   "tags": [
-    "markets"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "when": "After the close",
-   "text": "Broadcom reports fourth-quarter and fiscal-year results after the close; conference call 5:00 p.m. ET.",
-   "detail": "Date and call time (2 p.m. Pacific) per Broadcom's Nov. 9 announcement.",
-   "buzz": true,
-   "tags": [
-    "markets"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "when": "After the close",
-   "text": "Adobe reports fourth-quarter and fiscal-year results after the close; conference call 5:00 p.m. ET.",
-   "detail": "Date and call time (2 p.m. Pacific) per Adobe's Nov. 30 announcement.",
-   "buzz": true,
-   "tags": [
-    "markets"
-   ]
-  },
   {
    "date": "2026-12-10",
    "when": "8:30 a.m. ET",

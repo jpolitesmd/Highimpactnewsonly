@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:45:00-05:00",
+  "updated": "2026-12-10T21:40:00-05:00",
   "audits": [
     {
       "run": "2026-09-29T21:41:09-04:00",
@@ -588,6 +588,28 @@
         }
       ],
       "checklist_change": "Senate-votes line became a Congress line with a check for final House-Senate deals on major bills; Leaders' statements line adds on-record confirmation of spending scoops; older examples there compressed."
+    },
+    {
+      "run": "2026-12-10T21:40:00-05:00",
+      "day": "2026-12-09 evening + 2026-12-10 (both editions)",
+      "missed": [
+        {
+          "id": "2026-12-10-canada-foreign-spy-service",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "PM Carney launched Canada's Intelligence Strategy, creating Canada's first foreign intelligence service to reduce dependence on the CIA (pm.gc.ca https://www.pm.gc.ca/en/news/news-releases/2026/12/10/prime-minister-carney-launches-canadas-intelligence-strategy, NYT, BBC, CBC). Never run; can lead next morning's Yesterday group."
+        },
+        {
+          "id": "2026-12-09-samsung-modexus-14-5b",
+          "impact": 2,
+          "should_have_caught": "evening",
+          "reason": "Samsung agreed to buy U.S. cooling maker Modexus Solutions for $14.5B, largest overseas acquisition by a South Korean company (Reuters, WSJ, AFP). Never run."
+        }
+      ],
+      "near_misses": [
+        "2026-12-10 South Korea's National Assembly impeached Chief Justice Cho Hee-dae 169-4 (AFP, Korea Herald) - impact 2"
+      ],
+      "checklist_change": "Extended the Leaders/treaties line to allied PM newsrooms and new intelligence/defense agencies; added record foreign buyouts of U.S. firms as Money impact 2."
     }
   ]
 }

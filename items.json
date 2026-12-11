@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:50:00-05:00",
+ "updated": "2026-12-11T05:40:00-05:00",
  "items": [
   {
    "id": "2026-12-09-senate-saudi-nuclear-deal",
@@ -23507,6 +23507,120 @@
     "impeachment"
    ],
    "added_at": "2026-12-10T16:50:00-05:00"
+  },
+  {
+   "id": "2026-12-11-xi-g20-trump-truce-extension",
+   "section": "news",
+   "topic": "trade",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-11T02:30:00-05:00",
+   "time_known": false,
+   "pin": "2026-12-11 morning",
+   "pin_order": 1,
+   "thread": "trade-tariffs",
+   "text": "The U.S.-China trade truce, which expires Jan. 10, will be extended, President Trump said, and China confirmed Xi Jinping will attend next week's G20 summit in Florida.",
+   "detail": "\"We'll extend it, yeah, and we'll do better,\" Trump told reporters Thursday, adding that China would \"buy a lot more soybeans and other things.\" He gave no length for the extension. On Friday, Chinese Foreign Ministry spokesperson Mao Ning said Xi will travel Sunday to Wednesday and give a speech at the summit, which Trump hosts Monday and Tuesday in Doral, Florida; she did not confirm the extension, saying the two sides should carry out \"the important common understandings reached by the two leaders.\" Trump and Xi are expected to meet on the sidelines, their fourth face-to-face meeting this year. Under the truce, the two countries agreed to scale back tariffs and hold off on new trade restrictions; the U.S. eased some chip-technology and ethane export limits, and China eased access to rare earths. The last extension, agreed before Xi's September visit, ran two months.",
+   "why": "Ending the truce could bring back the steep tariffs that hit prices and farm exports during last year's trade war.",
+   "source": "AP",
+   "url": "https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc",
+   "tags": [
+    "china",
+    "tariffs",
+    "trade",
+    "g20"
+   ],
+   "notes": "Trump remark verified against full AP copy (Aamer Madhani) at KOB; Xi trip from AP Beijing copy (Dec 11) at ClickOnDetroit. Statement of intent, not a signed extension.",
+   "added_at": "2026-12-11T05:40:00-05:00"
+  },
+  {
+   "id": "2026-12-10-huang-apologizes-house-intel",
+   "section": "news",
+   "topic": "tech",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-10T13:52:00-05:00",
+   "time_known": false,
+   "thread": "nvidia-huang",
+   "text": "Nvidia CEO Jensen Huang apologized to the House Intelligence Committee for \"poor judgment about security\" and acknowledged that Nvidia chips have been diverted to China.",
+   "detail": "In a classified session Thursday, his third appearance before Congress, Huang called his affair with a Chinese businesswoman whom U.S. officials believe was a spy for Beijing, and his use of personal devices in China, \"mistakes.\" \"I should have been more careful,\" his opening statement said. \"I'm sorry.\" He described a new security framework for Nvidia's Vera Rubin chips under which, for some customers, Nvidia would own the systems for their whole useful life so it can see where each one is and who uses it. Ahead of the session, Nvidia said in its delayed quarterly filing that it is likely to face large fines and penalties as lawsuits and investigations into possible chip smuggling proceed. Senators plan to question Commerce Secretary Howard Lutnick next week on export-control enforcement.",
+   "why": "Lawmakers of both parties are weighing whether the most valuable U.S. chipmaker kept its AI technology out of China's hands.",
+   "source": "AP",
+   "url": "https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df",
+   "tags": [
+    "nvidia",
+    "china",
+    "congress",
+    "ai"
+   ],
+   "notes": "Verified against full AP copy (Lisa Mascaro) in the Philadelphia Inquirer.",
+   "added_at": "2026-12-11T05:40:00-05:00"
+  },
+  {
+   "id": "2026-12-10-iran-hormuz-ban-israel-port-calls",
+   "section": "news",
+   "topic": "ship",
+   "region": "World",
+   "world_region": "mideast",
+   "impact": 3,
+   "time": "2026-12-10T15:44:00-05:00",
+   "time_known": false,
+   "thread": "iran-war",
+   "text": "Ships that call at Israeli ports from Jan. 1 will be barred from the Strait of Hormuz for 24 months, Iran's Persian Gulf Strait Authority announced.",
+   "detail": "The Iranian body, which manages traffic through the strait, also said ships with Israeli origins, destinations, owners or charterers remain banned. The announcement did not say how the rule would be enforced. The strait carries a large share of the world's traded oil, and Iran has asserted control over transit during its war with the United States and Israel while the U.S. maintains a naval blockade of Iranian ports.",
+   "why": "It would force shipping companies to choose between serving Israel and reaching ports inside the Gulf.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?update=5233465",
+   "tags": [
+    "iran",
+    "hormuz",
+    "israel",
+    "shipping"
+   ],
+   "notes": "Attributed to the Iranian authority; Al Jazeera live update. No AP/Reuters copy found by 5:40 a.m.",
+   "added_at": "2026-12-11T05:40:00-05:00"
+  },
+  {
+   "id": "2026-12-10-fincen-marijuana-bank-guidance",
+   "section": "money",
+   "money_beat": "rates",
+   "topic": "chart",
+   "region": "US",
+   "impact": 2,
+   "time": "2026-12-10T12:00:00-05:00",
+   "time_known": false,
+   "text": "New Treasury guidance says banks need not file a suspicious-activity report just because a customer sells federally authorized Schedule III marijuana, replacing 2014 rules.",
+   "detail": "FinCEN's guidance (FIN-2026-G001), issued Dec. 10 with a statement of enforcement policy for Schedule III marijuana businesses, says a customer's marijuana activity does not by itself show it is illegal. Banks must still file a report when they suspect activity outside a DEA registration or state license or other illegal conduct, and the guidance sets what such reports should include when marijuana activity is legal under state law but not federal law. It follows the DEA's April order placing FDA-approved and state-licensed medical marijuana products in Schedule III; a rule to move all marijuana there is still pending. The guidance does not change BSA legal requirements.",
+   "why": "It could make it easier for licensed medical marijuana businesses to get ordinary bank accounts.",
+   "source": "FinCEN",
+   "url": "https://www.fincen.gov/news/news-releases/fincen-issues-guidance-statement-enforcement-policy-concerning-bsa-obligations-financial-institutions-serving-marijuana-related-businesses",
+   "tags": [
+    "marijuana",
+    "banking",
+    "treasury"
+   ],
+   "notes": "Details from the guidance PDF.",
+   "added_at": "2026-12-11T05:40:00-05:00"
+  },
+  {
+   "id": "2026-12-10-don-mclean-dies",
+   "section": "news",
+   "topic": "culture",
+   "region": "US",
+   "impact": 2,
+   "time": "2026-12-10T16:45:00-05:00",
+   "time_known": false,
+   "text": "Don McLean, the singer-songwriter of \"American Pie,\" died Thursday at 81 in Palm Springs, California.",
+   "detail": "He died at a hospital of cardiac arrest brought on by complications of heart disease, his brand manager Kirt Webster said. \"American Pie,\" built around the 1959 plane crash that killed Buddy Holly, Ritchie Valens and J.P. \"The Big Bopper\" Richardson, became a generational anthem; McLean also had hits with \"Vincent (Starry, Starry Night)\" and \"Castles in the Air.\" He entered the Songwriters Hall of Fame in 2004.",
+   "why": "\"American Pie\" is one of the best-known songs in American pop music.",
+   "source": "AP",
+   "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+   "tags": [
+    "music",
+    "obituary"
+   ],
+   "notes": "Verified against full AP copy (Mark Kennedy) at PBS NewsHour. Workplace-gossip pick.",
+   "added_at": "2026-12-11T05:40:00-05:00"
   }
  ]
 }

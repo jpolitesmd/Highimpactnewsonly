@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-11-morning",
+   "date": "2026-12-11",
+   "edition": "morning",
+   "count": 7,
+   "lead": "The U.S.-China trade truce, which expires Jan. 10, will be extended, President Trump said, and China confirmed Xi Jinping will attend next week's G20 summit in Florida."
+  },
+  {
    "key": "2026-12-10-evening",
    "date": "2026-12-10",
    "edition": "evening",
@@ -1002,5 +1009,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-10T16:34:39-05:00"
+ "updated": "2026-12-11T05:27:28-05:00"
 }

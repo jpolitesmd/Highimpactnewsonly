@@ -1,0 +1,200 @@
+{
+ "date": "2026-12-11",
+ "edition": "morning",
+ "subject": "Friday, Dec 11 - Morning edition",
+ "published": "2026-12-11T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-11-xi-g20-trump-truce-extension",
+   "section": "news",
+   "text": "The U.S.-China trade truce, which expires Jan. 10, will be extended, President Trump said, and China confirmed Xi Jinping will attend next week's G20 summit in Florida.",
+   "detail": "\"We'll extend it, yeah, and we'll do better,\" Trump told reporters Thursday, adding that China would \"buy a lot more soybeans and other things.\" He gave no length for the extension. On Friday, Chinese Foreign Ministry spokesperson Mao Ning said Xi will travel Sunday to Wednesday and give a speech at the summit, which Trump hosts Monday and Tuesday in Doral, Florida; she did not confirm the extension, saying the two sides should carry out \"the important common understandings reached by the two leaders.\" Trump and Xi are expected to meet on the sidelines, their fourth face-to-face meeting this year. Under the truce, the two countries agreed to scale back tariffs and hold off on new trade restrictions; the U.S. eased some chip-technology and ethane export limits, and China eased access to rare earths. The last extension, agreed before Xi's September visit, ran two months.",
+   "why": "Ending the truce could bring back the steep tariffs that hit prices and farm exports during last year's trade war.",
+   "impact": 3,
+   "topic": "trade",
+   "region": "US",
+   "time": "2026-12-11T02:30:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc"
+  },
+  {
+   "id": "2026-12-10-don-mclean-dies",
+   "section": "news",
+   "text": "Don McLean, the singer-songwriter of \"American Pie,\" died Thursday at 81 in Palm Springs, California.",
+   "detail": "He died at a hospital of cardiac arrest brought on by complications of heart disease, his brand manager Kirt Webster said. \"American Pie,\" built around the 1959 plane crash that killed Buddy Holly, Ritchie Valens and J.P. \"The Big Bopper\" Richardson, became a generational anthem; McLean also had hits with \"Vincent (Starry, Starry Night)\" and \"Castles in the Air.\" He entered the Songwriters Hall of Fame in 2004.",
+   "why": "\"American Pie\" is one of the best-known songs in American pop music.",
+   "impact": 2,
+   "topic": "culture",
+   "region": "US",
+   "time": "2026-12-10T16:45:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa"
+  },
+  {
+   "id": "2026-12-10-eisenkot-sworn-in-netanyahu-out",
+   "section": "news",
+   "text": "Gadi Eisenkot became Israel's prime minister after the Knesset approved his government 58-50, ending Benjamin Netanyahu's tenure.",
+   "detail": "In a special sitting Thursday, 58 lawmakers voted for the 38th government of Israel, 50 voted against and 11 abstained, the Knesset said; Eisenkot and his ministers then pledged allegiance in the chamber. The government falls short of a 61-seat majority but needed only more votes for than against. Eisenkot, a former military chief who leads the Yashar party, will also serve as interior minister; Avigdor Lieberman becomes defense minister, Yair Lapid foreign minister and Yair Golan internal security minister. The coalition agreements call for a state commission of inquiry into the Oct. 7, 2023, attack within 14 days. The Ra'am party voted for the government; the ultra-Orthodox United Torah Judaism split five to two. Netanyahu, who still faces a corruption trial, moves to the opposition; in his speech he said bringing down Iran's government remains the top priority and he would back that mission from the opposition.",
+   "why": "A new government in Israel, a U.S. ally at war with Iran, ends the long run of its longest-serving prime minister.",
+   "impact": 4,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-12-10T15:30:00-05:00",
+   "time_known": false,
+   "source": "Knesset",
+   "url": "https://main.knesset.gov.il/EN/News/PressReleases/pages/press101226e.aspx"
+  },
+  {
+   "id": "2026-12-10-iran-hormuz-ban-israel-port-calls",
+   "section": "news",
+   "text": "Ships that call at Israeli ports from Jan. 1 will be barred from the Strait of Hormuz for 24 months, Iran's Persian Gulf Strait Authority announced.",
+   "detail": "The Iranian body, which manages traffic through the strait, also said ships with Israeli origins, destinations, owners or charterers remain banned. The announcement did not say how the rule would be enforced. The strait carries a large share of the world's traded oil, and Iran has asserted control over transit during its war with the United States and Israel while the U.S. maintains a naval blockade of Iranian ports.",
+   "why": "It would force shipping companies to choose between serving Israel and reaching ports inside the Gulf.",
+   "impact": 3,
+   "topic": "ship",
+   "region": "World",
+   "time": "2026-12-10T15:44:00-05:00",
+   "time_known": false,
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?update=5233465"
+  },
+  {
+   "id": "2026-12-10-house-blocks-ndaa-fisa-rule",
+   "section": "news",
+   "text": "The annual defense policy bill and a surveillance-law renewal stalled in the House, which voted 224-197 against a measure to bring them to the floor.",
+   "detail": "Fourteen Republicans joined all 210 voting Democrats to defeat the rule for the $1.15 trillion National Defense Authorization Act and the Foreign Intelligence Accountability Act, which would renew Section 702 of the Foreign Intelligence Surveillance Act. Democrats said the defense bill must limit funding for offensive operations against Iran. Congress has passed the NDAA every year for 65 years; aides told Reuters leaders will try again before the year ends. Section 702 surveillance can continue under existing court approvals until March 17. Earlier Thursday the House also rejected, 220-205, the rule for the Senate-passed Protect College Sports Act on athlete pay and transfers. In the Senate, Majority Leader John Thune set a Friday vote on the House-passed stopgap that funds the government through March 19, after dropping his broader year-end package.",
+   "why": "Military pay raises and spy-agency powers are in limbo with weeks left before Democrats take control of Congress.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-10T15:32:00-05:00",
+   "time_known": true,
+   "source": "House Clerk",
+   "url": "https://clerk.house.gov/Votes/2026351"
+  },
+  {
+   "id": "2026-12-10-huang-apologizes-house-intel",
+   "section": "news",
+   "text": "Nvidia CEO Jensen Huang apologized to the House Intelligence Committee for \"poor judgment about security\" and acknowledged that Nvidia chips have been diverted to China.",
+   "detail": "In a classified session Thursday, his third appearance before Congress, Huang called his affair with a Chinese businesswoman whom U.S. officials believe was a spy for Beijing, and his use of personal devices in China, \"mistakes.\" \"I should have been more careful,\" his opening statement said. \"I'm sorry.\" He described a new security framework for Nvidia's Vera Rubin chips under which, for some customers, Nvidia would own the systems for their whole useful life so it can see where each one is and who uses it. Ahead of the session, Nvidia said in its delayed quarterly filing that it is likely to face large fines and penalties as lawsuits and investigations into possible chip smuggling proceed. Senators plan to question Commerce Secretary Howard Lutnick next week on export-control enforcement.",
+   "why": "Lawmakers of both parties are weighing whether the most valuable U.S. chipmaker kept its AI technology out of China's hands.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-12-10T13:52:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df"
+  },
+  {
+   "id": "2026-12-10-trump-violent-crime-compact-order",
+   "section": "news",
+   "text": "An executive order President Trump signed Thursday tells the attorney general to draft model state crime laws and favor states that adopt them for federal grants.",
+   "detail": "The order sets up a \"National Compact to Defeat Violent Crime\" with governors and state legislatures. Model laws would include minimum terms of 30 years to life, or life without parole, for adults convicted of serious violent felonies or repeated serious felonies; pretrial detention for people with multiple felony convictions facing new serious charges; prosecuting minors who commit serious violent crimes as adults; and civil penalties for state or local officials and judges who are \"excessively lenient\" with repeat offenders. The attorney general is also to identify state constitutional provisions that could block such laws and give priority for grants, federal law enforcement deployments and training to states that join.",
+   "why": "States that sign on could get more federal money and agents, in exchange for much tougher sentencing laws.",
+   "impact": 3,
+   "topic": "whitehouse",
+   "region": "US",
+   "time": "2026-12-10T12:00:00-05:00",
+   "time_known": false,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 2
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-10-time-person-of-year-amodei",
+   "section": "tech",
+   "text": "Anthropic CEO Dario Amodei is TIME's 2026 Person of the Year, the magazine announced Thursday.",
+   "detail": "TIME's editor-in-chief, Sam Jacobs, published the magazine's explanation of the choice with the announcement. Amodei co-founded Anthropic, the maker of the Claude AI models. Reuters also reported the selection.",
+   "why": "It marks how central artificial intelligence and its builders became to 2026's biggest stories.",
+   "impact": 2,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-12-10T08:58:00-05:00",
+   "time_known": true,
+   "source": "TIME",
+   "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+  }
+ ],
+ "week": [
+  {
+   "id": "2026-12-09-education-dept-strips-aba-accreditor",
+   "section": "news",
+   "text": "The American Bar Association's law-school accrediting council lost its federal recognition, effective immediately, by order of the Education Department.",
+   "detail": "Under Secretary of Education Nicholas Kent terminated recognition of the Council of the ABA Section of Legal Education and Admissions to the Bar after finding at least 26 instances of noncompliance with federal rules, including failing to stay separate and independent from the ABA as the law requires. Kent also faulted the council for taking years to repeal diversity, equity and inclusion policies. The department said students see no immediate change: schools that rely on the council for federal student aid have up to 18 months to get accredited by another recognized agency, students keep their aid eligibility in the meantime, and veterans can still use GI Bill benefits for law school. Schools whose universities hold institutional accreditation from another recognized agency are not affected.",
+   "why": "The ABA has long been the gatekeeper for American law schools; federal student aid at some schools now hinges on finding a new accreditor.",
+   "impact": 4,
+   "topic": "agency",
+   "region": "US",
+   "time": "2026-12-09T17:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. Department of Education",
+   "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-terminates-council-of-section-of-legal-education-and-admissions-bar-of-american-bar-association-federally-recognized"
+  },
+  {
+   "id": "2026-12-09-fed-raises-rates-4-percent",
+   "section": "money",
+   "text": "The Federal Reserve raised its benchmark interest rate a quarter point to 4% to 4.25%, its second hike in three months, and signaled more increases in 2027.",
+   "detail": "The Federal Open Market Committee voted 12-0. Its statement said economic activity \"is expanding at a strong pace,\" inflation \"remains elevated\" and the move \"will help support a timely return of inflation\" to the 2% goal. New projections show officials expect at least another half-point of hikes in 2027: nine of 18 penciled in two more quarter-point increases and eight penciled in three, Reuters and The New York Times reported. Chair Kevin Warsh told reporters \"inflation is too high.\" President Trump had pushed for a rate cut. The Fed's full release list showed no other policy or leadership announcements Wednesday. Earlier in the day the Bank of Canada also raised its key rate a quarter point, to 2.75%, its second straight hike.",
+   "why": "Higher Fed rates push up what Americans pay on credit cards, car loans and other borrowing.",
+   "impact": 4,
+   "topic": "chart",
+   "region": "US",
+   "time": "2026-12-09T14:00:00-05:00",
+   "time_known": true,
+   "source": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "id": "2026-12-09-scotus-video-privacy-law-paramount",
+   "section": "news",
+   "text": "A 1988 video privacy law covers people who subscribe to any product from a company that offers videos, the Supreme Court ruled unanimously, reviving a suit against Paramount.",
+   "detail": "In Salazar v. Paramount Global, Justice Neil Gorsuch wrote for a 9-0 court that a \"consumer\" under the Video Privacy Protection Act includes anyone who rents, buys or subscribes to any good or service from a video provider, not only video products. Michael Salazar, who subscribed to a free newsletter from Paramount's 247Sports site, says the site's Meta Pixel shared his video viewing with Facebook. The ruling reverses the 6th Circuit and sends the case back; Salazar must still prove his claims. It is the court's first decision in an argued case this term. Justice Amy Coney Barrett filed a concurrence.",
+   "why": "It makes it easier to sue websites that share what people watch with advertisers.",
+   "impact": 4,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-09T10:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/government/us-supreme-court-broadly-interprets-1980s-video-privacy-law-digital-era-2026-12-09/"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-11",
+   "branch": "legislative",
+   "text": "Government funding deadline.",
+   "detail": "Congress must pass funding or another stopgap by then to avoid a partial government shutdown."
+  },
+  {
+   "date": "2026-12-14",
+   "when": "Dec. 14-15",
+   "text": "G20 leaders' summit at Trump National Doral, Miami.",
+   "detail": "Dates per the State Department's media logistics notice; Kremlin spokesman Dmitry Peskov said Foreign Minister Sergey Lavrov will lead Russia's delegation (AP, Dec. 4)."
+  },
+  {
+   "date": "2026-12-14",
+   "when": "Scheduled",
+   "text": "White House hearing on whether to fire Fed Governor Lisa Cook.",
+   "detail": "Cook's lawyer says she will not take part unless NEC Director Kevin Hassett is removed from the panel (Wall Street Journal).",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-11",
+ "edition": "evening",
+ "subject": "Friday, Dec 11 - Evening edition",
+ "published": "2026-12-11T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-11-senate-advances-stopgap-85-14",
+   "section": "news",
+   "text": "The stopgap bill to keep the government open through March 19 cleared a key Senate vote 85-14, hours before funding runs out at midnight.",
+   "detail": "The Senate voted to cut off debate on the House-passed measure (H.R. 1520), which keeps most agencies funded at current levels through March 19 and funds military construction, veterans programs and the legislative branch through Sept. 30. Ten Democrats and four Republicans (Hoeven, Paul, Schmitt and Rick Scott) voted no. A final vote was still pending Friday afternoon; Reuters reported that Scott was holding up passage to seek a vote on making daylight saving time permanent, and NBC News said senators were working on a deal to speed the final vote. Funding lapses at 12:01 a.m. Saturday. The bill sets no limits on the Iran war; Sen. Tammy Duckworth's bid to add one was blocked. If it passes, it goes to President Trump, who has signaled he will sign it.",
+   "why": "A final Senate vote tonight decides whether federal agencies stay open into the new year.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-11T12:35:00-05:00",
+   "time_known": true,
+   "source": "U.S. Senate Daily Press",
+   "url": "https://www.dailypress.senate.gov/"
+  },
+  {
+   "id": "2026-12-11-house-passes-farm-bill-376-43",
+   "section": "news",
+   "text": "A five-year farm bill passed the House 376-43, delaying cuts to food-stamp programs for two years and sending the measure to the Senate.",
+   "detail": "The Farm, Food, and National Security Act (H.R. 11270), the first full farm-program renewal since 2018, extends farm, nutrition, conservation and rural programs through fiscal 2031. All 207 voting Democrats backed it, joining 168 Republicans and one independent; all 43 no votes were Republicans. Democrats signed on after winning a two-year delay in SNAP changes from last year's Republican tax-and-spending law. The bill also permanently allows year-round sales of E15 gasoline, reinstates mandatory country-of-origin labels for imported beef and expands disaster aid, AP and Roll Call reported. Senate Majority Leader John Thune said the Senate will take it up; Roll Call reported action is expected next week.",
+   "why": "Farm subsidies, food-stamp rules and some gasoline sales hinge on whether the Senate acts before this Congress ends.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-11T11:30:00-05:00",
+   "time_known": false,
+   "source": "House Clerk",
+   "url": "https://clerk.house.gov/Votes/2026355"
+  },
+  {
+   "id": "2026-12-11-appeals-court-kelly-hegseth",
+   "section": "news",
+   "text": "Sen. Mark Kelly cannot be punished by the Pentagon for a video urging troops to refuse illegal orders, a federal appeals court ruled 2-1.",
+   "detail": "A D.C. Circuit panel upheld U.S. District Judge Richard Leon's order blocking Defense Secretary Pete Hegseth from censuring the Arizona Democrat and reviewing his retired Navy rank and pay while his lawsuit proceeds. Judge Florence Pan wrote that Kelly made \"an accurate statement of military policy and the law\"; Judge Cornelia Pillard concurred and Judge Karen Henderson dissented. The Justice Department said it \"strongly disagrees\" with the ruling. The same court also ruled Friday that the Transportation Department improperly withheld highway money from California over its commercial driver's licenses for noncitizens.",
+   "why": "The ruling protects retired service members' political speech from military discipline while the case goes on.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-11T10:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/us-court-blocks-punishment-senator-mark-kelly-over-troop-remarks-2026-12-11/"
+  },
+  {
+   "id": "2026-12-11-federal-hemp-thc-ban-takes-effect",
+   "section": "news",
+   "text": "Hemp-derived THC gummies, seltzers and similar products became illegal nationwide Friday as a federal ban took effect after a judge refused to block it.",
+   "detail": "Congress voted last year to close a 2018 Farm Bill loophole that let products with impairing levels of THC be sold outside state cannabis markets, including at gas stations and convenience stores; the deadline was later pushed to Dec. 11. Late Thursday, U.S. District Judge James Hendrix in Texas denied the industry's emergency request, writing that \"Congress – not this Court – is likely the appropriate forum.\" No fix was added to this week's funding bill. Total Wine said THC drink sales had passed vodka sales; some makers have laid off staff, AP reported.",
+   "why": "A multibillion-dollar product category sold in stores across the country is now banned under federal law.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-11T00:01:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/e184838f9f8375ead43f1c7a5c7259b2"
+  },
+  {
+   "id": "2026-12-11-houthis-threaten-riyadh-jeddah",
+   "section": "news",
+   "text": "Yemen's Houthis told people to evacuate Riyadh's financial district and the Red Sea port of Jeddah, saying both will be targets.",
+   "detail": "Houthi military spokesman Yahya Saree said towers in the King Abdullah Financial District will be \"the scene of our military operations at a time of our choosing,\" citing Saudi strikes on Yemen's Hodeidah port. The Saudi-led coalition later said it intercepted a Houthi drone heading toward western Saudi Arabia. The threat came days after a Houthi strike on Riyadh's Kingdom Tower wounded 13. Saudi-owned Al Arabiya reported that Crown Prince Mohammed bin Salman canceled plans to attend next week's G20 summit in Miami. Separately, Iran ordered schools and public offices shut Saturday, its second shutdown this week, to cut gas use amid war damage.",
+   "why": "The threats widen the Iran war's regional front as world leaders head to the G20.",
+   "impact": 2,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-11T09:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 5
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-11",
+   "branch": "legislative",
+   "text": "Government funding deadline.",
+   "detail": "Congress must pass funding or another stopgap by then to avoid a partial government shutdown."
+  },
+  {
+   "date": "2026-12-14",
+   "when": "Dec. 14-15",
+   "text": "G20 leaders' summit at Trump National Doral, Miami.",
+   "detail": "Dates per the State Department's media logistics notice; Kremlin spokesman Dmitry Peskov said Foreign Minister Sergey Lavrov will lead Russia's delegation (AP, Dec. 4)."
+  },
+  {
+   "date": "2026-12-14",
+   "when": "Scheduled",
+   "text": "White House hearing on whether to fire Fed Governor Lisa Cook.",
+   "detail": "Cook's lawyer says she will not take part unless NEC Director Kevin Hassett is removed from the panel (Wall Street Journal).",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

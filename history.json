@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "events": [
   {
    "date": "2026-01-03",
@@ -372,6 +372,13 @@
    "topic": "ballot",
    "text": "Israel's Knesset approved Gadi Eisenkot's government 58-50, making the former military chief prime minister and ending Benjamin Netanyahu's tenure as Israel's longest-serving leader.",
    "url": "https://main.knesset.gov.il/EN/News/PressReleases/pages/press101226e.aspx"
+  },
+  {
+   "date": "2026-12-12",
+   "impact": 4,
+   "topic": "capitol",
+   "text": "President Trump signed a stopgap bill funding most of the government through March 19, averting a shutdown and giving full-year funding to Veterans Affairs, military construction and the legislative branch.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
   }
  ]
 }

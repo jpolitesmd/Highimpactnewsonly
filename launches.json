@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:45:00-05:00",
+  "updated": "2026-12-12T05:45:00-05:00",
   "block": {
     "start": "2026-12-07",
     "end": "2026-12-20",
@@ -18,6 +18,25 @@
       "note": "Backup: Mon., Dec. 14 at 7:02 p.m."
     },
     {
+      "date": "2026-12-16",
+      "sort": "21:21",
+      "time": "9:21 p.m.–1:21 a.m. window",
+      "rocket": "Falcon 9",
+      "mission": "USSF-491",
+      "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
+      "url": "https://www.spacex.com/launches/ussf491",
+      "note": "Backup: Thu., Dec. 17 at 9:07 p.m."
+    },
+    {
+      "date": "2026-12-18",
+      "sort": "99",
+      "time": "Time TBD",
+      "rocket": "Falcon 9",
+      "mission": "Starlink 15-21",
+      "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
+      "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
       "date": "2026-12-19",
       "sort": "03:53",
       "time": "3:53–6:18 a.m. window",
@@ -26,15 +45,6 @@
       "site": "SLC-40, Cape Canaveral Space Force Station, Fla.",
       "url": "https://www.spacex.com/launches/lf-04",
       "note": "Backup: Sun., Dec. 20 at 3:32 a.m."
-    },
-    {
-      "date": "2026-12-19",
-      "sort": "11:35",
-      "time": "11:35 a.m.–3:35 p.m. window",
-      "rocket": "Falcon 9",
-      "mission": "Starlink 15-21",
-      "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
-      "url": "https://www.spacex.com/launches/sl-15-21"
     }
   ]
 }

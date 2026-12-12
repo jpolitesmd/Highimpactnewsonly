@@ -1,0 +1,217 @@
+{
+ "date": "2026-12-12",
+ "edition": "morning",
+ "subject": "Saturday, Dec 12 - Morning edition",
+ "published": "2026-12-12T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-11-senate-passes-stopgap-82-14",
+   "section": "news",
+   "text": "The stopgap bill funding most of the government through March 19 passed the Senate 82-14 Friday night, hours before the midnight deadline, and went to President Trump.",
+   "detail": "The Senate agreed to the House-passed measure (H.R. 1520) at 8:41 p.m., so it goes straight to the president; Congress.gov lists it as presented to him Friday. It keeps most agencies funded at current levels through March 19 and gives a full year of money, through Sept. 30, to Veterans Affairs, military construction projects and the legislative branch. Trump has indicated he will sign it; he wrote Friday afternoon that the Senate should keep its focus on keeping the government open. As of early Saturday no signing had been announced. The bill sets no limits on the Iran war and adds no Pentagon cash infusion. Sen. Rick Scott lifted his hold, which he had used to seek a vote on permanent daylight saving time, after Trump urged him to stand aside. The March deadline falls after Democrats take control of both chambers in January.",
+   "why": "It keeps federal agencies, paychecks and services running into the new year once the president signs it.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-11T20:41:00-05:00",
+   "time_known": true,
+   "source": "U.S. Senate (roll call vote 305)",
+   "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm"
+  },
+  {
+   "id": "2026-12-12-serbia-explosives-factory-blast",
+   "section": "news",
+   "text": "An explosion at an explosives factory near Belgrade, Serbia, killed several people, including a firefighter, and injured about 700, officials said.",
+   "detail": "The blast hit the Prva Iskra Baric plant in the town of Baric, 18 miles from Belgrade, at about 3:30 a.m. Saturday local time, followed by several smaller explosions. Luka Causic, head of the Interior Ministry's emergency sector, confirmed several deaths but gave no number. The Health Ministry said more than 600 people were treated at Belgrade hospitals, including 60 children, 24 of them hospitalized. Authorities evacuated the whole town of about 6,000 people for fear of more explosions; Causic said firefighters kept the fire from reaching the part of the plant holding far more explosives and warned that local drinking water was contaminated. Defense Minister Bratislav Gasic said a small number of employees were inside. The factory's general manager said the first detonation apparently came where large quantities of explosives were stored. The cause is under investigation.",
+   "why": "It is one of Europe's worst industrial disasters in years, at a defense plant that makes high explosives.",
+   "impact": 4,
+   "topic": "disaster",
+   "region": "World",
+   "time": "2026-12-11T21:30:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
+  },
+  {
+   "id": "2026-12-11-judge-halts-hud-mixed-status-rule",
+   "section": "news",
+   "text": "A Trump administration rule cutting off federal housing aid to families with any member lacking eligible immigration status was halted by a federal judge.",
+   "detail": "U.S. District Judge Brian Murphy in Boston postponed the Housing and Urban Development rule, which was to take effect Monday, while the lawsuit proceeds, writing that it went against \"the overwhelming weight of statutory text, history, and common sense.\" For three decades Congress has allowed prorated aid for mixed-status households; the rule would bar them from any assistance and require housing authorities to report residents living in the country illegally to Homeland Security. Plaintiffs cited HUD data that up to 80,000 people, including 35,000 children, could be affected. HUD Secretary Scott Turner said taxpayer-funded aid is meant for eligible citizens; the agency said the earliest evictions under the rule could begin is March 14, 2027. The Massachusetts case is one of four challenging the rule.",
+   "why": "Tens of thousands of people in public and subsidized housing keep their aid while the case goes on.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-11T17:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/trump-administration-housing-lawsuit-mixed-status-649de21f693534fa7839eb653e5d8b6f"
+  },
+  {
+   "id": "2026-12-11-kagan-pauses-venezuela-tps-ruling",
+   "section": "news",
+   "text": "Deportation protections for Venezuelans will not come back Dec. 15 for now, after Justice Elena Kagan paused a lower-court ruling restoring them.",
+   "detail": "Kagan, who handles emergency appeals from the Ninth Circuit, granted the administration an administrative stay Friday afternoon to give the full court time to consider its request, and told the challengers to respond by noon Dec. 18. The Ninth Circuit had ruled Dec. 8 that ending Venezuela's Temporary Protected Status was unlawful, which would have revived protections for hundreds of thousands of Venezuelans on Dec. 15. Solicitor General D. John Sauer asked the justices to reverse that ruling outright without full briefing, calling it \"so obviously wrong\" that it \"cries out for summary reversal.\" It is the administration's fourth emergency trip to the Supreme Court in the case.",
+   "why": "Venezuelans who lost TPS stay without work permits or deportation protection while the Supreme Court decides.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-11T16:40:00-05:00",
+   "time_known": false,
+   "source": "Courthouse News Service",
+   "url": "https://www.courthousenews.com/supreme-court-keeps-protected-status-for-venezuelan-migrants-on-ice"
+  },
+  {
+   "id": "2026-12-11-milwaukee-mosque-targeted-attack",
+   "section": "news",
+   "text": "A gunman wearing body armor with a swastika killed one person and wounded another outside a Milwaukee mosque in what police called a targeted attack on Muslims.",
+   "detail": "The shooting began about 1:18 p.m. Central time Friday in the parking lot of the Islamic Da'wa Center during Friday prayers, Police Chief Jeffrey Norman said; one victim died at the scene and the other was hospitalized. An armed man at the scene who is not a police officer shot the 19-year-old gunman, who later died; Norman called his actions heroic, saying he \"prevented multiple casualties.\" Police recovered multiple firearms, including rifles, magazines and the armor. \"Based upon our preliminary investigation, we believe this was a targeted attack to the Muslim community,\" Norman said. Two law enforcement officials identified the gunman to AP as Kaiden Fitterer. The FBI and the Milwaukee County Sheriff's Office are investigating with police.",
+   "why": "It is a deadly hate attack on a house of worship, cut short by a bystander.",
+   "impact": 4,
+   "topic": "security",
+   "region": "US",
+   "time": "2026-12-11T14:18:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d"
+  },
+  {
+   "id": "2026-12-11-scotus-acting-us-attorneys",
+   "section": "news",
+   "text": "Whether President Trump can keep allies as top federal prosecutors without Senate confirmation will be decided by the Supreme Court, which agreed to hear two cases.",
+   "detail": "The justices took up the Justice Department's appeals of rulings that John Sarcone (Northern District of New York) and Sigal Chattah (Nevada) were unlawfully installed as acting U.S. attorneys after their 120-day interim terms ran out; the 2nd and 9th Circuits ruled against the administration. Arguments are expected next year, with a decision by the end of June. Solicitor General D. John Sauer told the court the rulings cast \"a pall over roughly a dozen U.S. Attorney's Offices nationwide.\" Sarcone had obtained subpoenas in an investigation of New York Attorney General Letitia James's office.",
+   "why": "The ruling could decide who legally runs about a dozen federal prosecutors' offices and their cases.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-11T16:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/supreme-court-weigh-trump-bid-keep-allies-top-federal-prosecutors-2026-12-11/"
+  },
+  {
+   "id": "2026-12-11-senate-advances-stopgap-85-14",
+   "section": "news",
+   "text": "The stopgap bill to keep the government open through March 19 cleared a key Senate vote 85-14, hours before funding runs out at midnight.",
+   "detail": "The Senate voted to cut off debate on the House-passed measure (H.R. 1520), which keeps most agencies funded at current levels through March 19 and funds military construction, veterans programs and the legislative branch through Sept. 30. Ten Democrats and four Republicans (Hoeven, Paul, Schmitt and Rick Scott) voted no. A final vote was still pending Friday afternoon; Reuters reported that Scott was holding up passage to seek a vote on making daylight saving time permanent, and NBC News said senators were working on a deal to speed the final vote. Funding lapses at 12:01 a.m. Saturday. The bill sets no limits on the Iran war; Sen. Tammy Duckworth's bid to add one was blocked. If it passes, it goes to President Trump, who has signaled he will sign it.",
+   "why": "A final Senate vote tonight decides whether federal agencies stay open into the new year.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-11T12:35:00-05:00",
+   "time_known": true,
+   "source": "U.S. Senate Daily Press",
+   "url": "https://www.dailypress.senate.gov/"
+  },
+  {
+   "id": "2026-12-11-putin-holiday-ceasefires-prisoner-swap",
+   "section": "news",
+   "text": "Russia agreed to two holiday ceasefires in Ukraine, over New Year's and Orthodox Christmas, and finalized a prisoner exchange, President Trump said after a call with Vladimir Putin.",
+   "detail": "Trump said the truces run Dec. 31 through Jan. 2 and Jan. 6 through Jan. 8, and that breaks on Dec. 24-26 were \"being considered by both sides.\" The exchange, agreed in talks in Abu Dhabi, covers 3,404 prisoners, half from each side; Putin aide Yuri Ushakov said prisoners would return home Dec. 15-16 and that Putin proposed the ceasefires. Putin said Trump agreed to free Russian journalist Mikhail Akinchenko, whom Homeland Security arrested this month. Ukrainian President Volodymyr Zelenskyy said Ukraine supports the ceasefires and has agreed to the swap, but that details still need to be worked out. The same day, Russian strikes on two buses in Zaporizhzhia killed 27 people, Ukraine's emergency service said, and a car bomb in central Kyiv killed a Ukrainian general.",
+   "why": "The truces and swap are a modest step toward ending the war, not a lasting ceasefire.",
+   "impact": 3,
+   "topic": "diplomacy",
+   "region": "World",
+   "time": "2026-12-11T12:00:00-05:00",
+   "time_known": false,
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+  },
+  {
+   "id": "2026-12-11-yemen-houthi-prison-strike-41-dead",
+   "section": "news",
+   "text": "An airstrike on a Houthi-run prison in northern Yemen killed at least 41 people, Houthi health authorities said, blaming Saudi Arabia.",
+   "detail": "The Friday strike hit a prison run by the Houthis' Security and Intelligence Authority in their stronghold of Saada; the toll rose Saturday from 32, and more than two dozen were wounded, said Anees al-Asbahi, spokesperson for the Houthi-run Health Ministry. AP could not independently verify the claims, and Saudi authorities did not respond to a request for comment. It is one of the deadliest strikes since fighting between the kingdom and the Iran-backed rebels flared in July, and came a day after the Houthis told people to evacuate Riyadh's financial district and Jeddah's port.",
+   "why": "The Saudi-Houthi fight is widening the Iran war's regional front.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-11T12:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/mideast-december-12-2026-605b5a05d0d54e8ab7e312193ff87972"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 4
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [],
+ "week": [
+  {
+   "id": "2026-12-10-eisenkot-sworn-in-netanyahu-out",
+   "section": "news",
+   "text": "Gadi Eisenkot became Israel's prime minister after the Knesset approved his government 58-50, ending Benjamin Netanyahu's tenure.",
+   "detail": "In a special sitting Thursday, 58 lawmakers voted for the 38th government of Israel, 50 voted against and 11 abstained, the Knesset said; Eisenkot and his ministers then pledged allegiance in the chamber. The government falls short of a 61-seat majority but needed only more votes for than against. Eisenkot, a former military chief who leads the Yashar party, will also serve as interior minister; Avigdor Lieberman becomes defense minister, Yair Lapid foreign minister and Yair Golan internal security minister. The coalition agreements call for a state commission of inquiry into the Oct. 7, 2023, attack within 14 days. The Ra'am party voted for the government; the ultra-Orthodox United Torah Judaism split five to two. Netanyahu, who still faces a corruption trial, moves to the opposition; in his speech he said bringing down Iran's government remains the top priority and he would back that mission from the opposition.",
+   "why": "A new government in Israel, a U.S. ally at war with Iran, ends the long run of its longest-serving prime minister.",
+   "impact": 4,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-12-10T15:30:00-05:00",
+   "time_known": false,
+   "source": "Knesset",
+   "url": "https://main.knesset.gov.il/EN/News/PressReleases/pages/press101226e.aspx"
+  },
+  {
+   "id": "2026-12-09-education-dept-strips-aba-accreditor",
+   "section": "news",
+   "text": "The American Bar Association's law-school accrediting council lost its federal recognition, effective immediately, by order of the Education Department.",
+   "detail": "Under Secretary of Education Nicholas Kent terminated recognition of the Council of the ABA Section of Legal Education and Admissions to the Bar after finding at least 26 instances of noncompliance with federal rules, including failing to stay separate and independent from the ABA as the law requires. Kent also faulted the council for taking years to repeal diversity, equity and inclusion policies. The department said students see no immediate change: schools that rely on the council for federal student aid have up to 18 months to get accredited by another recognized agency, students keep their aid eligibility in the meantime, and veterans can still use GI Bill benefits for law school. Schools whose universities hold institutional accreditation from another recognized agency are not affected.",
+   "why": "The ABA has long been the gatekeeper for American law schools; federal student aid at some schools now hinges on finding a new accreditor.",
+   "impact": 4,
+   "topic": "agency",
+   "region": "US",
+   "time": "2026-12-09T17:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. Department of Education",
+   "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-terminates-council-of-section-of-legal-education-and-admissions-bar-of-american-bar-association-federally-recognized"
+  },
+  {
+   "id": "2026-12-09-fed-raises-rates-4-percent",
+   "section": "money",
+   "text": "The Federal Reserve raised its benchmark interest rate a quarter point to 4% to 4.25%, its second hike in three months, and signaled more increases in 2027.",
+   "detail": "The Federal Open Market Committee voted 12-0. Its statement said economic activity \"is expanding at a strong pace,\" inflation \"remains elevated\" and the move \"will help support a timely return of inflation\" to the 2% goal. New projections show officials expect at least another half-point of hikes in 2027: nine of 18 penciled in two more quarter-point increases and eight penciled in three, Reuters and The New York Times reported. Chair Kevin Warsh told reporters \"inflation is too high.\" President Trump had pushed for a rate cut. The Fed's full release list showed no other policy or leadership announcements Wednesday. Earlier in the day the Bank of Canada also raised its key rate a quarter point, to 2.75%, its second straight hike.",
+   "why": "Higher Fed rates push up what Americans pay on credit cards, car loans and other borrowing.",
+   "impact": 4,
+   "topic": "chart",
+   "region": "US",
+   "time": "2026-12-09T14:00:00-05:00",
+   "time_known": true,
+   "source": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-14",
+   "when": "Dec. 14-15",
+   "text": "G20 leaders' summit at Trump National Doral, Miami.",
+   "detail": "Dates per the State Department's media logistics notice; Kremlin spokesman Dmitry Peskov said Foreign Minister Sergey Lavrov will lead Russia's delegation (AP, Dec. 4)."
+  },
+  {
+   "date": "2026-12-14",
+   "when": "Scheduled",
+   "text": "White House hearing on whether to fire Fed Governor Lisa Cook.",
+   "detail": "Cook's lawyer says she will not take part unless NEC Director Kevin Hassett is removed from the panel (Wall Street Journal).",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "when": "After the close",
+   "text": "Oracle reports fiscal second-quarter results after the close; conference call 5:00 p.m. ET.",
+   "detail": "Date per Oracle's Dec. 7 announcement; call at 4 p.m. Central.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

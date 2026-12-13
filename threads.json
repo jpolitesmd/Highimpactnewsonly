@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "threads": [
   {
    "id": "iran-war",
@@ -131,6 +131,12 @@
    "id": "spain-government",
    "title": "Spain's new government",
    "summary": "Spain's People's Party and far-right Vox won a majority in the Nov. 29 election and must now agree on a government to replace Pedro Sánchez.",
+   "status": "active"
+  },
+  {
+   "id": "serbia-blast",
+   "title": "Serbia explosives factory blasts",
+   "summary": "The deadly Dec. 12 blasts that leveled the Prva Iskra explosives plant in Baric, near Belgrade, and the investigation into their cause.",
    "status": "active"
   }
  ]

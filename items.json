@@ -1,6 +1,167 @@
 {
- "updated": "2026-12-12T16:55:00-05:00",
+ "updated": "2026-12-13T05:29:00-05:00",
  "items": [
+  {
+   "id": "2026-12-13-louisiana-runoffs-gop-house-final",
+   "section": "news",
+   "topic": "ballot",
+   "region": "US",
+   "impact": 3,
+   "thread": "midterms-2026",
+   "pin": "2026-12-13 morning",
+   "pin_order": 1,
+   "time": "2026-12-12T21:30:00-05:00",
+   "time_known": false,
+   "text": "Republicans won both Louisiana House runoffs Saturday, the last races of the midterms, setting the incoming House at 260 Democrats and 175 Republicans.",
+   "detail": "U.S. media projected state Rep. Gabe Firment the winner over Democrat Pat Moore in the largely rural 5th District, succeeding Rep. Julia Letlow, who was elected to the Senate in November, and state Sen. Blake Miguez the winner over Democrat Chauna Banks in the 6th District, which includes Baton Rouge. Miguez's win flips the seat held by retiring Democratic Rep. Cleo Fields after Louisiana redrew its map in May, following an April Supreme Court ruling that weakened part of the Voting Rights Act, to eliminate one of its two majority-Black districts. Democrats had already won control of the next House on Nov. 3; the runoffs settle their majority at 85 seats. Louisiana holds runoffs when no candidate wins a majority on its all-party November ballot.",
+   "why": "It fixes the size of the Democratic majority that takes over the House in January.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/us/louisiana-runoffs-settle-final-balance-us-house-2026-12-12/",
+   "tags": [
+    "midterms",
+    "house",
+    "louisiana",
+    "redistricting"
+   ],
+   "notes": "Seat totals and candidates per Reuters and AP (via CBS News/LA Times); redistricting background per AP.",
+   "added_at": "2026-12-13T05:29:00-05:00"
+  },
+  {
+   "id": "2026-12-12-trump-closes-agencies-dec-24",
+   "section": "news",
+   "topic": "whitehouse",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-11T17:00:00-05:00",
+   "time_known": false,
+   "text": "Federal agencies will close and most federal employees get the day off on Christmas Eve, Thursday, Dec. 24, under an executive order President Trump signed.",
+   "detail": "The order, dated Dec. 11 and posted by the White House, closes all executive departments and agencies and excuses their employees from duty on Dec. 24, the day before the Christmas Day federal holiday. Agency heads may keep certain offices open and require some employees to work for national security, defense or other public need. The day is treated as a holiday for federal pay and leave rules, and the Office of Personnel Management will carry out the order.",
+   "why": "Federal offices and many in-person government services will be closed for a four-day Christmas stretch, Dec. 24 through 27.",
+   "source": "The White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
+   "tags": [
+    "federal-workers",
+    "executive-order",
+    "holiday",
+    "christmas"
+   ],
+   "notes": "Order dated Dec. 11, 2026; first run this edition (carried from Dec. 12 X scans).",
+   "added_at": "2026-12-13T05:29:00-05:00"
+  },
+  {
+   "id": "2026-12-12-canada-india-trade-deal",
+   "section": "news",
+   "topic": "trade",
+   "region": "World",
+   "world_region": "americas",
+   "impact": 3,
+   "time": "2026-12-12T18:00:00-05:00",
+   "time_known": false,
+   "text": "Canada and India concluded talks on a free trade agreement Saturday that would cut or eliminate tariffs on more than 95% of their trade.",
+   "detail": "Prime Minister Mark Carney announced the Comprehensive Economic Partnership Agreement in Ottawa with Indian Prime Minister Narendra Modi, on the first bilateral visit to Canada by an Indian prime minister since 2015. Carney's office said the deal aims to more than double two-way trade to 70 billion Canadian dollars by 2030 from more than CA$30 billion in 2025; tariffs on Canadian potash fall from over 8% to zero. A joint statement said the countries aim to sign it next year, and it still needs a legal review and debate in Canada's Parliament. The leaders also announced 12 agreements and memoranda, including on defense, classified-information sharing and a joint task force on organized crime, drugs and cyber threats. The two countries expelled each other's diplomats two years ago over Canada's allegations of Indian involvement in killings on Canadian soil, which India denied. Both leaders head next to the G20 summit in Florida.",
+   "why": "Two big U.S. trading partners are tying their economies closer as both try to lean less on the United States.",
+   "source": "Prime Minister of Canada",
+   "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security",
+   "tags": [
+    "canada",
+    "india",
+    "trade",
+    "carney",
+    "modi"
+   ],
+   "notes": "Held item from Dec. 12 evening. Signing timeline per AP (via PBS) joint statement; parliamentary review per Reuters.",
+   "added_at": "2026-12-13T05:29:00-05:00"
+  },
+  {
+   "id": "2026-12-13-serbia-blast-toll-13",
+   "section": "news",
+   "topic": "disaster",
+   "region": "World",
+   "world_region": "europe",
+   "impact": 2,
+   "thread": "serbia-blast",
+   "time": "2026-12-13T04:48:00-05:00",
+   "time_known": true,
+   "text": "The death toll from Saturday's explosives factory blasts in Serbia rose to 13 after rescuers found two more bodies Sunday in homes near the plant.",
+   "detail": "More than 1,700 people were injured in the blasts that leveled the Prva Iskra plant in Baric, about 18 miles from Belgrade, AP reported. All of the town's roughly 6,000 residents were evacuated; Serbia's emergency chief, Luka Causic, said life will no longer be possible there because most homes were wiped out. An Interior Ministry official said smaller detonations were still occurring at the factory. Top security officials were to meet to try to determine the cause; Defense Minister Bratislav Gasic said sabotage cannot be ruled out as organized-crime prosecutors investigate.",
+   "why": "Officials warn the toll could rise further as crews reach houses closer to the plant.",
+   "source": "AP",
+   "url": "https://apnews.com/article/serbia-blast-factory-baric-investigation-russia-39ab602ec724daa5d71201a8e8742f84",
+   "tags": [
+    "serbia",
+    "explosion",
+    "disaster"
+   ],
+   "notes": "Verified against full AP text via WSLS (published 4:48 a.m. ET Dec. 13). Follow-up to 2026-12-12-serbia-blast-toll-11-dead-1770-hurt.",
+   "added_at": "2026-12-13T05:29:00-05:00"
+  },
+  {
+   "id": "2026-12-12-iran-shutdowns-bessent-oil",
+   "section": "news",
+   "topic": "energy",
+   "region": "World",
+   "world_region": "mideast",
+   "impact": 2,
+   "thread": "iran-war",
+   "time": "2026-12-12T12:00:00-05:00",
+   "time_known": false,
+   "text": "Iran shut public institutions and schools for a second day this week Saturday to cut energy use amid gas shortages, as Treasury said the U.S. blockade had cut its oil sales to China.",
+   "detail": "Government spokesperson Fatemeh Mohajerani said a 20% cut in energy use was needed to prevent supply disruptions, especially in northern Iran, after similar closures Wednesday, Reuters reported; the shutdowns are also meant to slow the spread of influenza. Schools in Tehran and most provinces will stay closed and teach online until Dec. 21, state media said. Iran's national gas company blamed the shortages on war damage to four processing plants. Students at Tehran University protested the closure of dormitories, Iranian news agencies reported. Separately, Treasury Secretary Scott Bessent said Saturday that the U.S. naval blockade has effectively cut off Iran's oil exports to China, once its biggest customer; that is his statement, not an independent count of shipments.",
+   "why": "It is the most visible sign yet of how the war and U.S. pressure are squeezing daily life in Iran.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/iran-announces-second-shutdown-saturday-face-gas-shortages-flu-spread-2026-12-11/",
+   "tags": [
+    "iran",
+    "energy",
+    "sanctions",
+    "blockade"
+   ],
+   "notes": "Bessent statement reported by VOA, Al Jazeera, Kurdistan24 (made on X; X not cited).",
+   "added_at": "2026-12-13T05:29:00-05:00"
+  },
+  {
+   "id": "2026-12-11-cdc-measles-7828-cases",
+   "section": "health",
+   "health_beat": "public",
+   "topic": "measles",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-11T12:00:00-05:00",
+   "time_known": false,
+   "text": "U.S. measles cases reached 7,828 this year as of Dec. 10, the CDC said, more than three times 2025's full-year total of 2,289.",
+   "detail": "Cases have been reported in 47 jurisdictions, plus 19 among international visitors. The CDC counts 44 new outbreaks in 2026, and 96% of confirmed cases (7,492) are outbreak-associated, including 1,385 from outbreaks that began in 2025. The count was 6,039 as of Nov. 24. The CDC updated its count of measles deaths this year to 17 to match state reports, Reuters reported.",
+   "why": "Measles is spreading at a pace the U.S. has not seen in decades after the country lost its elimination status in November.",
+   "source": "CDC",
+   "url": "https://www.cdc.gov/measles/data-research/index.html",
+   "tags": [
+    "measles",
+    "cdc",
+    "outbreak"
+   ],
+   "notes": "Follow-up to 2026-11-25-cdc-measles-6039-cases. Death count per Reuters headline/x-leads (CDC chart not machine-readable).",
+   "added_at": "2026-12-13T05:29:00-05:00"
+  },
+  {
+   "id": "2026-12-12-jeremiah-smith-heisman",
+   "section": "sports",
+   "topic": "sports",
+   "region": "US",
+   "impact": 2,
+   "time": "2026-12-12T20:00:00-05:00",
+   "time_known": false,
+   "text": "Ohio State wide receiver Jeremiah Smith won the Heisman Trophy Saturday, the school's first since 2006 and a record-tying eighth overall.",
+   "detail": "Smith received 2,341 points and 618 first-place votes; Utah quarterback Devon Dampier was second with 1,844 points, Wake Forest's Gio Lopez third and Miami's Darian Mensah fourth. The junior led the nation with 20 touchdown catches and 1,572 receiving yards for an 8-4 Buckeyes team, the first Heisman winner from a four-loss team since 1969. Ohio State now ties USC for the most Heismans. Earlier Saturday, Army beat Navy 27-24 at MetLife Stadium, its first win in the rivalry since 2023, AP reported.",
+   "why": "It is college football's top individual award.",
+   "source": "Heisman Trophy Trust",
+   "url": "https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/",
+   "tags": [
+    "heisman",
+    "college-football",
+    "army-navy"
+   ],
+   "notes": "Sports tab only (not a title or decisive game). Army-Navy per AP (Stephen Whyno) via Stars and Stripes.",
+   "added_at": "2026-12-13T05:29:00-05:00"
+  },
   {
    "id": "2026-12-12-trump-signs-stopgap-march-19",
    "section": "news",
@@ -45,7 +206,8 @@
     "disaster"
    ],
    "notes": "Follow-up to 2026-12-12-serbia-explosives-factory-blast. Tolls per Reuters, AP (via CBS) and Macut press conference (Guardian live); mourning per Reuters/AP.",
-   "added_at": "2026-12-12T16:55:00-05:00"
+   "added_at": "2026-12-12T16:55:00-05:00",
+   "thread": "serbia-blast"
   },
   {
    "id": "2026-12-12-belgium-de-wever-resigns",
@@ -229,7 +391,8 @@
     "disaster"
    ],
    "notes": "Verified against full AP copy (updated 5:07 a.m. ET) at WSLS; apnews.com 403. Death toll not yet given by officials. Impact 3 plus Trending: hard bump (x-leads).",
-   "added_at": "2026-12-12T05:45:00-05:00"
+   "added_at": "2026-12-12T05:45:00-05:00",
+   "thread": "serbia-blast"
   },
   {
    "id": "2026-12-11-judge-halts-hud-mixed-status-rule",

@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-13",
+ "edition": "morning",
+ "subject": "Sunday, Dec 13 - Morning edition",
+ "published": "2026-12-13T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-13-louisiana-runoffs-gop-house-final",
+   "section": "news",
+   "text": "Republicans won both Louisiana House runoffs Saturday, the last races of the midterms, setting the incoming House at 260 Democrats and 175 Republicans.",
+   "detail": "U.S. media projected state Rep. Gabe Firment the winner over Democrat Pat Moore in the largely rural 5th District, succeeding Rep. Julia Letlow, who was elected to the Senate in November, and state Sen. Blake Miguez the winner over Democrat Chauna Banks in the 6th District, which includes Baton Rouge. Miguez's win flips the seat held by retiring Democratic Rep. Cleo Fields after Louisiana redrew its map in May, following an April Supreme Court ruling that weakened part of the Voting Rights Act, to eliminate one of its two majority-Black districts. Democrats had already won control of the next House on Nov. 3; the runoffs settle their majority at 85 seats. Louisiana holds runoffs when no candidate wins a majority on its all-party November ballot.",
+   "why": "It fixes the size of the Democratic majority that takes over the House in January.",
+   "impact": 3,
+   "topic": "ballot",
+   "region": "US",
+   "time": "2026-12-12T21:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/us/louisiana-runoffs-settle-final-balance-us-house-2026-12-12/"
+  },
+  {
+   "id": "2026-12-12-canada-india-trade-deal",
+   "section": "news",
+   "text": "Canada and India concluded talks on a free trade agreement Saturday that would cut or eliminate tariffs on more than 95% of their trade.",
+   "detail": "Prime Minister Mark Carney announced the Comprehensive Economic Partnership Agreement in Ottawa with Indian Prime Minister Narendra Modi, on the first bilateral visit to Canada by an Indian prime minister since 2015. Carney's office said the deal aims to more than double two-way trade to 70 billion Canadian dollars by 2030 from more than CA$30 billion in 2025; tariffs on Canadian potash fall from over 8% to zero. A joint statement said the countries aim to sign it next year, and it still needs a legal review and debate in Canada's Parliament. The leaders also announced 12 agreements and memoranda, including on defense, classified-information sharing and a joint task force on organized crime, drugs and cyber threats. The two countries expelled each other's diplomats two years ago over Canada's allegations of Indian involvement in killings on Canadian soil, which India denied. Both leaders head next to the G20 summit in Florida.",
+   "why": "Two big U.S. trading partners are tying their economies closer as both try to lean less on the United States.",
+   "impact": 3,
+   "topic": "trade",
+   "region": "World",
+   "time": "2026-12-12T18:00:00-05:00",
+   "time_known": false,
+   "source": "Prime Minister of Canada",
+   "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
+  },
+  {
+   "id": "2026-12-13-serbia-blast-toll-13",
+   "section": "news",
+   "text": "The death toll from Saturday's explosives factory blasts in Serbia rose to 13 after rescuers found two more bodies Sunday in homes near the plant.",
+   "detail": "More than 1,700 people were injured in the blasts that leveled the Prva Iskra plant in Baric, about 18 miles from Belgrade, AP reported. All of the town's roughly 6,000 residents were evacuated; Serbia's emergency chief, Luka Causic, said life will no longer be possible there because most homes were wiped out. An Interior Ministry official said smaller detonations were still occurring at the factory. Top security officials were to meet to try to determine the cause; Defense Minister Bratislav Gasic said sabotage cannot be ruled out as organized-crime prosecutors investigate.",
+   "why": "Officials warn the toll could rise further as crews reach houses closer to the plant.",
+   "impact": 2,
+   "topic": "disaster",
+   "region": "World",
+   "time": "2026-12-13T04:48:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/serbia-blast-factory-baric-investigation-russia-39ab602ec724daa5d71201a8e8742f84"
+  },
+  {
+   "id": "2026-12-12-trump-signs-stopgap-march-19",
+   "section": "news",
+   "text": "The stopgap funding bill became law Saturday when President Trump signed it, averting a shutdown and funding most of the government through March 19.",
+   "detail": "The White House said Trump signed H.R. 1520, the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027, on Saturday. It gives full-year fiscal 2027 money, through Sept. 30, to Veterans Affairs, military construction and the legislative branch; keeps other agencies funded at current levels through March 19; and extends various expiring programs. \"There'll be no shutdown,\" Trump told reporters as he left the White House for the Army-Navy game. The Senate passed it 82-14 Friday night and the House 344-74 on Wednesday. It sets no limits on the Iran war and adds no Pentagon cash infusion. The next deadline falls after Democrats take control of both chambers in January.",
+   "why": "Federal agencies, paychecks and services keep running into the new year, with the next funding fight set for March.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-12T12:51:00-05:00",
+   "time_known": false,
+   "source": "The White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+  },
+  {
+   "id": "2026-12-12-milwaukee-mosque-victim-gunman-named",
+   "section": "news",
+   "text": "The man killed in Friday's Milwaukee mosque attack was David Alston, 21, a volunteer guard, and police confirmed the gunman as Kaiden Fitterer, 19.",
+   "detail": "Milwaukee police spokesman Sgt. Jamar Lucky confirmed the gunman's identity Saturday. Alston's family said he grew up attending the Islamic Da'wa Center and was helping provide security; another volunteer guard shot and killed the gunman, police said, after he wounded one man and killed Alston. Police Chief Jeffrey Norman called it a targeted attack on the Muslim community; investigators found rifles and body armor bearing a swastika. Police said they are working to confirm a document circulating online, purportedly written by the gunman, with racist and violent rhetoric. State records show no adult arrests. The streaming platform Kick confirmed the attack was broadcast on a newly created account. The FBI is investigating with police.",
+   "why": "Officials say the attack targeted a religious community, and investigators are tracing how it was planned and streamed.",
+   "impact": 3,
+   "topic": "security",
+   "region": "US",
+   "time": "2026-12-12T13:30:00-05:00",
+   "time_known": false,
+   "source": "Milwaukee Journal Sentinel",
+   "url": "https://www.jsonline.com/story/news/local/2026/12/12/suspect-in-milwaukee-mosque-shooting-identified-as-kaiden-fitterer-19/93199951007/"
+  },
+  {
+   "id": "2026-12-12-serbia-blast-toll-11-dead-1770-hurt",
+   "section": "news",
+   "text": "The Serbian explosives factory blasts near Belgrade killed at least 11 people and injured more than 1,770, officials said Saturday, as Serbia declared three days of mourning.",
+   "detail": "Prime Minister Djuro Macut said 11 people died and 1,772 were injured; earlier Saturday officials had confirmed several deaths and about 600 to 700 treated. The dead include a firefighter. A series of blasts starting at about 3:30 a.m. local time leveled the state-owned Prva Iskra plant in Baric, about 18 miles southwest of Belgrade, and damaged much of the town of about 6,000, which was evacuated. Factory director Stanoje Biocanin said the first blast hit an explosives drying unit and set off a chain reaction. Defense Minister Bratislav Gasic said investigators are not ruling out any cause, including sabotage. The Health Ministry said 41 children were among the injured, one in intensive care. Mourning begins Sunday.",
+   "why": "The injury count more than doubled through the day, making it one of Europe's worst industrial disasters in years.",
+   "impact": 3,
+   "topic": "disaster",
+   "region": "World",
+   "time": "2026-12-12T11:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/"
+  },
+  {
+   "id": "2026-12-12-belgium-de-wever-resigns",
+   "section": "news",
+   "text": "Belgium's government collapsed Saturday when King Philippe accepted Prime Minister Bart De Wever's resignation after months of failed budget talks.",
+   "detail": "The royal palace said the king accepted the resignation and asked the government to handle day-to-day affairs, so De Wever stays on as caretaker and will run the country on temporary budgets until a successor is named. His five-party coalition deadlocked after the socialist Vooruit party refused to back austerity plans seeking about 10 billion euros in savings; the king had refused an earlier resignation attempt in November. De Wever called the crisis \"serious\" and said it \"comes at the worst possible moment.\" Parties may try to form a new coalition, or Belgium could face early elections.",
+   "why": "Belgium, home to the EU and NATO headquarters, is now without a full government amid a debt fight.",
+   "impact": 3,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-12-12T10:30:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 3
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 4
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-12-uk-atomic-energy-authority-cyber-incident",
+   "section": "tech",
+   "text": "Britain's national fusion research lab, the UK Atomic Energy Authority, shut some Microsoft services after a cyberattack, the agency said Saturday.",
+   "detail": "UKAEA said the incident is contained, all its operational sites remain safe and secure, and it is working with the National Cyber Security Centre and outside experts on a phased return to normal operations. Staff were told to check with managers about working arrangements. The agency, which runs fusion research sites at Culham, West Burton, South Yorkshire and Cumbria, said it is still assessing the full impact.",
+   "why": "It is the latest in a run of cyberattacks on government science and defense systems.",
+   "impact": 2,
+   "topic": "security",
+   "region": "World",
+   "time": "2026-12-12T11:00:00-05:00",
+   "time_known": false,
+   "source": "UK Atomic Energy Authority",
+   "url": "https://www.ukaea.org/news/incident-update-12/"
+  }
+ ],
+ "week": [
+  {
+   "id": "2026-12-12-serbia-explosives-factory-blast",
+   "section": "news",
+   "text": "An explosion at an explosives factory near Belgrade, Serbia, killed several people, including a firefighter, and injured about 700, officials said.",
+   "detail": "The blast hit the Prva Iskra Baric plant in the town of Baric, 18 miles from Belgrade, at about 3:30 a.m. Saturday local time, followed by several smaller explosions. Luka Causic, head of the Interior Ministry's emergency sector, confirmed several deaths but gave no number. The Health Ministry said more than 600 people were treated at Belgrade hospitals, including 60 children, 24 of them hospitalized. Authorities evacuated the whole town of about 6,000 people for fear of more explosions; Causic said firefighters kept the fire from reaching the part of the plant holding far more explosives and warned that local drinking water was contaminated. Defense Minister Bratislav Gasic said a small number of employees were inside. The factory's general manager said the first detonation apparently came where large quantities of explosives were stored. The cause is under investigation.",
+   "why": "It is one of Europe's worst industrial disasters in years, at a defense plant that makes high explosives.",
+   "impact": 4,
+   "topic": "disaster",
+   "region": "World",
+   "time": "2026-12-11T21:30:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
+  },
+  {
+   "id": "2026-12-11-milwaukee-mosque-targeted-attack",
+   "section": "news",
+   "text": "A gunman wearing body armor with a swastika killed one person and wounded another outside a Milwaukee mosque in what police called a targeted attack on Muslims.",
+   "detail": "The shooting began about 1:18 p.m. Central time Friday in the parking lot of the Islamic Da'wa Center during Friday prayers, Police Chief Jeffrey Norman said; one victim died at the scene and the other was hospitalized. An armed man at the scene who is not a police officer shot the 19-year-old gunman, who later died; Norman called his actions heroic, saying he \"prevented multiple casualties.\" Police recovered multiple firearms, including rifles, magazines and the armor. \"Based upon our preliminary investigation, we believe this was a targeted attack to the Muslim community,\" Norman said. Two law enforcement officials identified the gunman to AP as Kaiden Fitterer. The FBI and the Milwaukee County Sheriff's Office are investigating with police.",
+   "why": "It is a deadly hate attack on a house of worship, cut short by a bystander.",
+   "impact": 4,
+   "topic": "security",
+   "region": "US",
+   "time": "2026-12-11T14:18:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d"
+  },
+  {
+   "id": "2026-12-10-eisenkot-sworn-in-netanyahu-out",
+   "section": "news",
+   "text": "Gadi Eisenkot became Israel's prime minister after the Knesset approved his government 58-50, ending Benjamin Netanyahu's tenure.",
+   "detail": "In a special sitting Thursday, 58 lawmakers voted for the 38th government of Israel, 50 voted against and 11 abstained, the Knesset said; Eisenkot and his ministers then pledged allegiance in the chamber. The government falls short of a 61-seat majority but needed only more votes for than against. Eisenkot, a former military chief who leads the Yashar party, will also serve as interior minister; Avigdor Lieberman becomes defense minister, Yair Lapid foreign minister and Yair Golan internal security minister. The coalition agreements call for a state commission of inquiry into the Oct. 7, 2023, attack within 14 days. The Ra'am party voted for the government; the ultra-Orthodox United Torah Judaism split five to two. Netanyahu, who still faces a corruption trial, moves to the opposition; in his speech he said bringing down Iran's government remains the top priority and he would back that mission from the opposition.",
+   "why": "A new government in Israel, a U.S. ally at war with Iran, ends the long run of its longest-serving prime minister.",
+   "impact": 4,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-12-10T15:30:00-05:00",
+   "time_known": false,
+   "source": "Knesset",
+   "url": "https://main.knesset.gov.il/EN/News/PressReleases/pages/press101226e.aspx"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-14",
+   "when": "Dec. 14-15",
+   "text": "G20 leaders' summit at Trump National Doral, Miami.",
+   "detail": "Dates per the State Department's media logistics notice; Kremlin spokesman Dmitry Peskov said Foreign Minister Sergey Lavrov will lead Russia's delegation (AP, Dec. 4)."
+  },
+  {
+   "date": "2026-12-14",
+   "when": "Scheduled",
+   "text": "White House hearing on whether to fire Fed Governor Lisa Cook.",
+   "detail": "Cook's lawyer says she will not take part unless NEC Director Kevin Hassett is removed from the panel (Wall Street Journal).",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "when": "After the close",
+   "text": "Oracle reports fiscal second-quarter results after the close; conference call 5:00 p.m. ET.",
+   "detail": "Date per Oracle's Dec. 7 announcement; call at 4 p.m. Central.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

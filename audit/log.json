@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:40:00-05:00",
+  "updated": "2026-12-12T21:40:00-05:00",
   "audits": [
     {
       "run": "2026-09-29T21:41:09-04:00",
@@ -610,6 +610,25 @@
         "2026-12-10 South Korea's National Assembly impeached Chief Justice Cho Hee-dae 169-4 (AFP, Korea Herald) - impact 2"
       ],
       "checklist_change": "Extended the Leaders/treaties line to allied PM newsrooms and new intelligence/defense agencies; added record foreign buyouts of U.S. firms as Money impact 2."
+    },
+    {
+      "run": "2026-12-12T21:40:00-05:00",
+      "day": "2026-12-11 evening + 2026-12-12 (both editions)",
+      "missed": [
+        {
+          "id": "2026-12-11-indonesia-new-vp-amran",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "Indonesia's People's Consultative Assembly elected Agriculture Minister Andi Amran Sulaiman vice president by consensus (715 of 727) for the term to 2029, replacing Gibran, whose Nov 12 resignation we ran (AFP/AP via Al Jazeera https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president, Antara https://en.antaranews.com/news/449379/andi-amran-sulaiman-elected-as-indonesias-new-vice-president). Never run."
+        },
+        {
+          "id": "2026-12-12-carlin-tunnel-i80-emergency",
+          "impact": 2,
+          "should_have_caught": "evening",
+          "reason": "Crash and fire in the I-80 Carlin Tunnel in Elko County, Nevada, left parts of the tunnel structurally compromised with partial collapse; I-80 closed both directions and Gov. Lombardo declared a state of emergency (https://www.gov.nv.gov/press-releases/governor-lombardo-declares-state-of-emergency-in-elko-county-following-partial-collapse-of-carlin-tunnel/). Thin evening (7 stories); never run."
+        }
+      ],
+      "not_missed_notes": "Zaporizhzhia bus strikes and Kyiv car bomb ran in 12-12 morning; Belgium PM resignation and Serbia blast ran. Dec 12 IRGC-claimed supertanker mine fire (Mehr, Xinhua, Dawn) treated as part of recurring Hormuz mine incidents, no Western wire yet; not counted."
     }
   ]
 }

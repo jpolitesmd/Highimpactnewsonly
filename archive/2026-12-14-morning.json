@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-14",
+ "edition": "morning",
+ "subject": "Monday, Dec 14 - Morning edition",
+ "published": "2026-12-14T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-14-dhs-ends-lebanon-tps-feb-12",
+   "section": "news",
+   "text": "The Department of Homeland Security is ending Temporary Protected Status for Lebanon, effective Feb. 12, 2027.",
+   "detail": "DHS Secretary Markwayne Mullin determined Lebanon no longer meets the conditions for the designation, saying armed conflict in southern Lebanon has eased since June 2026 and that returning Lebanese nationals does not pose a serious threat to their safety. The notice, published in the Federal Register Dec. 14, says Lebanese nationals with TPS will lose that status and work authorization tied to it after 11:59 p.m. local time on Feb. 12, 2027. The designation had been set to expire Nov. 27, 2026. TPS law bars judicial review of such determinations.",
+   "why": "Lebanese nationals living and working in the U.S. under TPS face loss of that protection in about two months.",
+   "impact": 3,
+   "topic": "immigration",
+   "region": "US",
+   "time": "2026-12-14T05:00:00-05:00",
+   "time_known": false,
+   "source": "Federal Register (DHS/USCIS)",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status"
+  },
+  {
+   "id": "2026-12-14-cfpb-mortgage-servicing-rule",
+   "section": "money",
+   "text": "The Consumer Financial Protection Bureau finalized a rule loosening mortgage servicers' loss-mitigation procedures for borrowers behind on payments.",
+   "detail": "The final rule, published in the Federal Register Dec. 14, amends Regulation X in five ways: servicers may evaluate more incomplete loss-mitigation applications; procedural safeguards cover more of the options offered on that basis; alternative early-intervention notice rules apply during forbearance; servicers must keep records showing compliance; and certain COVID-19-era language is removed. It takes effect March 1, 2027, with a mandatory compliance date of Dec. 13, 2027.",
+   "why": "It changes how mortgage servicers handle struggling borrowers' requests for payment relief.",
+   "impact": 3,
+   "topic": "housing",
+   "region": "US",
+   "time": "2026-12-14T05:00:00-05:00",
+   "time_known": false,
+   "source": "Federal Register (CFPB)",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x"
+  },
+  {
+   "id": "2026-12-14-gansu-earthquake-62-dead",
+   "section": "news",
+   "text": "A magnitude-5.8 earthquake in China's Gansu province has killed at least 61 people and injured more than 120, state media said.",
+   "detail": "The quake struck Huining County at 5:13 a.m. Monday Beijing time (4:13 p.m. Sunday ET) at a depth of 10 km. As of 1 p.m. Monday Beijing time, Xinhua counted 61 dead (59 in Gansu, 2 in neighboring Ningxia's Xiji County) and 121 injured; later state-media figures carried by AP and CGTN put the toll at 62, and AP reported rescuers were searching for 41 people believed trapped in freezing temperatures. Snow and icy roads slowed rescue; Gansu mobilized more than 1,000 rescuers and China's central authorities allocated more than 14,000 relief items. The national earthquake emergency response was raised from Level III to Level II. President Xi Jinping, who is in Miami for the G20, ordered all-out search and rescue.",
+   "why": "It is one of the deadliest earthquakes in China in years, striking in winter cold.",
+   "impact": 3,
+   "topic": "disaster",
+   "region": "World",
+   "time": "2026-12-14T03:07:00-05:00",
+   "time_known": true,
+   "source": "Xinhua",
+   "url": "https://english.news.cn/20261214/13d2541955274f65887782341cce2d5a/c.html"
+  },
+  {
+   "id": "2026-12-14-kuwait-iran-drone-attack-ali-al-salem",
+   "section": "news",
+   "text": "Kuwait said its air defenses intercepted hostile drones early Monday, and Iran's Revolutionary Guards claimed a strike on a U.S. drone-control center at Ali Al Salem Air Base.",
+   "detail": "Kuwait's army said air defenses were responding to \"hostile drone threats\" and that any explosions heard were interceptions; its statement did not name the attacker. Iran's state news agency IRNA, citing the Revolutionary Guards, said it hit a communications center used to guide U.S. drones at the base, and said it was retaliating for what it called an \"unsuccessful\" U.S. air strike on a telecommunications tower on Iran's Hengam Island late Sunday. Kuwait's Foreign Ministry condemned \"repeated, criminal Iranian attacks,\" called them a \"dangerous escalation,\" and reserved its right to self-defense. The Iranian claims about damage and about the Hengam Island strike are attributed to Iranian state media; the wires reported no U.S. military confirmation. It is the first reported Iranian attack on Kuwait in weeks; two Italians were killed in a drone attack there Nov. 27 that Kuwait and Italy blamed on Iran, which denied it.",
+   "why": "Another Iranian strike claim near U.S. forces in the Gulf raises the risk of wider escalation during the war.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-14T02:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/irans-irgc-says-it-targeted-us-drone-communication-centre-kuwait-2026-12-14/"
+  },
+  {
+   "id": "2026-12-14-trump-may-veto-ndaa-iran-limits",
+   "section": "news",
+   "text": "President Trump said he would likely veto the annual defense policy bill if it limits offensive military operations against Iran.",
+   "detail": "Asked Sunday at Trump National Doral whether he would veto the National Defense Authorization Act or a Pentagon funding bill with such limits, Trump said, \"I think you'd have to, because we may go offensive and just finish it all up.\" He called Democrats who want to restrict the war \"unpatriotic.\" Democratic Sens. Tammy Duckworth, Tim Kaine and Jeff Merkley have proposed an amendment barring Pentagon funds for offensive operations against Iran while allowing defensive operations, intelligence gathering, convoys to keep the Strait of Hormuz open and preemptive defensive strikes against imminent danger. The House blocked the $1.15 trillion bill Dec. 10 on a procedural vote, and the House is set to try again Monday at 4 p.m. ET. Trump also said the U.S. could resume strikes on Yemen's Houthis if they keep hitting Saudi Arabia.",
+   "why": "The threat could further delay the defense bill that sets military pay and policy as the year-end calendar runs out.",
+   "impact": 3,
+   "topic": "congress",
+   "region": "US",
+   "time": "2026-12-13T18:00:00-05:00",
+   "time_known": false,
+   "source": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-veto-defense-bill-democrats-iran-war-b3101992.html"
+  },
+  {
+   "id": "2026-12-13-centcom-denies-iran-hormuz-mine-claim",
+   "section": "news",
+   "text": "The U.S. military said no ships have hit mines in the Strait of Hormuz's shipping lanes, rejecting an Iranian claim that five tankers struck mines Sunday.",
+   "detail": "Iran's Revolutionary Guards navy said in two statements that five tankers struck naval mines and caught fire since early Sunday, some while escorted by U.S. military aircraft, on routes Iran considers unauthorized: one in the eastern strait, two north of Ghannam Island off Oman's Musandam Peninsula and one north of Iran's Qeshm Island. It named no ships and gave no casualty details. U.S. Central Command said \"no ships have ever hit sea mines while transiting internationally recognized traffic lanes\" in the strait, adding that U.S. forces cleared all primary transit routes of mines earlier this year and they \"remain clear today.\" Reuters could not independently verify the Iranian claims. The Guards also said the U.S. lost an MQ-9 drone overnight and that Iran captured a U.S. MQM-170 drone over Qeshm Island; the Pentagon and Central Command did not immediately comment on the drone claims.",
+   "why": "Competing claims over the strait, a major route for the world's oil, move shipping and fuel prices during the U.S.-Iran war.",
+   "impact": 3,
+   "topic": "ship",
+   "region": "World",
+   "time": "2026-12-13T15:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/"
+  },
+  {
+   "id": "2026-12-13-eisenkot-oct-7-state-inquiry",
+   "section": "news",
+   "text": "A state commission of inquiry into the security failures before Hamas' Oct. 7, 2023, attack will be approved by Israel's Cabinet on Monday, Prime Minister Gadi Eisenkot said.",
+   "detail": "Eisenkot's office said he told Supreme Court Chief Justice Isaac Amit, who appoints the commission's members, that the Cabinet would approve it Monday. Former Prime Minister Benjamin Netanyahu had resisted such an inquiry despite public demand; the attack killed about 1,200 people and about 251 were taken hostage. Israeli police said they released 30 protesters who blocked a Tel Aviv highway Saturday night in a demonstration against the new government; five officers were hurt. Separately, U.S. and regional officials told AP that President Trump will host Eisenkot for talks at Mar-a-Lago the week of Dec. 20.",
+   "why": "The inquiry, long refused by Netanyahu, is the new government's first major break with his record.",
+   "impact": 3,
+   "topic": "security",
+   "region": "World",
+   "time": "2026-12-13T15:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/houthis-iran-6fdedcb3fc6103b5af10481cda63fd8b"
+  },
+  {
+   "id": "2026-12-14-raman-sworn-in-la-mayor",
+   "section": "news",
+   "text": "Nithya Raman was sworn in as the 44th mayor of Los Angeles, the first democratic socialist to hold the office.",
+   "detail": "Raman, 45, took the oath Sunday on the steps of City Hall, administered by her twin children; her four-year term formally begins Monday. She defeated incumbent Karen Bass, the first Los Angeles mayor in two decades to lose reelection, and becomes the first South Asian woman to lead City Hall. She named homelessness, housing costs and public safety as priorities, said she wants Angelenos to \"start expecting real results,\" and has promised to replace the police chief, without saying when. LA has 3.8 million residents and is preparing to host the 2028 Olympics.",
+   "why": "It puts a Democratic Socialists of America member in charge of the nation's second-largest city.",
+   "impact": 3,
+   "topic": "election",
+   "region": "US",
+   "time": "2026-12-13T14:35:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/los-angeles-nithya-raman-socialist-mayor-325dce3273208b3eb6320822950808d8"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 5
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 3
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-14",
+   "when": "Dec. 14-15",
+   "text": "G20 leaders' summit at Trump National Doral, Miami.",
+   "detail": "Dates per the State Department's media logistics notice; Kremlin spokesman Dmitry Peskov said Foreign Minister Sergey Lavrov will lead Russia's delegation (AP, Dec. 4)."
+  },
+  {
+   "date": "2026-12-14",
+   "when": "Scheduled",
+   "text": "White House hearing on whether to fire Fed Governor Lisa Cook.",
+   "detail": "Cook's lawyer says she will not take part unless NEC Director Kevin Hassett is removed from the panel (Wall Street Journal).",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "when": "After the close",
+   "text": "Oracle reports fiscal second-quarter results after the close; conference call 5:00 p.m. ET.",
+   "detail": "Date per Oracle's Dec. 7 announcement; call at 4 p.m. Central.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

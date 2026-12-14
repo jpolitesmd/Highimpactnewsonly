@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-13",
  "events": [
-  {
-   "date": "2026-12-10",
-   "when": "8:30 a.m. ET",
-   "text": "November Consumer Price Index, 8:30 a.m. ET.",
-   "detail": "Release date per the BLS December 2026 schedule.",
-   "buzz": true,
-   "tags": [
-    "markets"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "branch": "legislative",
-   "text": "Government funding deadline.",
-   "detail": "Congress must pass funding or another stopgap by then to avoid a partial government shutdown."
-  },
   {
    "date": "2026-12-14",
    "when": "Dec. 14-15",

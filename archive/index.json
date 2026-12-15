@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-15-morning",
+   "date": "2026-12-15",
+   "edition": "morning",
+   "count": 10,
+   "lead": "A bipartisan year-end health care package that blocks a 2027 Medicare pay cut for doctors and requires hospital price posting passed the House, 358-6."
+  },
+  {
    "key": "2026-12-14-evening",
    "date": "2026-12-14",
    "edition": "evening",
@@ -1058,5 +1065,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-14T16:39:35-05:00"
+ "updated": "2026-12-15T05:35:38-05:00"
 }

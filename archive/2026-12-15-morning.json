@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-15",
+ "edition": "morning",
+ "subject": "Tuesday, Dec 15 - Morning edition",
+ "published": "2026-12-15T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-15-house-passes-health-package",
+   "section": "news",
+   "text": "A bipartisan year-end health care package that blocks a 2027 Medicare pay cut for doctors and requires hospital price posting passed the House, 358-6.",
+   "detail": "The Health Care Extenders and Improvement Act passed Monday night under a fast-track procedure that needed a two-thirds majority, and now goes to the Senate, which has not said when it will take it up. Hospitals would have to post standard charges and prices, health plans would have to give enrollees a tool showing estimated costs before care, and Medicare would for the first time cover pharmacist-given tests and treatment for flu, RSV and strep. Medicare Advantage plans would have to run electronic prior authorization, and the bill includes pharmacy benefit manager reforms. It was left out of the stopgap funding bill.",
+   "why": "It would change what seniors, patients and employers pay and how they get care, if the Senate passes it before Congress ends in early January.",
+   "impact": 3,
+   "topic": "congress",
+   "region": "US",
+   "time": "2026-12-14T19:00:00-05:00",
+   "time_known": false,
+   "source": "House Ways and Means Committee",
+   "url": "https://admin-waysandmeans.house.gov/2026/12/14/house-passes-solutions-to-expand-access-to-care-and-hold-health-care-empires-accountable/"
+  },
+  {
+   "id": "2026-12-15-hormuz-lng-tanker-hit",
+   "section": "news",
+   "text": "A Qatari liquefied natural gas tanker was hit by an unidentified projectile in the Strait of Hormuz, starting an engine-room fire; Iran says two more tankers struck mines.",
+   "detail": "The UK Maritime Trade Operations center said the outbound tanker was struck on Dec. 14 about 11 nautical miles west of Oman's Khasab and all crew were safe. Qatar Gas Transport Company (Nakilat) said its vessel Al Kharsaah was damaged with no injuries. UKMTO separately reported another tanker hit by a projectile with no significant damage; it kept sailing. Iran's Revolutionary Guards navy said two tankers caught fire overnight after striking naval mines, per Iranian state media; U.S. Central Command said Sunday that no ships had hit mines in the recognized lanes.",
+   "why": "Attacks on tankers in the strait threaten a major route for the world's oil and gas.",
+   "impact": 3,
+   "topic": "ship",
+   "region": "World",
+   "time": "2026-12-15T04:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-strait-hormuz-iran-says-two-tankers-struck-naval-mines-2026-12-15/"
+  },
+  {
+   "id": "2026-12-15-venezuela-pardons-1000",
+   "section": "news",
+   "text": "More than 1,000 people prosecuted over Venezuela's political conflict were pardoned by acting President Delcy Rodríguez, and prison releases began.",
+   "detail": "Rodríguez said on state television that more than 300 of those covered were in custody and the rest were under house arrest or other restrictions; she called it the largest pardon in the country's history and asked prosecutors to carry it out before year's end. About 50 prisoners, most of them military, were freed from El Rodeo prison on Monday, rights group Foro Penal and relatives said. The state news agency put the number at 1,200. The move follows the Jan. 3 U.S. operation that captured Nicolás Maduro.",
+   "why": "Releasing political prisoners has been a main demand of the opposition and of Washington as relations are rebuilt.",
+   "impact": 3,
+   "topic": "justice",
+   "region": "World",
+   "time": "2026-12-14T19:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/americas/venezuela-grants-amnesty-more-than-1000-detainees-2026-12-14/"
+  },
+  {
+   "id": "2026-12-15-unitedhealth-medicare-fraud-case-dismissed",
+   "section": "news",
+   "text": "The Justice Department's $2.1 billion Medicare Advantage fraud lawsuit against UnitedHealth Group was dismissed by a federal judge in Los Angeles.",
+   "detail": "U.S. District Judge Fernando Olguin agreed with a court-appointed special master, who in March 2025 found the government had no evidence to support its claims. The case, first filed by a whistleblower in 2011 and later joined by the Justice Department, alleged UnitedHealth kept overpayments by making Medicare Advantage enrollees look sicker than they were. UnitedHealth is the largest Medicare Advantage insurer.",
+   "why": "It ends one of the government's biggest cases over billing in the private Medicare plans that cover about half of seniors.",
+   "impact": 2,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-14T21:00:00-05:00",
+   "time_known": false,
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/"
+  },
+  {
+   "id": "2026-12-15-houthi-missile-riyadh-intercepted",
+   "section": "news",
+   "text": "A Houthi ballistic missile fired toward Riyadh was intercepted, the Saudi-led coalition said, after a loud boom was heard in the Saudi capital.",
+   "detail": "Saudi civil defense issued and then lifted a danger alert for Riyadh province and reported no damage or casualties. On Monday the coalition said it thwarted a Houthi drone attack on a civilian site in Riyadh. The Iran-aligned Houthis have stepped up attacks on Saudi energy sites, airports and commercial buildings, and Saudi Arabia has answered with airstrikes in Yemen.",
+   "why": "Houthi attacks on the Saudi capital are part of the widening regional fallout from the Iran war.",
+   "impact": 2,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-14T19:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/boom-heard-riyadh-saudi-coalition-says-it-intercepted-houthi-ballistic-missile-2026-12-15/"
+  },
+  {
+   "id": "2026-12-14-scotus-ten-commandments-cert-denied",
+   "section": "news",
+   "text": "Texas and Louisiana laws requiring the Ten Commandments in public school classrooms will stay in place after the Supreme Court declined to hear challenges.",
+   "detail": "The justices denied review without comment or noted dissents in Nathan v. Alamo Heights ISD (Texas), Brumley v. Roake and Dier v. Landry (Louisiana), leaving 5th Circuit rulings in place. The full 5th Circuit upheld Texas' 2025 law 9-8 and found the Louisiana parents' challenge premature. The order sets no national precedent and applies to the 5th Circuit's states; the court's 1980 Stone v. Graham decision struck down a similar Kentucky law. The court also turned away a Maryland substitute teacher's challenge over student pronoun rules.",
+   "why": "Public school classrooms across two large states must now display the Ten Commandments.",
+   "impact": 4,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-14T09:30:00-05:00",
+   "time_known": true,
+   "source": "Supreme Court of the United States (order list)",
+   "url": "https://www.supremecourt.gov/orders/courtorders/121426zor_h3cj.pdf"
+  },
+  {
+   "id": "2026-12-14-comey-leak-case-dismissed",
+   "section": "news",
+   "text": "The Justice Department's classified-leak case against former FBI Director James Comey was dismissed by a federal judge, who ruled the charges came too late.",
+   "detail": "U.S. District Judge Trevor McFadden in Washington held that the 10-year statute of limitations for national-security offenses applies only to grand-jury indictments, not to the \"criminal information\" prosecutors filed in October without a grand jury, so the five-year default limit had run. Comey was accused of conspiring to transmit national defense information to The New York Times for a 2016 report; he disputes the charges. McFadden wrote that his ruling \"does not bar a grand jury from investigating Comey or a timely indictment against him.\" A separate case over Comey's \"86 47\" seashell post remains pending.",
+   "why": "It is another court setback for the administration's prosecutions of President Trump's critics.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-14T16:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/us-judge-dismisses-trump-dojs-latest-prosecution-ex-fbi-chief-comey-2026-12-14/"
+  },
+  {
+   "id": "2026-12-14-us-vietnam-trade-deal-signed-g20",
+   "section": "money",
+   "text": "A U.S.-Vietnam trade agreement was concluded at the G20 summit in Doral, with Vietnam to drop tariffs on nearly all U.S. goods, President Trump said.",
+   "detail": "Trump and Vietnamese President To Lam signed a joint statement Monday confirming \"substantial conclusion\" of negotiations; both governments now begin internal steps toward formal signature and entry into force. Trump said Vietnam will eliminate tariffs on almost all U.S. exports, remove non-tariff barriers, buy more than $2.6 billion of U.S. farm goods, and that a Vietnamese airline will buy more than 20 Boeing 777s. U.S. tariff rates on Vietnamese goods were not detailed. Separately, Mexican President Claudia Sheinbaum said Mexico and the U.S. will not sign a bilateral trade pact at the summit; Trump and Chinese President Xi Jinping meet Tuesday, with the U.S.-China tariff truce expiring Jan. 10.",
+   "why": "Vietnam is one of America's largest sources of imports, and the deal sets terms for U.S. exporters there.",
+   "impact": 3,
+   "topic": "trade",
+   "region": "US",
+   "time": "2026-12-14T15:50:00-05:00",
+   "time_known": false,
+   "source": "The White House (joint statement)",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
+  },
+  {
+   "id": "2026-12-15-g20-leaders-press-putin",
+   "section": "news",
+   "text": "European and Canadian leaders at Trump's G20 summit in Florida pressed Vladimir Putin, who joined by video, to end the war in Ukraine.",
+   "detail": "Britain's Andy Burnham, Germany's Friedrich Merz, France's Emmanuel Macron, Italy's Giorgia Meloni, Canada's Mark Carney and the EU's Ursula von der Leyen led the criticism as Russian Foreign Minister Sergei Lavrov sat in the room. Putin said Moscow is ready to work on a peace settlement and denied an illegal invasion. President Trump said \"it takes two to tango\" and that Ukraine's Volodymyr Zelenskyy, who was not invited, must also work on peace. Xi Jinping called for \"unfettered\" trade; Trump is set to meet Xi on Tuesday, the summit's last day, to discuss extending the trade truce that expires Jan. 10.",
+   "why": "The summit showed a split between Washington and its allies over how to end the war.",
+   "impact": 3,
+   "topic": "diplomacy",
+   "region": "World",
+   "time": "2026-12-14T12:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/china/gold-golf-grilling-putin-takeaways-trumps-g20-summit-florida-2026-12-14/"
+  },
+  {
+   "id": "2026-12-14-akira-ransomware-disrupted",
+   "section": "tech",
+   "text": "The Akira ransomware group, blamed for more than 1,800 attacks on U.S. schools, hospitals and businesses, was disrupted by the Justice Department and 12 foreign partners.",
+   "detail": "Investigators seized or disrupted more than 300 servers and domains, seized about $3 million in cryptocurrency from ransom payments, and Romanian authorities arrested a suspected hosting provider for the group. The FBI estimates U.S. victims paid about $400 million in ransoms since 2023 and says more than 1,650 targets worldwide, over 1,000 in the U.S., were warned, letting dozens avoid encryption. Court filings describe a Russia-based group led by former Conti ransomware leaders.",
+   "why": "Akira has been one of the most damaging ransomware gangs hitting American schools, hospitals and banks.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-12-14T11:28:00-05:00",
+   "time_known": false,
+   "source": "U.S. Department of Justice",
+   "url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 5
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [],
+ "week": [
+  {
+   "id": "2026-12-14-white-house-cook-hearing",
+   "section": "money",
+   "text": "A White House panel held a closed hearing on whether President Trump has cause to fire Federal Reserve Governor Lisa Cook; Cook did not attend.",
+   "detail": "The three-member committee, chaired by National Economic Council Director Kevin Hassett with EEOC Chair Andrea Lucas and Keith Sonderling, heard a presentation by Justice Department civil lawyers on alleged misstatements in Cook's 2021 mortgage applications and will recommend to Trump whether there is cause to remove her. The panel told Cook's lawyers there is no active DOJ criminal investigation of her, and Hassett said the same Monday. Cook, who denies wrongdoing, stayed away after the panel refused to remove Hassett or share evidence in advance. The Supreme Court ruled in June that she can keep her seat while the dispute continues.",
+   "why": "Removing a Fed governor would be a first and could shift control of U.S. interest-rate policy.",
+   "impact": 3,
+   "topic": "banks",
+   "region": "US",
+   "time": "2026-12-14T08:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/government/feds-cook-not-under-justice-department-criminal-investigation-white-house-aide-2026-12-14/"
+  },
+  {
+   "id": "2026-12-14-dhs-ends-lebanon-tps-feb-12",
+   "section": "news",
+   "text": "The Department of Homeland Security is ending Temporary Protected Status for Lebanon, effective Feb. 12, 2027.",
+   "detail": "DHS Secretary Markwayne Mullin determined Lebanon no longer meets the conditions for the designation, saying armed conflict in southern Lebanon has eased since June 2026 and that returning Lebanese nationals does not pose a serious threat to their safety. The notice, published in the Federal Register Dec. 14, says Lebanese nationals with TPS will lose that status and work authorization tied to it after 11:59 p.m. local time on Feb. 12, 2027. The designation had been set to expire Nov. 27, 2026. TPS law bars judicial review of such determinations.",
+   "why": "Lebanese nationals living and working in the U.S. under TPS face loss of that protection in about two months.",
+   "impact": 3,
+   "topic": "immigration",
+   "region": "US",
+   "time": "2026-12-14T05:00:00-05:00",
+   "time_known": false,
+   "source": "Federal Register (DHS/USCIS)",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status"
+  },
+  {
+   "id": "2026-12-14-cfpb-mortgage-servicing-rule",
+   "section": "money",
+   "text": "The Consumer Financial Protection Bureau finalized a rule loosening mortgage servicers' loss-mitigation procedures for borrowers behind on payments.",
+   "detail": "The final rule, published in the Federal Register Dec. 14, amends Regulation X in five ways: servicers may evaluate more incomplete loss-mitigation applications; procedural safeguards cover more of the options offered on that basis; alternative early-intervention notice rules apply during forbearance; servicers must keep records showing compliance; and certain COVID-19-era language is removed. It takes effect March 1, 2027, with a mandatory compliance date of Dec. 13, 2027.",
+   "why": "It changes how mortgage servicers handle struggling borrowers' requests for payment relief.",
+   "impact": 3,
+   "topic": "housing",
+   "region": "US",
+   "time": "2026-12-14T05:00:00-05:00",
+   "time_known": false,
+   "source": "Federal Register (CFPB)",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-15",
+   "when": "8:30 a.m. ET",
+   "text": "November Producer Price Index, 8:30 a.m. ET.",
+   "detail": "Release date per the BLS PPI release schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "when": "8:30 a.m. ET",
+   "text": "November retail sales, 8:30 a.m. ET.",
+   "detail": "Advance Monthly Sales for Retail and Food Services, per the Census Bureau economic indicator calendar.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "when": "12:00 p.m. London",
+   "text": "Bank of England interest-rate decision.",
+   "detail": "Date per the Bank of England's calendar; rate currently 4.00%.",
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

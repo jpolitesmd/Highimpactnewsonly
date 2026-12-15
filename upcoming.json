@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "events": [
-  {
-   "date": "2026-12-14",
-   "when": "Dec. 14-15",
-   "text": "G20 leaders' summit at Trump National Doral, Miami.",
-   "detail": "Dates per the State Department's media logistics notice; Kremlin spokesman Dmitry Peskov said Foreign Minister Sergey Lavrov will lead Russia's delegation (AP, Dec. 4)."
-  },
-  {
-   "date": "2026-12-14",
-   "when": "Scheduled",
-   "text": "White House hearing on whether to fire Fed Governor Lisa Cook.",
-   "detail": "Cook's lawyer says she will not take part unless NEC Director Kevin Hassett is removed from the panel (Wall Street Journal).",
-   "buzz": true,
-   "tags": [
-    "markets"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "when": "After the close",
-   "text": "Oracle reports fiscal second-quarter results after the close; conference call 5:00 p.m. ET.",
-   "detail": "Date per Oracle's Dec. 7 announcement; call at 4 p.m. Central.",
-   "buzz": true,
-   "tags": [
-    "markets"
-   ]
-  },
   {
    "date": "2026-12-15",
    "when": "8:30 a.m. ET",

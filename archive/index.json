@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-15-evening",
+   "date": "2026-12-15",
+   "edition": "evening",
+   "count": 8,
+   "lead": "Border Patrol agent Jesus Ochoa was charged with second-degree murder by Minnesota prosecutors in the January killing of Minneapolis ICU nurse Alex Pretti."
+  },
+  {
    "key": "2026-12-15-morning",
    "date": "2026-12-15",
    "edition": "morning",
@@ -1065,5 +1072,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-15T05:35:38-05:00"
+ "updated": "2026-12-15T16:36:25-05:00"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:40:00-05:00",
+  "updated": "2026-12-15T21:45:00-05:00",
   "audits": [
     {
       "run": "2026-09-29T21:41:09-04:00",
@@ -629,6 +629,43 @@
         }
       ],
       "not_missed_notes": "Zaporizhzhia bus strikes and Kyiv car bomb ran in 12-12 morning; Belgium PM resignation and Serbia blast ran. Dec 12 IRGC-claimed supertanker mine fire (Mehr, Xinhua, Dawn) treated as part of recurring Hormuz mine incidents, no Western wire yet; not counted."
+    },
+    {
+      "run": "2026-12-15T21:45:00-05:00",
+      "day": "2026-12-14 evening + 2026-12-15 morning",
+      "missed": [
+        {
+          "id": "2026-12-14-ai-hacking-wave-us-agencies",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "Reuters exclusive (Dec 14): AI-assisted hacking wave exploiting a Microsoft IIS flaw hit about 80 U.S. government agencies incl. NASA, Energy Dept. and the Patent Office, per data from Hudson Rock and SocRadar (https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/; TechCrunch)."
+        },
+        {
+          "id": "2026-12-14-fema-grant-conditions-blocked",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "D.R.I. Judge Mary McElroy barred DHS/FEMA from withholding billions in counterterrorism and emergency-preparedness grants from Democratic-led states over election/immigration conditions (AP via ABC https://abcnews.com/Politics/wireStory/judge-orders-trump-administration-remove-immigration-enforcement-rules-138918762; Reuters; oag.ca.gov)."
+        },
+        {
+          "id": "2026-12-14-us-india-trade-deal",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "U.S. and India signed an interim trade deal at the G20 in Miami targeting $500B in trade by 2030 (Reuters https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/; Al Jazeera). Should have been bundled with the Vietnam card."
+        },
+        {
+          "id": "2026-12-14-christmas-ceasefire-added",
+          "impact": 2,
+          "should_have_caught": "evening",
+          "reason": "Trump said Putin agreed to add a Dec 24-26 Christmas ceasefire to the holiday truces (Russian Defense Ministry confirmed, per Interfax via Kyiv Post); follow-up to our Dec 12 holiday-ceasefire card."
+        },
+        {
+          "id": "2026-12-14-states-sue-cftc-prediction-markets",
+          "impact": 2,
+          "should_have_caught": "evening",
+          "reason": "24 state AGs, 12 of them Republican, sued the CFTC to block its prediction-market rule (Reuters https://www.reuters.com/world/us-states-sue-block-new-federal-rule-governing-prediction-markets-2026-12-14/; azag.gov)."
+        }
+      ],
+      "not_missed_notes": "Covered: Ten Commandments SCOTUS, Comey dismissal, Vietnam deal, Akira takedown, Cook hearing, Alien Terrorist Removal Court case, Colombia Cauca killings, Oct 7 inquiry, health package, Qatari LNG tanker, Venezuela pardons. Stopgap funding covered Dec 11-12."
     }
   ]
 }

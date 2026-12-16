@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:35:00-05:00",
+ "updated": "2026-12-16T05:40:00-05:00",
  "items": [
   {
    "id": "2026-12-15-border-patrol-agent-charged-pretti-murder",
@@ -25236,6 +25236,121 @@
    ],
    "notes": "Verified against full AP copy (Mark Kennedy) at PBS NewsHour. Workplace-gossip pick.",
    "added_at": "2026-12-11T05:40:00-05:00"
+  },
+  {
+   "id": "2026-12-15-grand-jury-refused-comey-indictment",
+   "section": "news",
+   "topic": "court",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-15T17:00:00-05:00",
+   "time_known": false,
+   "pin": "2026-12-16 morning",
+   "pin_order": 1,
+   "text": "A federal grand jury in Washington refused to indict former FBI Director James Comey in the classified-leak case, a Justice Department prosecutor told a judge Tuesday.",
+   "detail": "The grand jury declined to indict on Friday, Dec. 11, but the department did not tell the court or Comey's lawyers until a Tuesday hearing, where U.S. Magistrate Judge Zia Faruqui called the lapse an \"extremely troubling\" breach of local rules and ordered prosecutors back to court Friday to explain. Prosecutor Dustin Farahnak denied any intent to hide the decision. The Justice Department said the investigation \"continues.\" The refusal came a day after U.S. District Judge Trevor McFadden dismissed the department's placeholder charging document in the same case as filed too late. A separate indictment over Comey's \"86 47\" seashell post is still pending.",
+   "why": "It is another setback in the administration's prosecutions of President Trump's critics, and the path to charging Comey in this case is now narrow.",
+   "source": "AP",
+   "url": "https://apnews.com/article/comey-classified-leak-grand-jury-4d77f2752e6671d060b981d46d3df118",
+   "tags": [
+    "comey",
+    "doj",
+    "fbi",
+    "courts",
+    "grand-jury"
+   ],
+   "notes": "Verified against full AP copy (Alanna Durkin Richer, Eric Tucker) at PBS NewsHour; hearing time not stated (NBC first reported 5:32 p.m.). Follow-up to 2026-12-14-comey-leak-case-dismissed.",
+   "added_at": "2026-12-16T05:40:00-05:00"
+  },
+  {
+   "id": "2026-12-15-house-passes-revised-college-sports-act",
+   "section": "news",
+   "topic": "capitol",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-15T22:00:00-05:00",
+   "time_known": false,
+   "text": "The Protect College Sports Act, setting national rules for athlete pay and transfers, passed the House 218-205 in a revised form that now goes back to the Senate.",
+   "detail": "The House version, passed late Tuesday with some Democrats joining Republicans, came less than a week after the chamber failed to advance the Senate-passed bill. It adds a cap on international athletes at 20% of most teams' rosters starting in 2029, limits coaches' contract buyouts to less than their average annual base salary, raises the cap on a student-athlete health fund to $200 million, loosens limits on conference expansion and adds limits on name, image and likeness payments to recruits. Senate sponsors Ted Cruz and Maria Cantwell backed the revised bill; it is unclear whether it can pass the Senate before the holiday break. The Senate passed its version 77-22 in September.",
+   "why": "It would be the first federal law governing how college athletes are paid and move between schools.",
+   "source": "AP",
+   "url": "https://apnews.com/article/college-sports-international-cap-congress-20e3ee484d0ce86b483244d8fc14ca28",
+   "tags": [
+    "congress",
+    "college-sports",
+    "ncaa",
+    "house"
+   ],
+   "notes": "Verified against full AP copy (Joey Cappelletti) at Anchorage Daily News. Thread college-sports-act is closed and active threads are at the 12 cap, so not reopened.",
+   "added_at": "2026-12-16T05:40:00-05:00"
+  },
+  {
+   "id": "2026-12-16-trump-xi-dinner-chips-taiwan",
+   "section": "news",
+   "topic": "trade",
+   "region": "US",
+   "impact": 3,
+   "time": "2026-12-16T01:06:00-05:00",
+   "time_known": true,
+   "thread": "trade-tariffs",
+   "text": "President Trump told Xi Jinping the U.S. is willing to export more chips to China, China's Foreign Ministry said after their dinner at Trump's Doral resort.",
+   "detail": "According to the Chinese readout of the Tuesday-night dinner after the G20 summit, Trump also said U.S. policy on Taiwan \"has not changed\" and that the United States does not support \"the views and actions\" of Taiwan's leader, and the two sides agreed to \"work together on chips.\" The readout gives no detail on which chips. The leaders also discussed Japan and the Korean Peninsula; it was their fourth meeting this year. The readout does not mention the U.S.-China trade truce, which expires Jan. 10. These are China's account of Trump's remarks.",
+   "why": "U.S. limits on AI chip sales to China are a central fight in the tech and trade rivalry between the two countries.",
+   "source": "China Ministry of Foreign Affairs",
+   "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html",
+   "tags": [
+    "china",
+    "chips",
+    "taiwan",
+    "g20",
+    "trade"
+   ],
+   "notes": "Primary readout read in full. No White House readout found at research time; attributed to China.",
+   "added_at": "2026-12-16T05:40:00-05:00"
+  },
+  {
+   "id": "2026-12-15-laguardia-controllers-fired",
+   "section": "news",
+   "topic": "agency",
+   "region": "US",
+   "impact": 2,
+   "time": "2026-12-15T20:00:00-05:00",
+   "time_known": false,
+   "text": "Two LaGuardia Airport air traffic controllers who left the tower an hour early on the night of March's deadly Air Canada crash have been fired.",
+   "detail": "A Tuesday memo from the Transportation Department's inspector general's office said the two \"departed the facility before the end of their assigned shifts and were not present during the accident\" on March 22, leaving two people in the tower. Four other workers were fired in a wider timecard-fraud investigation, and the inspector general will begin an audit of FAA timekeeping next month. The Air Canada regional jet hit a fire truck crossing the runway, killing both pilots; 39 people were taken to hospitals. The controllers were not named, and the National Air Traffic Controllers Association declined to comment. The NTSB investigation continues.",
+   "why": "It shows the tower was short-staffed the night of LaGuardia's first deadly crash in 34 years.",
+   "source": "AP",
+   "url": "https://apnews.com/374082eca02e5aeb21afef227c625884",
+   "tags": [
+    "aviation",
+    "faa",
+    "laguardia",
+    "air-traffic-control"
+   ],
+   "notes": "AP text verified in full via AP News in Brief at Winnipeg Free Press and ABC News wire copy. Workplace-gossip pick.",
+   "added_at": "2026-12-16T05:40:00-05:00"
+  },
+  {
+   "id": "2026-12-16-india-coal-mine-blast-toll-18",
+   "section": "news",
+   "topic": "disaster",
+   "region": "World",
+   "world_region": "asia",
+   "impact": 2,
+   "time": "2026-12-16T01:00:00-05:00",
+   "time_known": false,
+   "text": "An explosion at a coal mine in eastern India has killed at least 18 people, with dozens of the roughly 50 trapped miners still unaccounted for.",
+   "detail": "The blast struck late Sunday at the Chinakuri No. 3 mine near Asansol in West Bengal. Rescue efforts have been slowed by debris, heat and toxic gas, with carbon monoxide at 40 times permissible levels, and the Indian Army and Australian experts were set to join on Wednesday. A preliminary investigation by state-run Eastern Coalfields found methane build-up during coal extraction caused the explosion and damaged the mine's ventilation. It could become India's worst coal mine disaster in two decades.",
+   "why": "The toll is expected to rise, and the disaster has renewed scrutiny of mine safety in the world's second-largest coal producer.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/",
+   "tags": [
+    "india",
+    "mining",
+    "disaster"
+   ],
+   "notes": "Reuters page returned 401 to fetch; facts verified against full AP/Reuters copy at Al Jazeera.",
+   "added_at": "2026-12-16T05:40:00-05:00"
   }
  ]
 }

@@ -1,0 +1,249 @@
+{
+ "date": "2026-12-16",
+ "edition": "morning",
+ "subject": "Wednesday, Dec 16 - Morning edition",
+ "published": "2026-12-16T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-15-grand-jury-refused-comey-indictment",
+   "section": "news",
+   "text": "A federal grand jury in Washington refused to indict former FBI Director James Comey in the classified-leak case, a Justice Department prosecutor told a judge Tuesday.",
+   "detail": "The grand jury declined to indict on Friday, Dec. 11, but the department did not tell the court or Comey's lawyers until a Tuesday hearing, where U.S. Magistrate Judge Zia Faruqui called the lapse an \"extremely troubling\" breach of local rules and ordered prosecutors back to court Friday to explain. Prosecutor Dustin Farahnak denied any intent to hide the decision. The Justice Department said the investigation \"continues.\" The refusal came a day after U.S. District Judge Trevor McFadden dismissed the department's placeholder charging document in the same case as filed too late. A separate indictment over Comey's \"86 47\" seashell post is still pending.",
+   "why": "It is another setback in the administration's prosecutions of President Trump's critics, and the path to charging Comey in this case is now narrow.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-15T17:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/comey-classified-leak-grand-jury-4d77f2752e6671d060b981d46d3df118"
+  },
+  {
+   "id": "2026-12-16-trump-xi-dinner-chips-taiwan",
+   "section": "news",
+   "text": "President Trump told Xi Jinping the U.S. is willing to export more chips to China, China's Foreign Ministry said after their dinner at Trump's Doral resort.",
+   "detail": "According to the Chinese readout of the Tuesday-night dinner after the G20 summit, Trump also said U.S. policy on Taiwan \"has not changed\" and that the United States does not support \"the views and actions\" of Taiwan's leader, and the two sides agreed to \"work together on chips.\" The readout gives no detail on which chips. The leaders also discussed Japan and the Korean Peninsula; it was their fourth meeting this year. The readout does not mention the U.S.-China trade truce, which expires Jan. 10. These are China's account of Trump's remarks.",
+   "why": "U.S. limits on AI chip sales to China are a central fight in the tech and trade rivalry between the two countries.",
+   "impact": 3,
+   "topic": "trade",
+   "region": "US",
+   "time": "2026-12-16T01:06:00-05:00",
+   "time_known": true,
+   "source": "China Ministry of Foreign Affairs",
+   "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html"
+  },
+  {
+   "id": "2026-12-15-house-passes-revised-college-sports-act",
+   "section": "news",
+   "text": "The Protect College Sports Act, setting national rules for athlete pay and transfers, passed the House 218-205 in a revised form that now goes back to the Senate.",
+   "detail": "The House version, passed late Tuesday with some Democrats joining Republicans, came less than a week after the chamber failed to advance the Senate-passed bill. It adds a cap on international athletes at 20% of most teams' rosters starting in 2029, limits coaches' contract buyouts to less than their average annual base salary, raises the cap on a student-athlete health fund to $200 million, loosens limits on conference expansion and adds limits on name, image and likeness payments to recruits. Senate sponsors Ted Cruz and Maria Cantwell backed the revised bill; it is unclear whether it can pass the Senate before the holiday break. The Senate passed its version 77-22 in September.",
+   "why": "It would be the first federal law governing how college athletes are paid and move between schools.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-15T22:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/college-sports-international-cap-congress-20e3ee484d0ce86b483244d8fc14ca28"
+  },
+  {
+   "id": "2026-12-16-india-coal-mine-blast-toll-18",
+   "section": "news",
+   "text": "An explosion at a coal mine in eastern India has killed at least 18 people, with dozens of the roughly 50 trapped miners still unaccounted for.",
+   "detail": "The blast struck late Sunday at the Chinakuri No. 3 mine near Asansol in West Bengal. Rescue efforts have been slowed by debris, heat and toxic gas, with carbon monoxide at 40 times permissible levels, and the Indian Army and Australian experts were set to join on Wednesday. A preliminary investigation by state-run Eastern Coalfields found methane build-up during coal extraction caused the explosion and damaged the mine's ventilation. It could become India's worst coal mine disaster in two decades.",
+   "why": "The toll is expected to rise, and the disaster has renewed scrutiny of mine safety in the world's second-largest coal producer.",
+   "impact": 2,
+   "topic": "disaster",
+   "region": "World",
+   "time": "2026-12-16T01:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/"
+  },
+  {
+   "id": "2026-12-15-laguardia-controllers-fired",
+   "section": "news",
+   "text": "Two LaGuardia Airport air traffic controllers who left the tower an hour early on the night of March's deadly Air Canada crash have been fired.",
+   "detail": "A Tuesday memo from the Transportation Department's inspector general's office said the two \"departed the facility before the end of their assigned shifts and were not present during the accident\" on March 22, leaving two people in the tower. Four other workers were fired in a wider timecard-fraud investigation, and the inspector general will begin an audit of FAA timekeeping next month. The Air Canada regional jet hit a fire truck crossing the runway, killing both pilots; 39 people were taken to hospitals. The controllers were not named, and the National Air Traffic Controllers Association declined to comment. The NTSB investigation continues.",
+   "why": "It shows the tower was short-staffed the night of LaGuardia's first deadly crash in 34 years.",
+   "impact": 2,
+   "topic": "agency",
+   "region": "US",
+   "time": "2026-12-15T20:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/374082eca02e5aeb21afef227c625884"
+  },
+  {
+   "id": "2026-12-15-border-patrol-agent-charged-pretti-murder",
+   "section": "news",
+   "text": "Border Patrol agent Jesus Ochoa was charged with second-degree murder by Minnesota prosecutors in the January killing of Minneapolis ICU nurse Alex Pretti.",
+   "detail": "The Hennepin County Attorney's Office filed two counts of second-degree murder in state court. The complaint says Pretti, 37, was shot 10 times and that Ochoa fired eight of the shots, the first after another agent had already taken Pretti's holstered gun, while Pretti was on his knees holding his phone and glasses. Ochoa, 44, an agent since 2018, told federal investigators he saw Pretti make a reaching motion toward his waistband; prosecutors said he was the only agent at the scene without a body camera. A judge issued a nationwide arrest warrant, saying Ochoa's whereabouts are unknown. A second agent who fired was not charged; prosecutors said that review continues. The Justice Department did not immediately respond to a request for comment. The charges are accusations; Ochoa has not been convicted.",
+   "why": "It is the first criminal charge against a federal agent in the killings of two U.S. citizens during last winter's Minneapolis immigration crackdown.",
+   "impact": 4,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-15T13:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/us/us-border-patrol-agent-charged-with-murder-alex-pretti-killing-2026-12-15/"
+  },
+  {
+   "id": "2026-12-15-g20-doral-declaration-trump-route",
+   "section": "news",
+   "text": "The G20's closing Doral Declaration, issued as President Trump's Florida summit ended, left out climate change and called for safe passage through the Strait of Hormuz.",
+   "detail": "The leaders' statement focused on cutting regulation, energy, trade and \"Super Intelligence,\" the U.S. host's term for artificial intelligence. Germany's dpa news agency reported it was the first G20 final text not to mention climate. Brazil and Canada criticized the agenda for ignoring climate, and Brazil, Canada and Mexico announced their own cooperation framework without the United States, Reuters reported. At the summit, Trump and the leaders of Armenia, Azerbaijan, Kazakhstan, Uzbekistan and Turkey also signed the Trump Route Accords Declaration, expanding a planned transit corridor across Armenia that would link Azerbaijan with Turkey and Central Asia with Europe. Britain hosts the G20 in 2027.",
+   "why": "The G20's joint statement sets the shared agenda of the economies that make up most of the world's output.",
+   "impact": 3,
+   "topic": "diplomacy",
+   "region": "US",
+   "time": "2026-12-15T15:00:00-05:00",
+   "time_known": false,
+   "source": "The White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+  },
+  {
+   "id": "2026-12-15-dc-circuit-federal-union-order",
+   "section": "news",
+   "text": "President Trump's order ending union bargaining rights for much of the federal workforce won a 2-1 appeals ruling that the unions sued in the wrong court.",
+   "detail": "A D.C. Circuit panel vacated a preliminary injunction against the 2025 executive order, which removed collective bargaining protections at more than a dozen agencies on national-security grounds. Judge Neomi Rao, joined by Judge Douglas Ginsburg, wrote that Congress sends federal labor disputes to specialized agencies first, so the district court lacked jurisdiction. Judge Bradley Garcia dissented, calling the order's reading of presidential power \"utterly unreasonable\" and noting it strips protections from workers \"from nurses to tax analysts, meat inspectors to land surveyors.\" The National Treasury Employees Union said it will ask the full D.C. Circuit to rehear the case.",
+   "why": "The ruling keeps in place a sweeping rollback of union rights for federal employees while the fight continues.",
+   "impact": 3,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-15T11:00:00-05:00",
+   "time_known": false,
+   "source": "Courthouse News Service",
+   "url": "https://www.courthousenews.com/trump-wins-fight-to-curb-federal-workers-bargaining-rights"
+  },
+  {
+   "id": "2026-12-15-russia-ukraine-pow-swap-500",
+   "section": "news",
+   "text": "Russia and Ukraine each freed 500 prisoners of war in the first stage of what is expected to be the largest prisoner swap of the war.",
+   "detail": "Russia's Defense Ministry and Ukrainian President Volodymyr Zelenskyy confirmed the exchange at the Ukraine-Belarus border. The swap was negotiated at U.S.-mediated talks last month and is due to be completed Wednesday. Hours after the exchange, a Russian strike on Kyiv killed four people, AP reported.",
+   "why": "Prisoner swaps have been the one steady result of efforts to end the war, which remain stalled.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-15T10:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
+  },
+  {
+   "id": "2026-12-15-sudan-nyala-drone-strikes-160",
+   "section": "news",
+   "text": "Sudanese military drone strikes on a Rapid Support Forces training camp near Nyala in Darfur killed at least 160 fighters, Sudanese officials said.",
+   "detail": "The weekend strikes outside Nyala, the capital of South Darfur province, also wounded about 200 people, according to a Sudanese military commander and an RSF-allied government official who spoke on condition of anonymity. AP called it one of the deadliest attacks of the war between Sudan's army and the paramilitary RSF, now in its fourth year.",
+   "why": "The war has driven one of the world's worst humanitarian crises.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-15T08:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/sudan-military-drone-strikes-paramilitary-camp-darfur-c1a1013a6eb0f48e6e70d7c9fe85d3e2"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 5
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-15-fda-approves-galleri-cancer-blood-test",
+   "section": "health",
+   "text": "Galleri, a blood test that screens for dozens of cancers, became the first multi-cancer detection test approved by the FDA, for adults 50 and older.",
+   "detail": "The prescription test, made by Grail of Sunnyvale, Calif., is approved for adults who are not already being evaluated for suspected cancer and does not replace standard screenings such as mammograms or colonoscopies, the FDA said. In a study of about 35,000 adults in the U.S. and Canada, it correctly identified 35% of cancers over 12 months, with a false-positive rate of 0.15%; about 77% of people with a positive result were confirmed to have cancer. The FDA used its premarket approval pathway, its most rigorous review for devices. Grail has sold the test since 2021 under rules that allowed it to be marketed without FDA review.",
+   "why": "FDA approval could make insurers more likely to cover a test most buyers now pay for themselves.",
+   "impact": 3,
+   "topic": "health",
+   "region": "US",
+   "time": "2026-12-15T11:30:00-05:00",
+   "time_known": false,
+   "source": "FDA",
+   "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+  }
+ ],
+ "week": [
+  {
+   "id": "2026-12-14-scotus-ten-commandments-cert-denied",
+   "section": "news",
+   "text": "Texas and Louisiana laws requiring the Ten Commandments in public school classrooms will stay in place after the Supreme Court declined to hear challenges.",
+   "detail": "The justices denied review without comment or noted dissents in Nathan v. Alamo Heights ISD (Texas), Brumley v. Roake and Dier v. Landry (Louisiana), leaving 5th Circuit rulings in place. The full 5th Circuit upheld Texas' 2025 law 9-8 and found the Louisiana parents' challenge premature. The order sets no national precedent and applies to the 5th Circuit's states; the court's 1980 Stone v. Graham decision struck down a similar Kentucky law. The court also turned away a Maryland substitute teacher's challenge over student pronoun rules.",
+   "why": "Public school classrooms across two large states must now display the Ten Commandments.",
+   "impact": 4,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-14T09:30:00-05:00",
+   "time_known": true,
+   "source": "Supreme Court of the United States (order list)",
+   "url": "https://www.supremecourt.gov/orders/courtorders/121426zor_h3cj.pdf"
+  },
+  {
+   "id": "2026-12-15-hormuz-lng-tanker-hit",
+   "section": "news",
+   "text": "A Qatari liquefied natural gas tanker was hit by an unidentified projectile in the Strait of Hormuz, starting an engine-room fire; Iran says two more tankers struck mines.",
+   "detail": "The UK Maritime Trade Operations center said the outbound tanker was struck on Dec. 14 about 11 nautical miles west of Oman's Khasab and all crew were safe. Qatar Gas Transport Company (Nakilat) said its vessel Al Kharsaah was damaged with no injuries. UKMTO separately reported another tanker hit by a projectile with no significant damage; it kept sailing. Iran's Revolutionary Guards navy said two tankers caught fire overnight after striking naval mines, per Iranian state media; U.S. Central Command said Sunday that no ships had hit mines in the recognized lanes.",
+   "why": "Attacks on tankers in the strait threaten a major route for the world's oil and gas.",
+   "impact": 3,
+   "topic": "ship",
+   "region": "World",
+   "time": "2026-12-15T04:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-strait-hormuz-iran-says-two-tankers-struck-naval-mines-2026-12-15/"
+  },
+  {
+   "id": "2026-12-15-house-passes-health-package",
+   "section": "news",
+   "text": "A bipartisan year-end health care package that blocks a 2027 Medicare pay cut for doctors and requires hospital price posting passed the House, 358-6.",
+   "detail": "The Health Care Extenders and Improvement Act passed Monday night under a fast-track procedure that needed a two-thirds majority, and now goes to the Senate, which has not said when it will take it up. Hospitals would have to post standard charges and prices, health plans would have to give enrollees a tool showing estimated costs before care, and Medicare would for the first time cover pharmacist-given tests and treatment for flu, RSV and strep. Medicare Advantage plans would have to run electronic prior authorization, and the bill includes pharmacy benefit manager reforms. It was left out of the stopgap funding bill.",
+   "why": "It would change what seniors, patients and employers pay and how they get care, if the Senate passes it before Congress ends in early January.",
+   "impact": 3,
+   "topic": "congress",
+   "region": "US",
+   "time": "2026-12-14T19:00:00-05:00",
+   "time_known": false,
+   "source": "House Ways and Means Committee",
+   "url": "https://admin-waysandmeans.house.gov/2026/12/14/house-passes-solutions-to-expand-access-to-care-and-hold-health-care-empires-accountable/"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-16",
+   "when": "8:30 a.m. ET",
+   "text": "November retail sales, 8:30 a.m. ET.",
+   "detail": "Advance Monthly Sales for Retail and Food Services, per the Census Bureau economic indicator calendar.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "when": "12:00 p.m. London",
+   "text": "Bank of England interest-rate decision.",
+   "detail": "Date per the Bank of England's calendar; rate currently 4.00%.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "when": "8:15 a.m. ET",
+   "text": "European Central Bank rate decision, after its Dec. 16-17 meeting.",
+   "detail": "Announcement at 14:15 CET per the ECB calendar; press conference follows.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

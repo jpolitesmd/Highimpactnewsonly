@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "events": [
-  {
-   "date": "2026-12-15",
-   "when": "8:30 a.m. ET",
-   "text": "November Producer Price Index, 8:30 a.m. ET.",
-   "detail": "Release date per the BLS PPI release schedule.",
-   "buzz": true,
-   "tags": [
-    "markets"
-   ]
-  },
   {
    "date": "2026-12-16",
    "when": "8:30 a.m. ET",
@@ -61,10 +51,47 @@
    ]
   },
   {
+   "date": "2026-12-17",
+   "when": "8:30 a.m. ET",
+   "text": "November housing starts and building permits (New Residential Construction), 8:30 a.m. ET.",
+   "detail": "Release date per the Census Bureau economic indicator calendar.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
    "date": "2026-12-18",
    "when": "Statement, time not set",
    "text": "Bank of Japan rate decision, ending its Dec. 17-18 meeting.",
    "detail": "Dates per the Bank of Japan's schedule.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "when": "Morning; call 10:00 a.m. ET",
+   "text": "Carnival reports fourth-quarter results Friday morning; conference call 10:00 a.m. ET.",
+   "detail": "Call date and time per Carnival's Dec. 9 announcement; results expected to be released that morning.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "when": "8:30 a.m. ET",
+   "text": "Third-quarter GDP (third estimate) and November personal income and outlays, including the PCE inflation gauge, 8:30 a.m. ET.",
+   "detail": "Release dates per the BEA news release schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "when": "8:30 a.m. ET",
+   "text": "November durable goods orders (Census advance report), 8:30 a.m. ET.",
+   "detail": "Release date per the Census Bureau economic indicator calendar.",
    "tags": [
     "markets"
    ]

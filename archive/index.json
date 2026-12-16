@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-16-evening",
+   "date": "2026-12-16",
+   "edition": "evening",
+   "count": 7,
+   "lead": "Large-capacity gun magazine bans and E. Jean Carroll's $83.3 million defamation verdict against President Trump are headed to the Supreme Court, which agreed to hear both cases."
+  },
+  {
    "key": "2026-12-16-morning",
    "date": "2026-12-16",
    "edition": "morning",
@@ -1079,5 +1086,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-16T05:26:39-05:00"
+ "updated": "2026-12-16T16:31:39-05:00"
 }

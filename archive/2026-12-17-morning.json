@@ -1,0 +1,249 @@
+{
+ "date": "2026-12-17",
+ "edition": "morning",
+ "subject": "Thursday, Dec 17 - Morning edition",
+ "published": "2026-12-17T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-17-trump-vetoes-epstein-files-act-ii",
+   "section": "news",
+   "text": "The second Epstein files bill was vetoed by President Trump, who called it unconstitutional; the House plans an override vote Thursday.",
+   "detail": "Trump returned H.R. 185, the Epstein Files Transparency Act II, to the House without his approval in a veto message dated Dec. 16, ahead of the midnight deadline. He said the Justice Department has already released more than 3.5 million pages and that the bill would expose victims' private information and unconstitutionally let state and local officials sue federal officers. The bill passed the House 419-4 on Dec. 1 and the Senate without objection on Dec. 2; it would let survivors, state prosecutors and members of Congress sue the Justice Department over withheld or redacted files. AP reports the House will turn to an override when it convenes Thursday morning; overriding takes a two-thirds vote in each chamber.",
+   "why": "Congress passed the bill nearly unanimously, so an override would force more Epstein records out over the president's objection.",
+   "impact": 4,
+   "topic": "whitehouse",
+   "region": "US",
+   "time": "2026-12-16T23:30:00-05:00",
+   "time_known": false,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
+  },
+  {
+   "id": "2026-12-17-philippine-senate-convicts-sara-duterte",
+   "section": "news",
+   "text": "Philippine Vice President Sara Duterte was convicted by the Senate at her impeachment trial, removing her from office and barring her from public office.",
+   "detail": "Senators acting as impeachment judges voted 15-4 with one abstention on Thursday (Manila time) to convict her under Article II, which accused her of more than 817 million pesos ($12.7 million) in unexplained wealth she failed to report, plus prohibited business interests; 14 votes were needed. The penalty under the constitution is removal and disqualification from any office. Duterte, 48, daughter of former President Rodrigo Duterte, did not attend and had declared she would run for president in 2028, where she was seen as a front-runner. The House impeached her in May.",
+   "why": "It removes the leading 2028 presidential contender in a key U.S. ally facing off with China.",
+   "impact": 4,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-12-17T04:56:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8"
+  },
+  {
+   "id": "2026-12-17-veterans-act-heads-to-trump",
+   "section": "news",
+   "text": "The Major Richard Star Take Care of America's Veterans Act cleared Congress, 372-51 in the House, ending a retirement-pay offset for combat-injured retirees.",
+   "detail": "The House accepted the Senate's version of H.R. 9237 at 11:25 p.m. Wednesday, sending it to President Trump. It allows medically retired veterans with combat-related disabilities to collect both military retired pay and VA disability compensation, which today offset each other dollar for dollar; the House Veterans' Affairs Committee says that reaches more than 60,000 veterans. The package also raises dependency and indemnity compensation for survivors, extends benefits to remarried surviving spouses, and changes VA health care, education and community-care programs. The Senate version dropped cuts tied to sleep apnea and tinnitus ratings.",
+   "why": "It is the biggest veterans benefits package in years and settles a long fight over combat-injured retirees' pay.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-16T23:25:00-05:00",
+   "time_known": true,
+   "source": "House Committee on Veterans' Affairs",
+   "url": "https://veterans.house.gov/news/documentsingle.aspx?DocumentID=7970"
+  },
+  {
+   "id": "2026-12-17-house-ndaa-fails-suspension",
+   "section": "news",
+   "text": "The annual defense policy bill failed in the House, 205-216, falling short under a fast-track vote that needed two-thirds support.",
+   "detail": "The Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027 (H.R. 11244) failed at 10:38 p.m. Wednesday; 200 Republicans and 4 Democrats voted yes, while 15 Republicans and 201 Democrats voted no (roll call 366). Leaders had used the suspension procedure after the House rejected a rule for the bill on Dec. 10. Also failing under the same procedure Wednesday: a constitutional amendment to allow only citizens to vote in federal elections (H.J.Res. 152), 250-173.",
+   "why": "Congress has passed the defense bill every year for decades; its failure leaves military pay and policy in limbo as the session ends.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-16T22:38:00-05:00",
+   "time_known": true,
+   "source": "House Clerk",
+   "url": "https://clerk.house.gov/Votes/2026366"
+  },
+  {
+   "id": "2026-12-17-house-passes-fisa-702-six-month",
+   "section": "news",
+   "text": "A six-month renewal of the Section 702 surveillance program passed the House 333-88 and now goes to the Senate.",
+   "detail": "The extension runs until June 17, 2027, far shorter than the three-year renewal leaders first sought; it passed late Wednesday under a fast-track procedure needing two-thirds after a bipartisan deal. 43 Democrats and 45 Republicans voted no. Section 702 lets the government collect communications of noncitizens abroad without a warrant, which can sweep in Americans' data. A court has certified the program until March 16, 2027. Sen. Mike Lee (R-Utah) vowed to use every procedural tool to block any extension without a warrant requirement.",
+   "why": "Spy agencies say the tool is vital, while critics want a warrant before Americans' data is searched.",
+   "impact": 3,
+   "topic": "security",
+   "region": "US",
+   "time": "2026-12-16T22:00:00-05:00",
+   "time_known": false,
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/"
+  },
+  {
+   "id": "2026-12-16-scotus-magazine-bans-carroll-review",
+   "section": "news",
+   "text": "Large-capacity gun magazine bans and E. Jean Carroll's $83.3 million defamation verdict against President Trump are headed to the Supreme Court, which agreed to hear both cases.",
+   "detail": "In an unscheduled order list Wednesday, the justices took up New Jersey's appeal (Davenport v. Association of New Jersey Rifle and Pistol Club), limited to whether its ban on magazines holding more than 10 rounds violates the Second Amendment; the full 3rd Circuit had struck down the state's restrictions 10-5. The court separately heard arguments Dec. 2 on Illinois and Connecticut bans on semiautomatic rifles. In United States v. Carroll, the court granted the Justice Department's request to decide whether the federal government may replace Trump as the defendant under the Westfall Act, which the government says would end the case because the U.S. cannot be sued for defamation; Trump's own petition was not acted on. The court also agreed to hear a dispute over an Idaho land exchange with the Shoshone-Bannock Tribes. Arguments are likely in the spring, with decisions by early July. Separately, the court threw out, as moot, a lower-court ruling that Alabama's 2023 congressional map intentionally discriminated against Black voters; Justice Jackson dissented.",
+   "why": "A ruling on magazine limits could decide whether similar state laws stand, and the Carroll case tests whether a president can shift a personal lawsuit to the federal government.",
+   "impact": 4,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-16T10:00:00-05:00",
+   "time_known": false,
+   "source": "Supreme Court of the United States",
+   "url": "https://www.supremecourt.gov/orders/courtorders/121626zr_8n59.pdf"
+  },
+  {
+   "id": "2026-12-17-senate-clears-chip-equipment-ban",
+   "section": "tech",
+   "text": "A ban on buying chipmaking equipment from China-linked and other 'foreign entities of concern' passed the Senate by unanimous consent, clearing it for the president.",
+   "detail": "The Senate passed H.R. 6207 (Rep. Zoe Lofgren) without amendment Wednesday, so it goes to President Trump. The bill prohibits purchases of certain semiconductor manufacturing equipment from foreign entities of concern or their subsidiaries. The Senate also passed, with amendments, H.R. 8730, which would bar importing or selling vehicles and related software and hardware tied to foreign adversaries; that bill returns to the House.",
+   "why": "It adds a new legal barrier to China's role in the U.S. chip supply chain amid the Nvidia chip probe.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-12-16T18:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. Senate",
+   "url": "https://www.senate.gov/legislative/LIS/floor_activity/12_16_2026_Senate_Floor.htm"
+  },
+  {
+   "id": "2026-12-16-doj-debanking-report-pirro",
+   "section": "news",
+   "text": "A Justice Department debanking report found five big banks, including JPMorgan Chase and Capital One, cut off customers over political or religious views, but cited no broken federal law.",
+   "detail": "The U.S. Attorney's Office for the District of Columbia, led by Jeanine Pirro, released the 38-page report after subpoenaing seven of the largest banks. It names JPMorgan Chase, Capital One, Bank of America, Wells Fargo and TD Bank, and says President Trump and his businesses lost banking relationships with JPMorgan and Capital One after the 2020 election; Capital One notified Trump in March 2021 that it would close more than 300 accounts. The report says investigators did not conclude the conduct violated existing federal law, and Pirro said it is up to Congress to decide on new protections; the report was sent to the House Financial Services Committee. No charges or penalties were announced. JPMorgan said its policies prohibit discrimination based on political or religious views and that it has improved its practices; Capital One and Wells Fargo declined to comment.",
+   "why": "It is the first federal finding on debanking since Trump's 2025 order and puts the question of new legal protections for bank customers before Congress.",
+   "impact": 3,
+   "topic": "banks",
+   "region": "US",
+   "time": "2026-12-16T12:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. Attorney's Office for the District of Columbia",
+   "url": "https://www.justice.gov/usao-dc/pr/us-attorneys-office-releases-debanking-report-finding-president-trump-and-other"
+  },
+  {
+   "id": "2026-12-16-ftc-google-1-billion-coppa-gemini",
+   "section": "tech",
+   "text": "Google will pay a record $1 billion and let schools and parents turn off AI search features for children, settling FTC charges over its Gemini rollout to kids.",
+   "detail": "The Federal Trade Commission said Google violated the Children's Online Privacy Protection Rule by turning Gemini on by default for children under 13; the FTC called the penalty the largest ever for a COPPA violation. The order bars Google from requiring children to use a Gemini-powered chatbot to reach Google Search, requires it to delete personal information collected from children through Gemini without parental consent (unless schools manage deletion), and requires a COPPA compliance program. Google said K-12 administrators will get the option in the coming months to use a version of Search without AI Overviews, AI Mode or Lens, and parents can do the same through Family Link. The settlement is filed in federal court.",
+   "why": "Google's search and classroom tools are widely used in U.S. schools, and the order puts parents and schools in control of whether children use its AI.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "US",
+   "time": "2026-12-16T11:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+  },
+  {
+   "id": "2026-12-16-israeli-fire-kills-un-peacekeepers-golan",
+   "section": "news",
+   "text": "Two Nepalese UN peacekeepers were killed and 12 wounded when Israeli fire struck their position in the Golan area of southern Syria, UN Secretary-General Guterres said.",
+   "detail": "Guterres said Israel acknowledged its fire hit the position of the UN Disengagement Observer Force (UNDOF) and that it was unintended, and that Israel has announced an investigation. The Israeli military said an artillery shell \"inadvertently struck a UN facility\" during operations in its security zone; Prime Minister Gadi Eisenkot expressed regret. Syria's government condemned the strike. Some outlets later reported a higher death toll, which the UN had not confirmed at publication.",
+   "why": "Deadly fire on UN peacekeepers raises pressure on Israel over its troops in southern Syria's buffer zone.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-16T11:00:00-05:00",
+   "time_known": false,
+   "source": "United Nations",
+   "url": "https://www.un.org/sg/en/content/sg/press-events/2026-12-16/secretary-generals-remarks-press-conference"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 5
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-17-cms-health-spending-2025",
+   "section": "health",
+   "text": "U.S. health spending rose 7.6% to $5.7 trillion in 2025, or $16,667 per person and 18.5% of the economy, federal actuaries said.",
+   "detail": "Medicare spending grew 8.3% to $1.218 trillion and Medicaid 9.6% to $1.030 trillion; private insurance rose 8.2% to $1.766 trillion and out-of-pocket spending 5.8% to $588.4 billion. Hospital spending grew 9.7% and prescription drugs 10.2% to $523.8 billion. CMS projects health spending will reach 20.6% of GDP by 2034.",
+   "why": "Fast-rising costs feed premiums, wages and federal budgets.",
+   "impact": 3,
+   "topic": "health",
+   "region": "US",
+   "time": "2026-12-16T12:00:00-05:00",
+   "time_known": false,
+   "source": "CMS",
+   "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet"
+  }
+ ],
+ "week": [
+  {
+   "id": "2026-12-15-border-patrol-agent-charged-pretti-murder",
+   "section": "news",
+   "text": "Border Patrol agent Jesus Ochoa was charged with second-degree murder by Minnesota prosecutors in the January killing of Minneapolis ICU nurse Alex Pretti.",
+   "detail": "The Hennepin County Attorney's Office filed two counts of second-degree murder in state court. The complaint says Pretti, 37, was shot 10 times and that Ochoa fired eight of the shots, the first after another agent had already taken Pretti's holstered gun, while Pretti was on his knees holding his phone and glasses. Ochoa, 44, an agent since 2018, told federal investigators he saw Pretti make a reaching motion toward his waistband; prosecutors said he was the only agent at the scene without a body camera. A judge issued a nationwide arrest warrant, saying Ochoa's whereabouts are unknown. A second agent who fired was not charged; prosecutors said that review continues. The Justice Department did not immediately respond to a request for comment. The charges are accusations; Ochoa has not been convicted.",
+   "why": "It is the first criminal charge against a federal agent in the killings of two U.S. citizens during last winter's Minneapolis immigration crackdown.",
+   "impact": 4,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-15T13:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/us/us-border-patrol-agent-charged-with-murder-alex-pretti-killing-2026-12-15/"
+  },
+  {
+   "id": "2026-12-14-scotus-ten-commandments-cert-denied",
+   "section": "news",
+   "text": "Texas and Louisiana laws requiring the Ten Commandments in public school classrooms will stay in place after the Supreme Court declined to hear challenges.",
+   "detail": "The justices denied review without comment or noted dissents in Nathan v. Alamo Heights ISD (Texas), Brumley v. Roake and Dier v. Landry (Louisiana), leaving 5th Circuit rulings in place. The full 5th Circuit upheld Texas' 2025 law 9-8 and found the Louisiana parents' challenge premature. The order sets no national precedent and applies to the 5th Circuit's states; the court's 1980 Stone v. Graham decision struck down a similar Kentucky law. The court also turned away a Maryland substitute teacher's challenge over student pronoun rules.",
+   "why": "Public school classrooms across two large states must now display the Ten Commandments.",
+   "impact": 4,
+   "topic": "court",
+   "region": "US",
+   "time": "2026-12-14T09:30:00-05:00",
+   "time_known": true,
+   "source": "Supreme Court of the United States (order list)",
+   "url": "https://www.supremecourt.gov/orders/courtorders/121426zor_h3cj.pdf"
+  },
+  {
+   "id": "2026-12-16-eu-india-trade-deal-signed",
+   "section": "news",
+   "text": "The EU-India free trade agreement was signed in Brussels by Prime Minister Narendra Modi and EU leaders, nearly two decades after talks began.",
+   "detail": "The pact lowers Indian tariffs on European cars, machinery, wine, olive oil and processed food, while the EU eases tariffs on Indian textiles and leather; the most sensitive farm products were left out. EU-India trade in goods and services is already worth more than 180 billion euros a year. The signing clears the way for a European Parliament vote, expected in the first half of 2027. Talks began in 2007, stalled in 2013 and restarted in 2022.",
+   "why": "It links markets covering about a quarter of the world's population as both sides seek trade partners beyond the U.S. and China.",
+   "impact": 3,
+   "topic": "trade",
+   "region": "World",
+   "time": "2026-12-16T10:30:00-05:00",
+   "time_known": false,
+   "source": "POLITICO Europe",
+   "url": "https://www.politico.eu/article/eu-india-sign-landmark-trade-deal/"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-17",
+   "when": "12:00 p.m. London",
+   "text": "Bank of England interest-rate decision.",
+   "detail": "Date per the Bank of England's calendar; rate currently 4.00%.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "when": "8:15 a.m. ET",
+   "text": "European Central Bank rate decision, after its Dec. 16-17 meeting.",
+   "detail": "Announcement at 14:15 CET per the ECB calendar; press conference follows.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "when": "4:30 p.m. ET",
+   "text": "Micron holds its fiscal first-quarter earnings conference call, 4:30 p.m. ET.",
+   "detail": "Call time (2:30 p.m. Mountain) per Micron's Nov. 19 announcement.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

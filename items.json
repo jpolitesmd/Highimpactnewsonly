@@ -1,6 +1,153 @@
 {
- "updated": "2026-12-16T16:55:00-05:00",
+ "updated": "2026-12-17T05:50:00-05:00",
  "items": [
+  {
+   "id": "2026-12-17-trump-vetoes-epstein-files-act-ii",
+   "impact": 4,
+   "region": "US",
+   "section": "news",
+   "topic": "whitehouse",
+   "text": "The second Epstein files bill was vetoed by President Trump, who called it unconstitutional; the House plans an override vote Thursday.",
+   "detail": "Trump returned H.R. 185, the Epstein Files Transparency Act II, to the House without his approval in a veto message dated Dec. 16, ahead of the midnight deadline. He said the Justice Department has already released more than 3.5 million pages and that the bill would expose victims' private information and unconstitutionally let state and local officials sue federal officers. The bill passed the House 419-4 on Dec. 1 and the Senate without objection on Dec. 2; it would let survivors, state prosecutors and members of Congress sue the Justice Department over withheld or redacted files. AP reports the House will turn to an override when it convenes Thursday morning; overriding takes a two-thirds vote in each chamber.",
+   "why": "Congress passed the bill nearly unanimously, so an override would force more Epstein records out over the president's objection.",
+   "time": "2026-12-16T23:30:00-05:00",
+   "time_known": false,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+   "tags": [
+    "epstein",
+    "veto",
+    "congress"
+   ],
+   "added_at": "2026-12-17T05:50:00-05:00",
+   "notes": "Veto message read in full on whitehouse.gov; override timing per AP (full copy via AP News in Brief at member outlets). Trending: hard (x-leads) bump applied 3->4.",
+   "pin": "2026-12-17 morning"
+  },
+  {
+   "id": "2026-12-17-philippine-senate-convicts-sara-duterte",
+   "impact": 4,
+   "region": "World",
+   "world_region": "asia",
+   "section": "news",
+   "topic": "ballot",
+   "text": "Philippine Vice President Sara Duterte was convicted by the Senate at her impeachment trial, removing her from office and barring her from public office.",
+   "detail": "Senators acting as impeachment judges voted 15-4 with one abstention on Thursday (Manila time) to convict her under Article II, which accused her of more than 817 million pesos ($12.7 million) in unexplained wealth she failed to report, plus prohibited business interests; 14 votes were needed. The penalty under the constitution is removal and disqualification from any office. Duterte, 48, daughter of former President Rodrigo Duterte, did not attend and had declared she would run for president in 2028, where she was seen as a front-runner. The House impeached her in May.",
+   "why": "It removes the leading 2028 presidential contender in a key U.S. ally facing off with China.",
+   "time": "2026-12-17T04:56:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8",
+   "tags": [
+    "philippines",
+    "impeachment"
+   ],
+   "added_at": "2026-12-17T05:50:00-05:00",
+   "notes": "Vote count 15-4-1 per Philippine News Agency (pna.gov.ph, 5:56 p.m. Manila); AP full text partly fetched, details cross-checked with AP copy and CNN. Trending: hard bump 3->4."
+  },
+  {
+   "id": "2026-12-17-house-ndaa-fails-suspension",
+   "impact": 3,
+   "region": "US",
+   "section": "news",
+   "topic": "capitol",
+   "text": "The annual defense policy bill failed in the House, 205-216, falling short under a fast-track vote that needed two-thirds support.",
+   "detail": "The Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027 (H.R. 11244) failed at 10:38 p.m. Wednesday; 200 Republicans and 4 Democrats voted yes, while 15 Republicans and 201 Democrats voted no (roll call 366). Leaders had used the suspension procedure after the House rejected a rule for the bill on Dec. 10. Also failing under the same procedure Wednesday: a constitutional amendment to allow only citizens to vote in federal elections (H.J.Res. 152), 250-173.",
+   "why": "Congress has passed the defense bill every year for decades; its failure leaves military pay and policy in limbo as the session ends.",
+   "time": "2026-12-16T22:38:00-05:00",
+   "time_known": true,
+   "source": "House Clerk",
+   "url": "https://clerk.house.gov/Votes/2026366",
+   "tags": [
+    "ndaa",
+    "congress",
+    "defense"
+   ],
+   "added_at": "2026-12-17T05:50:00-05:00",
+   "notes": "Roll calls 366 and 372 on clerk.house.gov XML."
+  },
+  {
+   "id": "2026-12-17-house-passes-fisa-702-six-month",
+   "impact": 3,
+   "region": "US",
+   "section": "news",
+   "topic": "security",
+   "text": "A six-month renewal of the Section 702 surveillance program passed the House 333-88 and now goes to the Senate.",
+   "detail": "The extension runs until June 17, 2027, far shorter than the three-year renewal leaders first sought; it passed late Wednesday under a fast-track procedure needing two-thirds after a bipartisan deal. 43 Democrats and 45 Republicans voted no. Section 702 lets the government collect communications of noncitizens abroad without a warrant, which can sweep in Americans' data. A court has certified the program until March 16, 2027. Sen. Mike Lee (R-Utah) vowed to use every procedural tool to block any extension without a warrant requirement.",
+   "why": "Spy agencies say the tool is vital, while critics want a warrant before Americans' data is searched.",
+   "time": "2026-12-16T22:00:00-05:00",
+   "time_known": false,
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/",
+   "tags": [
+    "fisa",
+    "surveillance",
+    "congress"
+   ],
+   "added_at": "2026-12-17T05:50:00-05:00",
+   "notes": "Reuters returned 401; full CBS article read. Roll call not yet on clerk index at 5:45 a.m."
+  },
+  {
+   "id": "2026-12-17-veterans-act-heads-to-trump",
+   "impact": 3,
+   "region": "US",
+   "section": "news",
+   "topic": "capitol",
+   "text": "The Major Richard Star Take Care of America's Veterans Act cleared Congress, 372-51 in the House, ending a retirement-pay offset for combat-injured retirees.",
+   "detail": "The House accepted the Senate's version of H.R. 9237 at 11:25 p.m. Wednesday, sending it to President Trump. It allows medically retired veterans with combat-related disabilities to collect both military retired pay and VA disability compensation, which today offset each other dollar for dollar; the House Veterans' Affairs Committee says that reaches more than 60,000 veterans. The package also raises dependency and indemnity compensation for survivors, extends benefits to remarried surviving spouses, and changes VA health care, education and community-care programs. The Senate version dropped cuts tied to sleep apnea and tinnitus ratings.",
+   "why": "It is the biggest veterans benefits package in years and settles a long fight over combat-injured retirees' pay.",
+   "time": "2026-12-16T23:25:00-05:00",
+   "time_known": true,
+   "source": "House Committee on Veterans' Affairs",
+   "url": "https://veterans.house.gov/news/documentsingle.aspx?DocumentID=7970",
+   "tags": [
+    "veterans",
+    "congress"
+   ],
+   "added_at": "2026-12-17T05:50:00-05:00",
+   "notes": "Roll call 378 (372-51) on clerk.house.gov; provisions per congress.gov summary and committee release."
+  },
+  {
+   "id": "2026-12-17-senate-clears-chip-equipment-ban",
+   "impact": 3,
+   "region": "US",
+   "section": "tech",
+   "topic": "tech",
+   "text": "A ban on buying chipmaking equipment from China-linked and other 'foreign entities of concern' passed the Senate by unanimous consent, clearing it for the president.",
+   "detail": "The Senate passed H.R. 6207 (Rep. Zoe Lofgren) without amendment Wednesday, so it goes to President Trump. The bill prohibits purchases of certain semiconductor manufacturing equipment from foreign entities of concern or their subsidiaries. The Senate also passed, with amendments, H.R. 8730, which would bar importing or selling vehicles and related software and hardware tied to foreign adversaries; that bill returns to the House.",
+   "why": "It adds a new legal barrier to China's role in the U.S. chip supply chain amid the Nvidia chip probe.",
+   "time": "2026-12-16T18:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. Senate",
+   "url": "https://www.senate.gov/legislative/LIS/floor_activity/12_16_2026_Senate_Floor.htm",
+   "tags": [
+    "chips",
+    "china",
+    "congress"
+   ],
+   "added_at": "2026-12-17T05:50:00-05:00",
+   "notes": "Senate floor activity summary for Dec. 16."
+  },
+  {
+   "id": "2026-12-17-cms-health-spending-2025",
+   "impact": 3,
+   "region": "US",
+   "section": "health",
+   "health_beat": "policy",
+   "topic": "health",
+   "text": "U.S. health spending rose 7.6% to $5.7 trillion in 2025, or $16,667 per person and 18.5% of the economy, federal actuaries said.",
+   "detail": "Medicare spending grew 8.3% to $1.218 trillion and Medicaid 9.6% to $1.030 trillion; private insurance rose 8.2% to $1.766 trillion and out-of-pocket spending 5.8% to $588.4 billion. Hospital spending grew 9.7% and prescription drugs 10.2% to $523.8 billion. CMS projects health spending will reach 20.6% of GDP by 2034.",
+   "why": "Fast-rising costs feed premiums, wages and federal budgets.",
+   "time": "2026-12-16T12:00:00-05:00",
+   "time_known": false,
+   "source": "CMS",
+   "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet",
+   "tags": [
+    "health-spending",
+    "medicare",
+    "medicaid"
+   ],
+   "added_at": "2026-12-17T05:50:00-05:00"
+  },
   {
    "id": "2026-12-16-scotus-magazine-bans-carroll-review",
    "section": "news",

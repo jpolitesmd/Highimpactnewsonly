@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:50:00-05:00",
+  "updated": "2026-12-17T05:52:00-05:00",
   "block": {
     "start": "2026-12-07",
     "end": "2026-12-20",
@@ -7,16 +7,6 @@
   },
   "source": "SpaceX launch schedule (spacex.com/launches) and SpaceX mission pages; NASA launch schedule",
   "launches": [
-    {
-      "date": "2026-12-16",
-      "sort": "21:21",
-      "time": "9:21 p.m.–1:21 a.m. window",
-      "rocket": "Falcon 9",
-      "mission": "USSF-491",
-      "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
-      "url": "https://www.spacex.com/launches/ussf491",
-      "note": "Backup: Thu., Dec. 17 at 9:07 p.m."
-    },
     {
       "date": "2026-12-18",
       "sort": "19:14",

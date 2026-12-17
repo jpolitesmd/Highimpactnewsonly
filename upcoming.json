@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "events": [
-  {
-   "date": "2026-12-16",
-   "when": "8:30 a.m. ET",
-   "text": "November retail sales, 8:30 a.m. ET.",
-   "detail": "Advance Monthly Sales for Retail and Food Services, per the Census Bureau economic indicator calendar.",
-   "buzz": true,
-   "tags": [
-    "markets"
-   ]
-  },
   {
    "date": "2026-12-17",
    "when": "12:00 p.m. London",
@@ -46,6 +36,15 @@
    "text": "Nike reports second-quarter fiscal 2027 results after the close, at about 4:15 p.m. ET; conference call 5:00 p.m. ET.",
    "detail": "Release at approximately 1:15 p.m. Pacific and call at 2 p.m. Pacific, per Nike's Nov. 20 announcement.",
    "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "when": "8:00 a.m. ET",
+   "text": "Accenture reports first-quarter fiscal 2027 results before its 8:00 a.m. ET conference call.",
+   "detail": "Call at 8:00 a.m. ET Thursday, with the earnings release issued before the call, per Accenture's Dec. 1 announcement.",
    "tags": [
     "markets"
    ]
@@ -92,6 +91,16 @@
    "when": "8:30 a.m. ET",
    "text": "November durable goods orders (Census advance report), 8:30 a.m. ET.",
    "detail": "Release date per the Census Bureau economic indicator calendar.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "when": "2:00 p.m. ET",
+   "text": "Minutes of the Fed's Dec. 8-9 meeting, 2:00 p.m. ET.",
+   "detail": "Release date and time per the Federal Reserve Board's December 2026 calendar.",
+   "buzz": true,
    "tags": [
     "markets"
    ]

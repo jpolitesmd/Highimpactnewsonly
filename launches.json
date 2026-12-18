@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:35:00-05:00",
+  "updated": "2026-12-18T16:36:00-05:00",
   "block": {
     "start": "2026-12-07",
     "end": "2026-12-20",
@@ -25,6 +25,16 @@
       "mission": "Starlink 15-21",
       "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
       "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+      "date": "2026-12-20",
+      "sort": "16:00",
+      "time": "4:00–5:15 p.m. window",
+      "rocket": "Starship",
+      "mission": "Starship Flight 16",
+      "site": "Pad 2, Starbase, Texas",
+      "url": "https://www.spacex.com/launches/starship-flight-16",
+      "note": "Backup: Mon., Dec. 21 and Tue., Dec. 22."
     }
   ]
 }

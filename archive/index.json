@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-18-evening",
+   "date": "2026-12-18",
+   "edition": "evening",
+   "count": 8,
+   "lead": "Tariff refunds of up to $30 billion will open to smaller U.S. importers within 60 days under a federal court filing by the administration."
+  },
+  {
    "key": "2026-12-18-morning",
    "date": "2026-12-18",
    "edition": "morning",
@@ -1107,5 +1114,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-18T05:36:29-05:00"
+ "updated": "2026-12-18T16:35:10-05:00"
 }

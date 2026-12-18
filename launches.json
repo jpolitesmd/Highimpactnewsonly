@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:52:00-05:00",
+  "updated": "2026-12-18T05:35:00-05:00",
   "block": {
     "start": "2026-12-07",
     "end": "2026-12-20",
@@ -7,15 +7,6 @@
   },
   "source": "SpaceX launch schedule (spacex.com/launches) and SpaceX mission pages; NASA launch schedule",
   "launches": [
-    {
-      "date": "2026-12-18",
-      "sort": "19:14",
-      "time": "7:14 p.m. (window opens)",
-      "rocket": "Falcon 9",
-      "mission": "Starlink 15-21",
-      "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
-      "url": "https://www.spacex.com/launches/sl-15-21"
-    },
     {
       "date": "2026-12-19",
       "sort": "03:53",
@@ -25,6 +16,15 @@
       "site": "SLC-40, Cape Canaveral Space Force Station, Fla.",
       "url": "https://www.spacex.com/launches/lf-04",
       "note": "Backup: Sun., Dec. 20 at 3:32 a.m."
+    },
+    {
+      "date": "2026-12-20",
+      "sort": "15:45",
+      "time": "3:45–7:45 p.m. window",
+      "rocket": "Falcon 9",
+      "mission": "Starlink 15-21",
+      "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
+      "url": "https://www.spacex.com/launches/sl-15-21"
     }
   ]
 }

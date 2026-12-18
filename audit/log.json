@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T21:45:00-05:00",
+  "updated": "2026-12-17",
   "audits": [
     {
       "run": "2026-09-29T21:41:09-04:00",
@@ -666,6 +666,31 @@
         }
       ],
       "not_missed_notes": "Covered: Ten Commandments SCOTUS, Comey dismissal, Vietnam deal, Akira takedown, Cook hearing, Alien Terrorist Removal Court case, Colombia Cauca killings, Oct 7 inquiry, health package, Qatari LNG tanker, Venezuela pardons. Stopgap funding covered Dec 11-12."
+    },
+    {
+      "run": "2026-12-17T21:30:00-05:00",
+      "day": "2026-12-16 morning + evening",
+      "missed": [
+        {
+          "id": "2026-12-16-cms-extends-aca-enrollment-dec-22",
+          "impact": 3,
+          "should_have_caught": "morning",
+          "reason": "CMS extended the HealthCare.gov open-enrollment deadline for Jan. 1, 2027 coverage by one week, from Dec. 15 to Dec. 22, amid complaints over new anti-fraud identity checks (announced ~4:49 p.m. ET Dec. 15, after evening lock; HealthCare.gov, POLITICO, CNBC https://www.cnbc.com/2026/12/16/aca-enrollment-deadline-extended-trump-cms.html)."
+        },
+        {
+          "id": "2026-12-16-nps-allows-guns-park-buildings",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "National Park Service announced it will allow visitors to carry firearms in public areas of visitor centers and other federal park facilities nationwide after reinterpreting federal law (NPS Office of Communications https://www.nps.gov/orgs/1207/npsfirearmspublicarea.htm; AP https://apnews.com/article/3d4e6ab2d833ed71ccceee1761ca2eac)."
+        },
+        {
+          "id": "2026-12-16-italy-bans-social-media-under-13",
+          "impact": 2,
+          "should_have_caught": "evening",
+          "reason": "Italy banned social media accounts for children under 13 and required age 15 for independent access (13-14 linked to parents) via Senate passage (Reuters https://www.reuters.com/legal/government/italy-joins-global-crackdown-childrens-social-media-use-2026-12-16/; ANSA)."
+        }
+      ],
+      "not_missed_notes": "Covered Dec. 16 morning/evening and Dec. 17 morning: SCOTUS gun magazine bans, Carroll, and Alabama map mootness; DOJ debanking report; FTC $1B Google COPPA/Gemini settlement; Israeli fire killing Nepalese UN peacekeepers in Golan; EU-India trade deal; Iraq Basra tanker drone attacks; Nov. retail sales; Trump Epstein Files Act II veto; Major Richard Star Veterans Act; House NDAA failure; House FISA 702 renewal; Senate chip-equipment ban; Sara Duterte conviction."
     }
   ]
 }

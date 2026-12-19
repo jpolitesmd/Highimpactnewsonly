@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-19-evening",
+   "date": "2026-12-19",
+   "edition": "evening",
+   "count": 8,
+   "lead": "A Supreme Court memo to the Justice Department asserted judicial privilege to limit investigators in the 2022 Dobbs leak probe, The New York Times reported."
+  },
+  {
    "key": "2026-12-19-morning",
    "date": "2026-12-19",
    "edition": "morning",
@@ -1121,5 +1128,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-19T05:34:09-05:00"
+ "updated": "2026-12-19T16:30:38-05:00"
 }

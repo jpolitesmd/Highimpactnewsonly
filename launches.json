@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:38:00-05:00",
+  "updated": "2026-12-19T16:36:00-05:00",
   "block": {
     "start": "2026-12-07",
     "end": "2026-12-20",
@@ -7,16 +7,6 @@
   },
   "source": "SpaceX launch schedule (spacex.com/launches) and SpaceX mission pages; NASA launch schedule",
   "launches": [
-    {
-      "date": "2026-12-19",
-      "sort": "06:18",
-      "time": "6:18 a.m.",
-      "rocket": "Falcon 9",
-      "mission": "LF-04",
-      "site": "SLC-40, Cape Canaveral Space Force Station, Fla.",
-      "url": "https://www.spacex.com/launches/lf-04",
-      "note": "Backup: Sun., Dec. 20 at 3:32 a.m."
-    },
     {
       "date": "2026-12-20",
       "sort": "15:45",

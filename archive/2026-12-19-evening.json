@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-19",
+ "edition": "evening",
+ "subject": "Saturday, Dec 19 - Evening edition",
+ "published": "2026-12-19T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-19-scotus-dobbs-leak-privilege-memo",
+   "section": "news",
+   "text": "A Supreme Court memo to the Justice Department asserted judicial privilege to limit investigators in the 2022 Dobbs leak probe, The New York Times reported.",
+   "detail": "The court's legal counsel, Ethan V. Torrey, wrote to Assistant U.S. Attorney Carlton Davis on Oct. 23 that clerks and court employees are barred by law from discussing justices' deliberations and internal communications, even after leaving the court. The memo said the Justice Department indicated it would not seek deliberations or the outcome in Dobbs v. Jackson Women's Health Organization, while identifying employee locations and draft-printing practices as potentially relevant. The justices also hired Washington litigator Beth Wilkinson as outside counsel to advise the court on dealing with prosecutors.",
+   "why": "Marks an extraordinary separation-of-powers clash between the Supreme Court and the Justice Department over an active criminal leak investigation.",
+   "impact": 4,
+   "topic": "court",
+   "region": "U.S.",
+   "time": "2026-12-19T14:00:00-05:00",
+   "time_known": false,
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
+  },
+  {
+   "id": "2026-12-19-france-arrests-370-christmas-protests",
+   "section": "news",
+   "text": "French police arrested 370 people nationwide as 70,000 officers deployed to contain pre-Christmas cost-of-living protests across major cities.",
+   "detail": "France's interior ministry said 73,000 demonstrators turned out Saturday across the country—down from earlier waves—after authorities stepped up bag checks at major train stations and restricted rallies. Cities ramped up security ahead of the final pre-Christmas shopping weekend after earlier unrest deterred tourists and disrupted retail areas.",
+   "why": "Shows France's heavy security crackdown containing but not ending nationwide cost-of-living unrest ahead of Christmas.",
+   "impact": 3,
+   "topic": "globe",
+   "region": "World",
+   "time": "2026-12-19T13:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
+  },
+  {
+   "id": "2026-12-19-houthis-claim-jazan-power-strikes-port-warning",
+   "section": "news",
+   "text": "Yemen's Houthis claimed strikes on three power stations in Saudi Arabia's Jazan region and called for evacuations of Saudi Red Sea ports.",
+   "detail": "Houthi military spokesperson Brig. Gen. Yahya Saree said Saturday the Iran-aligned group struck a power station in al-Madaya for a second time and claimed extensive damage, though Reuters reported no immediate Saudi confirmation. Hours later, the Houthis warned all Saudi Red Sea ports to evacuate after the Saudi-led coalition said it acted against three vessels accused of smuggling supplies into the Houthi-held port of Ras Isa.",
+   "why": "Escalates cross-border threats to Saudi energy and Red Sea shipping infrastructure amid the broader regional war.",
+   "impact": 3,
+   "topic": "globe",
+   "region": "World",
+   "time": "2026-12-19T12:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/"
+  },
+  {
+   "id": "2026-12-19-odni-2026-midterm-interference-report",
+   "section": "news",
+   "text": "U.S. intelligence agencies delivered their classified assessment of foreign interference in the 2026 midterm elections to President Trump, Cabinet officials and Congress.",
+   "detail": "The Office of the Director of National Intelligence announced Saturday that agencies completed the review required under Executive Order 13848, signed by Trump in September 2018. The order directs the intelligence community to report on foreign interference in federal elections within 45 days of Election Day.",
+   "why": "Completes the mandatory post-election intelligence review of foreign interference in the November midterms.",
+   "impact": 3,
+   "topic": "security",
+   "region": "U.S.",
+   "time": "2026-12-19T10:05:00-05:00",
+   "time_known": true,
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/politics/us-intelligence-completes-2026-midterm-assessment-sends-classified-report-trump"
+  },
+  {
+   "id": "2026-12-19-taiwan-investigates-us-chip-blacklist-firms",
+   "section": "tech",
+   "text": "Taiwan's economy ministry said it will investigate and visit local companies added to the new U.S. AI chip export blacklist.",
+   "detail": "The Ministry of Economic Affairs said Saturday it will inspect Taiwanese firms among the 47 entities and individuals the U.S. Commerce Department placed on the Entity List Friday over alleged smuggling of advanced AI chips and servers to China, checking whether they also violated domestic export laws.",
+   "why": "Follows up Friday's U.S. export-control crackdown with domestic enforcement in the world's top semiconductor hub.",
+   "impact": 3,
+   "topic": "trade",
+   "region": "World",
+   "time": "2026-12-19T09:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/"
+  },
+  {
+   "id": "2026-12-19-bangladesh-hasina-supporters-clashes",
+   "section": "news",
+   "text": "Clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina in central Bangladesh left at least five people dead and over 60 injured.",
+   "detail": "Violence erupted Saturday in Gopalganj, Hasina's ancestral home, and nearby Madaripur after protesters blocked highways amid tensions over her possible return from exile. Many of the injured suffered gunshot wounds, according to the Associated Press.",
+   "why": "Signals rising political violence in Bangladesh ahead of the ousted prime minister's possible return from exile.",
+   "impact": 2,
+   "topic": "globe",
+   "region": "World",
+   "time": "2026-12-19T11:00:00-05:00",
+   "time_known": false,
+   "source": "Associated Press",
+   "url": "https://apnews.com/article/bangladesh-hasina-violence-politics-db8cfa6577cbd3b181e208b493a5ccf2"
+  },
+  {
+   "id": "2026-12-19-india-coal-mine-toll-50",
+   "section": "news",
+   "text": "The death toll from eastern India's coal mine explosion rose to 50 on Saturday, with eight workers still missing.",
+   "detail": "Rescuers recovered additional bodies at the Chinakuri No. 3 Colliery near Asansol in West Bengal, up from 42 reported Friday, as search operations continued for the remaining missing miners.",
+   "why": "Makes the West Bengal colliery blast one of India's deadliest mining disasters in recent years.",
+   "impact": 2,
+   "topic": "disaster",
+   "region": "World",
+   "time": "2026-12-19T10:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/india/india-coal-mine-death-toll-rises-50-eight-still-missing-2026-12-19/"
+  },
+  {
+   "id": "2026-12-19-italy-lampedusa-migrant-dinghy-19-dead",
+   "section": "news",
+   "text": "Nineteen migrants were found dead and 58 were rescued after a rubber dinghy sank off Italy's Lampedusa island.",
+   "detail": "Italian Coast Guard rescuers recovered additional bodies Saturday after the migrant dinghy hit rocks and went down off the southern Italian island.",
+   "why": "Adds to the winter death toll along the central Mediterranean migration route.",
+   "impact": 2,
+   "topic": "disaster",
+   "region": "World",
+   "time": "2026-12-19T09:30:00-05:00",
+   "time_known": false,
+   "source": "Associated Press",
+   "url": "https://apnews.com/article/italy-lampedusa-migrants-shipwreck-dinghy-libya-89f4f6f3367b4525123dbe8ca5d20d1e"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 8
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-22",
+   "when": "Before the open; call 9:30 a.m. ET",
+   "text": "Paychex reports fiscal second-quarter results before the market opens Tuesday; conference call 9:30 a.m. ET.",
+   "detail": "Release before the open and call at 9:30 a.m. ET, per Paychex's Dec. 8 announcement.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "when": "10:00 a.m. ET",
+   "text": "December Consumer Confidence Index (Conference Board), 10:00 a.m. ET.",
+   "detail": "Next release Tuesday, Dec. 22, at 10 a.m. ET, per The Conference Board.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "when": "After the close; call 5:00 p.m. ET",
+   "text": "KB Home reports fourth-quarter and fiscal-year results after the market closes Tuesday; conference call 5:00 p.m. ET.",
+   "detail": "Release after the close and call at 2 p.m. Pacific (5 p.m. ET), per KB Home's Dec. 8 announcement.",
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

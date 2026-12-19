@@ -1,6 +1,299 @@
 {
-  "updated": "2026-12-19T05:38:00-05:00",
+  "updated": "2026-12-19T16:36:00-05:00",
   "items": [
+    {
+      "id": "2026-12-19-scotus-dobbs-leak-privilege-memo",
+      "impact": 4,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "court",
+      "text": "A Supreme Court memo to the Justice Department asserted judicial privilege to limit investigators in the 2022 Dobbs leak probe, The New York Times reported.",
+      "detail": "The court's legal counsel, Ethan V. Torrey, wrote to Assistant U.S. Attorney Carlton Davis on Oct. 23 that clerks and court employees are barred by law from discussing justices' deliberations and internal communications, even after leaving the court. The memo said the Justice Department indicated it would not seek deliberations or the outcome in Dobbs v. Jackson Women's Health Organization, while identifying employee locations and draft-printing practices as potentially relevant. The justices also hired Washington litigator Beth Wilkinson as outside counsel to advise the court on dealing with prosecutors.",
+      "why": "Marks an extraordinary separation-of-powers clash between the Supreme Court and the Justice Department over an active criminal leak investigation.",
+      "time": "2026-12-19T14:00:00-05:00",
+      "time_known": false,
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+      "tags": [
+        "supreme-court",
+        "doj",
+        "dobbs",
+        "courts"
+      ],
+      "added_at": "2026-12-19T16:36:00-05:00"
+    },
+    {
+      "id": "2026-12-19-un-security-council-caretaker-pollard",
+      "impact": 4,
+      "region": "World",
+      "section": "news",
+      "topic": "diplomacy",
+      "text": "UN Undersecretary-General Catherine Pollard was put forward by the Security Council as caretaker chief after members deadlocked on picking a new secretary-general.",
+      "detail": "Council diplomats said Friday that members agreed to have Pollard, a Guyanese official with decades at the U.N., temporarily lead the organization after António Guterres' 10-year term ends Dec. 31. It is the first time since 1961 that the Security Council failed to agree on a successor before a secretary-general's term expired.",
+      "why": "Leaves the United Nations under an interim caretaker leader for the first time since 1961 amid Security Council deadlock.",
+      "time": "2026-12-18T21:00:00-05:00",
+      "time_known": false,
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/un-secretary-general-caretaker-guterres-cb05abe0f85a96b4f96c03bd8e9c9361",
+      "tags": [
+        "un",
+        "diplomacy",
+        "security-council"
+      ],
+      "added_at": "2026-12-19T16:36:00-05:00"
+    },
+    {
+      "id": "2026-12-19-us-banks-ai-cyberattacks-china",
+      "impact": 4,
+      "region": "U.S.",
+      "section": "money",
+      "topic": "security",
+      "text": "Major U.S. banks are facing a surge of AI-assisted cyberattacks suspected to come from China and other state-backed actors, The Wall Street Journal reported.",
+      "detail": "People familiar with the matter told the Journal that bank executives have been rattled in recent months by waves of cyberattacks whose speed and sophistication were amplified by artificial intelligence. The attackers appear primarily to be seeking intelligence on the U.S. financial system rather than immediate financial theft.",
+      "why": "Signals an escalating state-backed cyber threat targeting core U.S. banking institutions with AI-accelerated intrusion tools.",
+      "time": "2026-12-18T10:55:00-05:00",
+      "time_known": true,
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+      "tags": [
+        "banking",
+        "cybersecurity",
+        "ai",
+        "china"
+      ],
+      "added_at": "2026-12-19T16:36:00-05:00"
+    },
+    {
+      "id": "2026-12-19-oklahoma-sues-doj-epstein-files",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "court",
+      "text": "Oklahoma's attorney general sued the Justice Department to force release of withheld Jeffrey Epstein records, the first state lawsuit under the new disclosure law.",
+      "detail": "Attorney General Gentner Drummond filed suit Friday in the U.S. District Court for the Northern District of Oklahoma against U.S. Attorney General Todd Blanche and opened an investigation into reported Epstein-related crimes against Oklahoma women. The suit invokes the Epstein Files Transparency Act II, which Congress enacted Thursday over President Trump's veto, empowering state attorneys general to sue for compliance and barring the Justice Department from invoking legal privileges to withhold files.",
+      "why": "Tests the new congressional veto-override law's enforcement mechanism against the Justice Department for the first time.",
+      "time": "2026-12-18T18:00:00-05:00",
+      "time_known": false,
+      "source": "Oklahoma Attorney General",
+      "url": "https://oklahoma.gov/oag/news/newsroom/2026/december/drummond-sues-u-s-department-of-justice-to-force-release-of-withheld-epstein-files.html",
+      "tags": [
+        "epstein",
+        "doj",
+        "oklahoma",
+        "courts"
+      ],
+      "added_at": "2026-12-19T16:36:00-05:00"
+    },
+    {
+      "id": "2026-12-19-odni-2026-midterm-interference-report",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "security",
+      "thread": "midterms-2026",
+      "text": "U.S. intelligence agencies delivered their classified assessment of foreign interference in the 2026 midterm elections to President Trump, Cabinet officials and Congress.",
+      "detail": "The Office of the Director of National Intelligence announced Saturday that agencies completed the review required under Executive Order 13848, signed by Trump in September 2018. The order directs the intelligence community to report on foreign interference in federal elections within 45 days of Election Day.",
+      "why": "Completes the mandatory post-election intelligence review of foreign interference in the November midterms.",
+      "time": "2026-12-19T10:05:00-05:00",
+      "time_known": true,
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/politics/us-intelligence-completes-2026-midterm-assessment-sends-classified-report-trump",
+      "tags": [
+        "odni",
+        "midterms",
+        "elections",
+        "intelligence"
+      ],
+      "added_at": "2026-12-19T16:36:00-05:00"
+    },
+    {
+      "id": "2026-12-19-us-sanctions-cuba-financial-energy-networks",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "sanctions",
+      "text": "Five individuals and 11 entities supporting Cuba's financial, manufacturing and energy sectors were sanctioned by the State Department under Executive Order 14404.",
+      "detail": "Secretary of State Marco Rubio announced the designations Friday, targeting 11 entities in Cuba's financial services sector—including a U.K.-based bank majority-owned by the Central Bank of Cuba and members of its leadership—along with two state-owned industrial manufacturing firms and three energy-sector entities, one of which has facilitated Russian investment in Cuba's energy sector.",
+      "why": "Tightens U.S. financial pressure on Havana's banking, industrial and Russian-linked energy networks.",
+      "time": "2026-12-18T17:00:00-05:00",
+      "time_known": false,
+      "source": "U.S. Department of State",
+      "url": "https://www.state.gov/translations/spanish/nuevas-sanciones-contra-los-facilitadores-financieros-y-los-colaboradores-economicos-del-regimen-cubano",
+      "tags": [
+        "cuba",
+        "sanctions",
+        "state-department"
+      ],
+      "added_at": "2026-12-19T16:36:00-05:00"
+    },
+    {
+      "id": "2026-12-19-houthis-claim-jazan-power-strikes-port-warning",
+      "impact": 3,
+      "region": "World",
+      "world_region": "mideast",
+      "section": "news",
+      "topic": "globe",
+      "thread": "iran-war",
+      "text": "Yemen's Houthis claimed strikes on three power stations in Saudi Arabia's Jazan region and called for evacuations of Saudi Red Sea ports.",
+      "detail": "Houthi military spokesperson Brig. Gen. Yahya Saree said Saturday the Iran-aligned group struck a power station in al-Madaya for a second time and claimed extensive damage, though Reuters reported no immediate Saudi confirmation. Hours later, the Houthis warned all Saudi Red Sea ports to evacuate after the Saudi-led coalition said it acted against three vessels accused of smuggling supplies into the Houthi-held port of Ras Isa.",
+      "why": "Escalates cross-border threats to Saudi energy and Red Sea shipping infrastructure amid the broader regional war.",
+      "time": "2026-12-19T12:00:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/",
+      "tags": [
+        "houthis",
+        "yemen",
+        "saudi-arabia",
+        "red-sea"
+      ],
+      "added_at": "2026-12-19T16:36:00-05:00"
+    },
+    {
+      "id": "2026-12-19-france-arrests-370-christmas-protests",
+      "impact": 3,
+      "region": "World",
+      "section": "news",
+      "topic": "globe",
+      "text": "French police arrested 370 people nationwide as 70,000 officers deployed to contain pre-Christmas cost-of-living protests across major cities.",
+      "detail": "France's interior ministry said 73,000 demonstrators turned out Saturday across the country—down from earlier waves—after authorities stepped up bag checks at major train stations and restricted rallies. Cities ramped up security ahead of the final pre-Christmas shopping weekend after earlier unrest deterred tourists and disrupted retail areas.",
+      "why": "Shows France's heavy security crackdown containing but not ending nationwide cost-of-living unrest ahead of Christmas.",
+      "time": "2026-12-19T13:00:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/",
+      "tags": [
+        "france",
+        "protests",
+        "europe"
+      ],
+      "added_at": "2026-12-19T16:36:00-05:00"
+    },
+    {
+      "id": "2026-12-19-taiwan-investigates-us-chip-blacklist-firms",
+      "impact": 3,
+      "region": "World",
+      "world_region": "asia",
+      "section": "tech",
+      "topic": "trade",
+      "text": "Taiwan's economy ministry said it will investigate and visit local companies added to the new U.S. AI chip export blacklist.",
+      "detail": "The Ministry of Economic Affairs said Saturday it will inspect Taiwanese firms among the 47 entities and individuals the U.S. Commerce Department placed on the Entity List Friday over alleged smuggling of advanced AI chips and servers to China, checking whether they also violated domestic export laws.",
+      "why": "Follows up Friday's U.S. export-control crackdown with domestic enforcement in the world's top semiconductor hub.",
+      "time": "2026-12-19T09:00:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/",
+      "tags": [
+        "taiwan",
+        "semiconductors",
+        "ai",
+        "export-controls"
+      ],
+      "added_at": "2026-12-19T16:36:00-05:00"
+    },
+    {
+      "id": "2026-12-19-doj-warns-jack-smith-memoir-review",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "doj",
+      "text": "Former special counsel Jack Smith was warned by the Justice Department to submit his upcoming memoir for pre-publication review or face a lawsuit.",
+      "detail": "Acting Deputy Attorney General Trent McCotter wrote to Smith and his publisher Friday asserting that Smith is barred from sharing drafts or publishing the book without department clearance. The warning follows Smith's federal prosecutions of President Trump before leaving office.",
+      "why": "Sets up a First Amendment and government-secrecy clash over the former special counsel's account of the Trump prosecutions.",
+      "time": "2026-12-18T18:49:00-05:00",
+      "time_known": true,
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/justice-department/trump-administration-claims-jack-smith-needs-doj-permission-publish-bo-rcna615434",
+      "tags": [
+        "doj",
+        "jack-smith",
+        "trump"
+      ],
+      "added_at": "2026-12-19T16:36:00-05:00"
+    },
+    {
+      "id": "2026-12-19-cdc-reinstates-250-employees-settlement",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "health",
+      "health_beat": "policy",
+      "topic": "health",
+      "text": "About 250 CDC employees placed on paid administrative leave after last year's layoff notices are being reinstated under a federal court settlement.",
+      "detail": "The return follows a legal settlement between the Trump administration and a federal workers' labor union over layoff notices issued last year that left the employees in limbo on paid leave.",
+      "why": "Restores roughly 250 public health workers to active duty at the nation's top disease-control agency.",
+      "time": "2026-12-18T18:00:00-05:00",
+      "time_known": false,
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/health/health-news/cdc-bring-back-employees-trump-administration-lawsuit-rcna615364",
+      "tags": [
+        "cdc",
+        "health",
+        "federal-workers"
+      ],
+      "added_at": "2026-12-19T16:36:00-05:00"
+    },
+    {
+      "id": "2026-12-19-bangladesh-hasina-supporters-clashes",
+      "impact": 2,
+      "region": "World",
+      "world_region": "asia",
+      "section": "news",
+      "topic": "globe",
+      "text": "Clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina in central Bangladesh left at least five people dead and over 60 injured.",
+      "detail": "Violence erupted Saturday in Gopalganj, Hasina's ancestral home, and nearby Madaripur after protesters blocked highways amid tensions over her possible return from exile. Many of the injured suffered gunshot wounds, according to the Associated Press.",
+      "why": "Signals rising political violence in Bangladesh ahead of the ousted prime minister's possible return from exile.",
+      "time": "2026-12-19T11:00:00-05:00",
+      "time_known": false,
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/bangladesh-hasina-violence-politics-db8cfa6577cbd3b181e208b493a5ccf2",
+      "tags": [
+        "bangladesh",
+        "protests",
+        "asia"
+      ],
+      "added_at": "2026-12-19T16:36:00-05:00"
+    },
+    {
+      "id": "2026-12-19-india-coal-mine-toll-50",
+      "impact": 2,
+      "region": "World",
+      "world_region": "asia",
+      "section": "news",
+      "topic": "disaster",
+      "text": "The death toll from eastern India's coal mine explosion rose to 50 on Saturday, with eight workers still missing.",
+      "detail": "Rescuers recovered additional bodies at the Chinakuri No. 3 Colliery near Asansol in West Bengal, up from 42 reported Friday, as search operations continued for the remaining missing miners.",
+      "why": "Makes the West Bengal colliery blast one of India's deadliest mining disasters in recent years.",
+      "time": "2026-12-19T10:00:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/india/india-coal-mine-death-toll-rises-50-eight-still-missing-2026-12-19/",
+      "tags": [
+        "india",
+        "coal-mine",
+        "disaster"
+      ],
+      "added_at": "2026-12-19T16:36:00-05:00"
+    },
+    {
+      "id": "2026-12-19-italy-lampedusa-migrant-dinghy-19-dead",
+      "impact": 2,
+      "region": "World",
+      "section": "news",
+      "topic": "disaster",
+      "text": "Nineteen migrants were found dead and 58 were rescued after a rubber dinghy sank off Italy's Lampedusa island.",
+      "detail": "Italian Coast Guard rescuers recovered additional bodies Saturday after the migrant dinghy hit rocks and went down off the southern Italian island.",
+      "why": "Adds to the winter death toll along the central Mediterranean migration route.",
+      "time": "2026-12-19T09:30:00-05:00",
+      "time_known": false,
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/italy-lampedusa-migrants-shipwreck-dinghy-libya-89f4f6f3367b4525123dbe8ca5d20d1e",
+      "tags": [
+        "italy",
+        "migration",
+        "mediterranean"
+      ],
+      "added_at": "2026-12-19T16:36:00-05:00"
+    },
     {
       "id": "2026-12-18-rubio-somali-refugees-deportation",
       "impact": 4,

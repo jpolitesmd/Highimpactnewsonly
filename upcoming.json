@@ -1,33 +1,6 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "events": [
-  {
-   "date": "2026-12-18",
-   "when": "Statement, time not set",
-   "text": "Bank of Japan rate decision, ending its Dec. 17-18 meeting.",
-   "detail": "Dates per the Bank of Japan's schedule.",
-   "tags": [
-    "markets"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "when": "Morning; call 10:00 a.m. ET",
-   "text": "Carnival reports fourth-quarter results Friday morning; conference call 10:00 a.m. ET.",
-   "detail": "Call date and time per Carnival's Dec. 9 announcement; results expected to be released that morning.",
-   "tags": [
-    "markets"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "when": "Before the open; call 8:30 a.m. ET",
-   "text": "Darden Restaurants reports fiscal second-quarter results before the market opens Friday; conference call 8:30 a.m. ET.",
-   "detail": "Release before the open and call at 8:30 a.m. ET, per Darden's Nov. 18 announcement.",
-   "tags": [
-    "markets"
-   ]
-  },
   {
    "date": "2026-12-22",
    "when": "Before the open; call 9:30 a.m. ET",
@@ -47,6 +20,15 @@
    ]
   },
   {
+   "date": "2026-12-22",
+   "when": "After the close; call 5:00 p.m. ET",
+   "text": "KB Home reports fourth-quarter and fiscal-year results after the market closes Tuesday; conference call 5:00 p.m. ET.",
+   "detail": "Release after the close and call at 2 p.m. Pacific (5 p.m. ET), per KB Home's Dec. 8 announcement.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
    "date": "2026-12-23",
    "when": "8:30 a.m. ET",
    "text": "Third-quarter GDP (third estimate) and November personal income and outlays, including the PCE inflation gauge, 8:30 a.m. ET.",
@@ -61,6 +43,33 @@
    "when": "8:30 a.m. ET",
    "text": "November durable goods orders (Census advance report), 8:30 a.m. ET.",
    "detail": "Release date per the Census Bureau economic indicator calendar.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "when": "10:00 a.m. ET",
+   "text": "November new-home sales (Census New Residential Sales), 10:00 a.m. ET.",
+   "detail": "Release date per the Census Bureau economic indicator calendar.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "when": "Early close 1:00 p.m. ET",
+   "text": "U.S. stock markets close early at 1:00 p.m. ET on Christmas Eve; the bond market's recommended early close is 2:00 p.m. ET.",
+   "detail": "Stock early close per NYSE Group's holiday and early closings calendar; bond-market early close per SIFMA's Dec. 11 recommendation.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "when": "Closed",
+   "text": "U.S. stock and bond markets closed for Christmas Day.",
+   "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's Dec. 11 recommendation.",
    "tags": [
     "markets"
    ]

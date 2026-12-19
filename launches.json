@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:36:00-05:00",
+  "updated": "2026-12-19T05:38:00-05:00",
   "block": {
     "start": "2026-12-07",
     "end": "2026-12-20",
@@ -9,8 +9,8 @@
   "launches": [
     {
       "date": "2026-12-19",
-      "sort": "03:53",
-      "time": "3:53–6:18 a.m. window",
+      "sort": "06:18",
+      "time": "6:18 a.m.",
       "rocket": "Falcon 9",
       "mission": "LF-04",
       "site": "SLC-40, Cape Canaveral Space Force Station, Fla.",

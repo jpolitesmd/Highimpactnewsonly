@@ -1,6 +1,199 @@
 {
-  "updated": "2026-12-18T16:36:00-05:00",
+  "updated": "2026-12-19T05:38:00-05:00",
   "items": [
+    {
+      "id": "2026-12-18-rubio-somali-refugees-deportation",
+      "impact": 4,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "immigration",
+      "thread": "deportations-courts",
+      "text": "Somali refugees in the U.S. without green cards can face deportation after Secretary of State Marco Rubio determined they pose a potential national security threat.",
+      "detail": "The State Department said Friday that Rubio's determination clears the Department of Homeland Security to begin removal proceedings against Somali refugees who have not acquired lawful permanent resident status. The department did not specify how many people could be affected, noting that more than 150,000 Somalis have been admitted as refugees since 1991 and roughly 4,400 have not qualified for green cards, which refugees become eligible to apply for after one year in the United States.",
+      "why": "Opens federal removal proceedings for thousands of Somali refugees who have not obtained permanent residence.",
+      "time": "2026-12-18T19:30:00-05:00",
+      "time_known": false,
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/state-department-somali-refugees-deportation-26d2aa3bf6cee21b34cc00b669b15bfb",
+      "tags": [
+        "immigration",
+        "state-department",
+        "refugees",
+        "deportation"
+      ],
+      "added_at": "2026-12-19T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-18-us-notifies-congress-israel-arms-sales",
+      "impact": 4,
+      "region": "World",
+      "section": "news",
+      "topic": "diplomacy",
+      "text": "Proposed U.S. arms sales totaling $7.775 billion to four countries, including nearly $7 billion for Israel, were formally notified to Congress by the State Department.",
+      "detail": "A State Department spokesperson said Friday the administration notified Congress of 13 arms sales cases covering Israel, the United Arab Emirates, El Salvador and Georgia, pushing past holds placed by senior Democratic lawmakers. Senate Foreign Relations ranking Democrat Jeanne Shaheen condemned the move to advance $6 billion in offensive weapons—including tens of thousands of heavy bombs—to Israel, calling it premature while urging Israel to uphold the Gaza ceasefire and avoid re-escalation with Iran. The State Department said the sales were fully consulted with Congress and support key security partners and the U.S. defense industrial base.",
+      "why": "Advances nearly $7 billion in heavy munitions and offensive weapons for Israel and three other partners over senior Democratic holds.",
+      "time": "2026-12-18T20:00:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/trump-administration-moved-send-7-billion-arms-israel-ny-times-reports-2026-12-19/",
+      "tags": [
+        "israel",
+        "arms-sales",
+        "state-department",
+        "congress"
+      ],
+      "added_at": "2026-12-19T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-18-judge-restores-uc-energy-grants",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "court",
+      "text": "More than $1.2 billion in canceled Energy Department grants to the University of California must be reinstated, a federal judge ordered.",
+      "detail": "In a 32-page ruling Friday, U.S. District Judge Rita Lin found that the Department of Energy violated the Equal Protection Clause by canceling grants for projects in states that voted for Kamala Harris in 2024 and had two Democratic-caucusing senators, calling the targeting 'playing politics.' The order restores part of roughly $7 billion in grants slated for termination across Democratic-leaning states following a June 2025 lawsuit by UC researchers. The Energy Department criticized the ruling, saying it conducted individualized reviews.",
+      "why": "Blocks the federal government from canceling $1.2 billion in university energy research grants based on a state's voting record.",
+      "time": "2026-12-18T19:30:00-05:00",
+      "time_known": false,
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
+      "tags": [
+        "courts",
+        "energy-department",
+        "grants",
+        "california"
+      ],
+      "added_at": "2026-12-19T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-19-bouygues-consortium-sfr-binding-deal",
+      "impact": 3,
+      "region": "World",
+      "section": "money",
+      "money_beat": "markets",
+      "topic": "markets",
+      "text": "French telecom operator SFR will be acquired by Bouygues Telecom, Free-iliad Group and Orange under a 20.35 billion euro ($21.7 billion) binding agreement with Altice France.",
+      "detail": "Signed Saturday in Paris, the binding agreement follows a June 2026 framework and includes a 750 million euro advance payment upon signing, with the purchase split roughly 42% for Bouygues Telecom, 31% for Free-iliad and 27% for Orange, subject to regulatory approval. Alongside the deal, the consortium signed a collective agreement with SFR trade unions guaranteeing employment for 8,000 affected workers for up to 24 months after closing, offering 5,000 permanent contracts at the three buyers while 3,000 manage multi-year customer migration.",
+      "why": "Consolidates France's second-largest telecom carrier, serving 25 million customers, among its three main rivals pending regulatory sign-off.",
+      "time": "2026-12-19T02:45:00-05:00",
+      "time_known": true,
+      "source": "Bouygues Telecom / Free-iliad / Orange",
+      "url": "https://www.globenewswire.com/news-release/2026/12/19/3424769/0/en/acquisition-of-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-a-binding-agreement-with-altice-france-and-a-collective-agreement-with-trade-unions.html",
+      "tags": [
+        "telecom",
+        "france",
+        "mergers",
+        "europe"
+      ],
+      "added_at": "2026-12-19T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-18-treasury-lifts-sanctions-six-companies-nine-tankers",
+      "impact": 3,
+      "region": "World",
+      "section": "news",
+      "topic": "sanctions",
+      "thread": "iran-war",
+      "text": "Sanctions on six companies and nine oil tankers previously accused of smuggling Iranian oil disguised as Iraqi crude were lifted by the U.S. Treasury Department.",
+      "detail": "The Treasury's Office of Foreign Assets Control removed Dubai-based Babylon Navigation DMCC, five linked Marshall Islands-based firms and all nine associated tankers from its sanctions list Friday without stating a reason in the notice. Treasury had sanctioned the network in September 2025, alleging it covertly blended Iranian and Iraqi oil through ship-to-ship transfers in the Persian Gulf and Iraqi ports and marketed the cargo as solely Iraqi.",
+      "why": "Removes U.S. sanctions from nine tankers and six shipping firms in the Persian Gulf oil trade without explanation.",
+      "time": "2026-12-18T17:00:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/us-treasury-lifts-sanctions-six-companies-nine-tankers-2026-12-19/",
+      "tags": [
+        "sanctions",
+        "treasury",
+        "iran",
+        "oil"
+      ],
+      "added_at": "2026-12-19T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-18-senate-confirms-four-judges-advances-103-nominees",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "capitol",
+      "text": "Four federal district judges were confirmed by the Senate, which also advanced a package of 103 executive nominations toward weekend confirmation votes.",
+      "detail": "On Friday, the Senate confirmed Joseph Patrick Falvey for the Northern District of Indiana (49-41), Eric James Hamilton for Nebraska (49-45), Philip Aubart for the Middle District of North Carolina (50-39) and Bradford J. Kelley for the Eastern District of Louisiana (49-43). Senators also voted 51-44 to advance two additional district judge nominees—James P. Sullivan for Western Texas and Brian S. Meyers for Eastern North Carolina—for Saturday confirmation votes, and voted 51-44 to advance 103 executive nominees en bloc under S.Res. 979, with debate expiring at 8 a.m. Sunday.",
+      "why": "Adds four lifetime federal trial judges and clears the way for more than 100 executive confirmations over the weekend.",
+      "time": "2026-12-18T18:30:00-05:00",
+      "time_known": false,
+      "source": "U.S. Senate Periodical Press Gallery",
+      "url": "https://www.periodicalpress.senate.gov/friday-december-18-2026/",
+      "tags": [
+        "senate",
+        "judges",
+        "nominations",
+        "congress"
+      ],
+      "added_at": "2026-12-19T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-18-unions-sue-tsa-ice-airport-arrests",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "court",
+      "thread": "deportations-courts",
+      "text": "TSA, ICE and Homeland Security were sued in federal court in Boston over using airline passenger data to make immigration arrests at U.S. airports.",
+      "detail": "Filed Friday by Asian Law Caucus, American Oversight and Covington & Burling LLP on behalf of unions and member organizations, the lawsuit seeks to strike down ICE's Airport Arrest Policy and block the transfer of Transportation Security Administration passenger information to target noncitizens—including travelers with legal permission to be in the country—for arrest at airports.",
+      "why": "Challenges federal sharing of airline passenger lists between airport security and immigration officers ahead of peak holiday travel.",
+      "time": "2026-12-18T17:00:00-05:00",
+      "time_known": false,
+      "source": "American Oversight",
+      "url": "https://americanoversight.org/press-release/groups-sue-tsa-ice-for-unlawful-use-of-passenger-information-to-aid-in-airport-arrests/",
+      "tags": [
+        "tsa",
+        "ice",
+        "airports",
+        "lawsuit",
+        "immigration"
+      ],
+      "added_at": "2026-12-19T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-18-whitecaps-win-first-mls-cup",
+      "impact": 3,
+      "region": "World",
+      "section": "sports",
+      "topic": "sports",
+      "text": "The Vancouver Whitecaps won their first MLS Cup championship, defeating the New England Revolution 1-0 on a 62nd-minute goal by Mathías Laborda.",
+      "detail": "Playing before a sellout crowd of 54,620 at BC Place in Vancouver on Friday night, the Whitecaps became the second Canadian club to win Major League Soccer's title after Toronto in 2017. New England, one of MLS's 10 original teams, dropped to 0-6 in league championship matches in its first final appearance since 2014.",
+      "why": "Crowns Major League Soccer's 2026 champion, delivering Vancouver's first league title.",
+      "time": "2026-12-18T23:30:00-05:00",
+      "time_known": false,
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/whitecaps-revolution-score-491cc3be9aefd36dde3d1edd59e5308e",
+      "tags": [
+        "soccer",
+        "mls",
+        "championship"
+      ],
+      "added_at": "2026-12-19T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-18-faa-lax-ground-stop-radar-outage",
+      "impact": 2,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "disaster",
+      "text": "Los Angeles International Airport faced a partial FAA ground stop Friday evening after a partial radar outage at Southern California's regional air-traffic control facility.",
+      "detail": "The Federal Aviation Administration issued the partial ground stop around 6:11 p.m. PT due to an equipment and partial radar failure at Southern California TRACON, which directs flights across most of the region, affecting second-tier air-route centers before the advisory was lifted after 7:30 p.m. PT.",
+      "why": "Disrupted evening holiday-season air traffic into one of the nation's busiest airports for more than an hour.",
+      "time": "2026-12-18T21:11:00-05:00",
+      "time_known": true,
+      "source": "NBC Los Angeles",
+      "url": "https://www.nbclosangeles.com/news/local/faa-ground-stop-lax-equipment-outage/3984606/",
+      "tags": [
+        "faa",
+        "aviation",
+        "lax",
+        "radar"
+      ],
+      "added_at": "2026-12-19T05:38:00-05:00"
+    },
     {
       "id": "2026-12-18-senate-passes-five-year-farm-bill",
       "impact": 4,

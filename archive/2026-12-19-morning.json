@@ -1,0 +1,275 @@
+{
+ "date": "2026-12-19",
+ "edition": "morning",
+ "subject": "Saturday, Dec 19 - Morning edition",
+ "published": "2026-12-19T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-18-us-notifies-congress-israel-arms-sales",
+   "section": "news",
+   "text": "Proposed U.S. arms sales totaling $7.775 billion to four countries, including nearly $7 billion for Israel, were formally notified to Congress by the State Department.",
+   "detail": "A State Department spokesperson said Friday the administration notified Congress of 13 arms sales cases covering Israel, the United Arab Emirates, El Salvador and Georgia, pushing past holds placed by senior Democratic lawmakers. Senate Foreign Relations ranking Democrat Jeanne Shaheen condemned the move to advance $6 billion in offensive weapons—including tens of thousands of heavy bombs—to Israel, calling it premature while urging Israel to uphold the Gaza ceasefire and avoid re-escalation with Iran. The State Department said the sales were fully consulted with Congress and support key security partners and the U.S. defense industrial base.",
+   "why": "Advances nearly $7 billion in heavy munitions and offensive weapons for Israel and three other partners over senior Democratic holds.",
+   "impact": 4,
+   "topic": "diplomacy",
+   "region": "World",
+   "time": "2026-12-18T20:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/government/trump-administration-moved-send-7-billion-arms-israel-ny-times-reports-2026-12-19/"
+  },
+  {
+   "id": "2026-12-18-rubio-somali-refugees-deportation",
+   "section": "news",
+   "text": "Somali refugees in the U.S. without green cards can face deportation after Secretary of State Marco Rubio determined they pose a potential national security threat.",
+   "detail": "The State Department said Friday that Rubio's determination clears the Department of Homeland Security to begin removal proceedings against Somali refugees who have not acquired lawful permanent resident status. The department did not specify how many people could be affected, noting that more than 150,000 Somalis have been admitted as refugees since 1991 and roughly 4,400 have not qualified for green cards, which refugees become eligible to apply for after one year in the United States.",
+   "why": "Opens federal removal proceedings for thousands of Somali refugees who have not obtained permanent residence.",
+   "impact": 4,
+   "topic": "immigration",
+   "region": "U.S.",
+   "time": "2026-12-18T19:30:00-05:00",
+   "time_known": false,
+   "source": "Associated Press",
+   "url": "https://apnews.com/article/state-department-somali-refugees-deportation-26d2aa3bf6cee21b34cc00b669b15bfb"
+  },
+  {
+   "id": "2026-12-19-bouygues-consortium-sfr-binding-deal",
+   "section": "money",
+   "text": "French telecom operator SFR will be acquired by Bouygues Telecom, Free-iliad Group and Orange under a 20.35 billion euro ($21.7 billion) binding agreement with Altice France.",
+   "detail": "Signed Saturday in Paris, the binding agreement follows a June 2026 framework and includes a 750 million euro advance payment upon signing, with the purchase split roughly 42% for Bouygues Telecom, 31% for Free-iliad and 27% for Orange, subject to regulatory approval. Alongside the deal, the consortium signed a collective agreement with SFR trade unions guaranteeing employment for 8,000 affected workers for up to 24 months after closing, offering 5,000 permanent contracts at the three buyers while 3,000 manage multi-year customer migration.",
+   "why": "Consolidates France's second-largest telecom carrier, serving 25 million customers, among its three main rivals pending regulatory sign-off.",
+   "impact": 3,
+   "topic": "markets",
+   "region": "World",
+   "time": "2026-12-19T02:45:00-05:00",
+   "time_known": true,
+   "source": "Bouygues Telecom / Free-iliad / Orange",
+   "url": "https://www.globenewswire.com/news-release/2026/12/19/3424769/0/en/acquisition-of-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-a-binding-agreement-with-altice-france-and-a-collective-agreement-with-trade-unions.html"
+  },
+  {
+   "id": "2026-12-18-whitecaps-win-first-mls-cup",
+   "section": "sports",
+   "text": "The Vancouver Whitecaps won their first MLS Cup championship, defeating the New England Revolution 1-0 on a 62nd-minute goal by Mathías Laborda.",
+   "detail": "Playing before a sellout crowd of 54,620 at BC Place in Vancouver on Friday night, the Whitecaps became the second Canadian club to win Major League Soccer's title after Toronto in 2017. New England, one of MLS's 10 original teams, dropped to 0-6 in league championship matches in its first final appearance since 2014.",
+   "why": "Crowns Major League Soccer's 2026 champion, delivering Vancouver's first league title.",
+   "impact": 3,
+   "topic": "sports",
+   "region": "World",
+   "time": "2026-12-18T23:30:00-05:00",
+   "time_known": false,
+   "source": "Associated Press",
+   "url": "https://apnews.com/article/whitecaps-revolution-score-491cc3be9aefd36dde3d1edd59e5308e"
+  },
+  {
+   "id": "2026-12-18-judge-restores-uc-energy-grants",
+   "section": "news",
+   "text": "More than $1.2 billion in canceled Energy Department grants to the University of California must be reinstated, a federal judge ordered.",
+   "detail": "In a 32-page ruling Friday, U.S. District Judge Rita Lin found that the Department of Energy violated the Equal Protection Clause by canceling grants for projects in states that voted for Kamala Harris in 2024 and had two Democratic-caucusing senators, calling the targeting 'playing politics.' The order restores part of roughly $7 billion in grants slated for termination across Democratic-leaning states following a June 2025 lawsuit by UC researchers. The Energy Department criticized the ruling, saying it conducted individualized reviews.",
+   "why": "Blocks the federal government from canceling $1.2 billion in university energy research grants based on a state's voting record.",
+   "impact": 3,
+   "topic": "court",
+   "region": "U.S.",
+   "time": "2026-12-18T19:30:00-05:00",
+   "time_known": false,
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437"
+  },
+  {
+   "id": "2026-12-18-us-extends-tariff-refunds-smaller-importers",
+   "section": "money",
+   "text": "Tariff refunds of up to $30 billion will open to smaller U.S. importers within 60 days under a federal court filing by the administration.",
+   "detail": "In a Dec. 18 filing in a Manhattan class action before Judge Richard Eaton, the Trump administration agreed to give smaller importers access to its electronic refund system within 60 days while it weighs appealing an October ruling covering importers that did not individually sue. U.S. Customs officials said as of Nov. 24 they had returned $138 billion of an estimated $166 billion collected from roughly 330,000 importers under emergency tariffs struck down by the Supreme Court in February 2026.",
+   "why": "Opens court-supervised tariff repayments to smaller U.S. businesses left out of earlier refund waves.",
+   "impact": 4,
+   "topic": "trade",
+   "region": "U.S.",
+   "time": "2026-12-18T15:22:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/government/us-agrees-extend-trump-tariff-refunds-smaller-importers-2026-12-18/"
+  },
+  {
+   "id": "2026-12-18-judge-blocks-guantanamo-migrant-detention",
+   "section": "news",
+   "text": "The Trump administration's policy of holding ICE detainees at Guantanamo Bay was struck down by a federal judge in Washington.",
+   "detail": "In an 80-page ruling Friday, U.S. District Judge Sparkle Sooknanan held that the Immigration and Nationality Act bars the Department of Homeland Security from operating general-purpose immigrant detention facilities outside the United States and found the administration violated federal administrative law by failing to justify using the naval base in Cuba. The ACLU challenged the policy after President Trump announced plans to hold up to 30,000 detainees there.",
+   "why": "Halts offshore ICE detention at Guantanamo Bay and limits DHS's statutory authority to hold deportees abroad.",
+   "impact": 4,
+   "topic": "court",
+   "region": "U.S.",
+   "time": "2026-12-18T13:35:00-05:00",
+   "time_known": true,
+   "source": "Associated Press",
+   "url": "https://apnews.com/article/immigration-detention-guantanamo-trump-3b26a53c6cd44c555219ebec322992d4"
+  },
+  {
+   "id": "2026-12-18-commerce-bis-entity-list-47-ai-chips",
+   "section": "tech",
+   "text": "Forty-seven companies and individuals across 12 countries were added to the U.S. export blacklist for diverting advanced AI chips and servers.",
+   "detail": "In a final rule filed for public inspection at 12:30 p.m. ET and effective immediately Dec. 18 (FR Doc. 2026-26009), the Commerce Department's Bureau of Industry and Security added 47 entities across Brazil, China, France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand and the UAE, and modified three existing entries. Most additions target diversion of advanced semiconductors, servers and remote computing capacity for China's AI research—including 22 entries receiving foreign-direct-product restrictions—alongside entities tied to Pakistan's military and UAE-based Phoenix Aviation for transshipping U.S. aircraft parts to Russia.",
+   "why": "Immediately blocks overseas cloud and logistics networks accused of funneling advanced U.S. AI chips and computing power to China.",
+   "impact": 4,
+   "topic": "trade",
+   "region": "U.S.",
+   "time": "2026-12-18T12:30:00-05:00",
+   "time_known": true,
+   "source": "Federal Register",
+   "url": "https://www.federalregister.gov/d/2026-26009"
+  },
+  {
+   "id": "2026-12-18-unsc-unifil-lebanon-drawdown",
+   "section": "news",
+   "text": "UNIFIL peacekeepers in Lebanon will withdraw over 12 months through 2027 and lose their truce-monitoring role under a 13-0 UN Security Council vote.",
+   "detail": "Resolution 2844, drafted by France, passed 13-0 with China and Russia abstaining. UNIFIL's nearly 50-year mandate still expires Dec. 31, 2026, with its roughly 7,500 peacekeepers given through Dec. 31, 2027 to complete a phased exit. During the drawdown, UNIFIL keeps demining, ordnance disposal, humanitarian escort and deconfliction duties, but loses its role monitoring the Israel-Hezbollah truce; the council called for a decision on future multilateral support by the end of March 2027.",
+   "why": "Ends nearly five decades of UN peacekeeping on the Israel-Lebanon border without a permanent replacement security arrangement.",
+   "impact": 4,
+   "topic": "diplomacy",
+   "region": "World",
+   "time": "2026-12-18T12:15:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/un-security-council-backs-phased-unifil-exit-lebanon-2026-12-18/"
+  },
+  {
+   "id": "2026-12-18-senate-passes-five-year-farm-bill",
+   "section": "news",
+   "text": "A five-year farm bill cleared the Senate 88-9, heading to President Trump with a two-year SNAP cost-sharing delay and year-round E15 ethanol sales.",
+   "detail": "At 10:46 a.m. ET Friday, the Senate approved H.R. 11270, the Farm, Food, and National Security Act of 2026, by 88-9 (Sens. Barrasso, Johnson, Kennedy, Lee, Lummis, Moody, Paul, Schmitt and Rick Scott voted no; three senators did not vote), following House passage 376-43 on Dec. 11. The first full five-year farm bill since 2018 delays for two years a provision requiring states with SNAP payment error rates of 6% or higher to cover part of benefit costs, permanently authorizes year-round E15 gasoline sales, reinstates mandatory country-of-origin labeling for beef, and expands crop and livestock disaster relief, conservation funding, and rural broadband and water grants.",
+   "why": "Clears Congress's first full five-year food and agriculture law since 2018, affecting grocery beef labels, E15 fuel sales, farm aid and state SNAP budgets.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "U.S.",
+   "time": "2026-12-18T10:46:00-05:00",
+   "time_known": true,
+   "source": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270/all-actions"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 5
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-18-fda-clinical-trial-overhaul-trialblazer",
+   "section": "health",
+   "text": "U.S. clinical trial rules would undergo their first major overhaul since 1987 under an FDA proposal paired with a nine-team expedited human-trial pilot.",
+   "detail": "Filed for public inspection at 11:15 a.m. ET (FR Doc. 2026-25972) and announced by HHS and FDA under Operation TrialBlazer, the proposed rule updates sponsor and investigator requirements to accommodate digital health tools, novel trial designs, risk-based quality management and reduced paperwork. Simultaneously, the FDA selected nine sponsor and research-institution pairs from more than 100 applicants for its Expedited Investigational New Drug Pilot Program spanning oncology, rare diseases, chronic conditions, and cell and gene therapies.",
+   "why": "Aims to cut paperwork and shorten the timeline for moving experimental drugs into first-in-human trials in the United States.",
+   "impact": 3,
+   "topic": "health",
+   "region": "U.S.",
+   "time": "2026-12-18T11:15:00-05:00",
+   "time_known": true,
+   "source": "U.S. Department of Health and Human Services",
+   "url": "https://www.hhs.gov/press-room/fda-proposes-first-major-clinical-trial-regulatory-overhaul-in-40-years-operation-trialblazer.html"
+  },
+  {
+   "id": "2026-12-18-microsoft-post-quantum-cryptography-2027",
+   "section": "tech",
+   "text": "Microsoft moved up its post-quantum cryptography deadline by two years to the end of 2027, citing AI risks and an NSA warning.",
+   "detail": "Microsoft Azure CTO Mark Russinovich announced Dec. 18 that the company is accelerating its transition to post-quantum and hybrid cryptography for critical products from 2029 to the end of 2027, citing frontier AI research showing AI could uncover weaknesses in classical encryption and a recent NSA advisory urging immediate transition. Microsoft also joined the Linux Foundation's Post-Quantum Cryptography Alliance.",
+   "why": "Speeds up a major cloud and enterprise encryption overhaul by two years in response to AI-accelerated security threats.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "U.S.",
+   "time": "2026-12-18T12:03:00-05:00",
+   "time_known": true,
+   "source": "Microsoft Security Blog",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+  },
+  {
+   "id": "2026-12-18-sec-equiniti-tokenization-no-action",
+   "section": "finance",
+   "text": "Equiniti's securities tokenization program received an SEC staff no-action letter letting issuers convert eligible traditional stocks into tokenized form without new registration.",
+   "detail": "In a Dec. 18 response from the Division of Corporation Finance's Office of Chief Counsel, SEC staff said they will not recommend enforcement action if issuers convert eligible securities between traditional book-entry and tokenized formats through Equiniti's program without Securities Act registration, relying on representations that securityholder rights and ownership remain identical.",
+   "why": "Opens a fresh SEC staff pathway for tokenizing traditional corporate shares without triggering new securities registration.",
+   "impact": 3,
+   "topic": "markets",
+   "region": "U.S.",
+   "time": "2026-12-18T12:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. Securities and Exchange Commission",
+   "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826"
+  }
+ ],
+ "week": [
+  {
+   "id": "2026-12-17-congress-overrides-epstein-veto",
+   "section": "news",
+   "text": "The Epstein Files Transparency Act II became law after Congress overrode President Trump's veto, 415-5 in the House and 98-1 in the Senate.",
+   "detail": "The House voted 415-5 on Thursday morning (roll call 379) to override Trump's Dec. 16 veto of H.R. 185, with five Republicans voting to sustain. Hours later, the Senate voted 98-1 (roll call 316) to complete the override, with Sen. Tommy Tuberville (R-Ala.) casting the lone vote to sustain and Sen. Chris Murphy not voting. The law lets survivors, state attorneys general and members of Congress sue the Justice Department over withheld or redacted Jeffrey Epstein records.",
+   "why": "A rare congressional veto override enacts the enforcement law over the president's objection, opening federal courts to challenges over withheld Epstein files.",
+   "impact": 5,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-17T14:01:00-05:00",
+   "time_known": true,
+   "source": "U.S. Senate",
+   "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.htm"
+  },
+  {
+   "id": "2026-12-18-japan-hokkaido-earthquake-advisory",
+   "section": "news",
+   "text": "A magnitude 7.1 earthquake struck east of Hokkaido, Japan, prompting a weeklong 'megaquake' advisory for 182 municipalities with no tsunami threat.",
+   "detail": "The quake struck at 7:54 a.m. ET (9:54 p.m. local time) east of Hokkaido along the Kuril Trench at a depth of 79.7 km per USGS; the Japan Meteorological Agency revised its preliminary 7.2 reading to 7.4 (moment magnitude 7.1). No tsunami warning was issued, no injuries were immediately reported, and nuclear plants in Hokkaido and Aomori reported no abnormalities, though part of a town hall ceiling collapsed in Nakashibetsu. JMA issued a weeklong Hokkaido-Sanriku Subsequent Earthquake Advisory across seven prefectures, saying the probability of a magnitude 8 or larger quake rose from 0.1% to 1%.",
+   "why": "Places 182 Japanese coastal municipalities on weeklong heightened readiness for a potentially destructive magnitude 8 or greater earthquake.",
+   "impact": 4,
+   "topic": "disaster",
+   "region": "World",
+   "time": "2026-12-18T07:54:45-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/"
+  },
+  {
+   "id": "2026-12-18-japan-approves-defense-overhaul",
+   "section": "news",
+   "text": "Japan's Cabinet approved revised national security and defense strategies, setting core defense spending at about 66.3 trillion yen over five years.",
+   "detail": "At an extraordinary meeting Friday, Prime Minister Sanae Takaichi's Cabinet approved revised versions of the National Security Strategy, National Defense Strategy and Defense Buildup Program, the first update since 2022, and partly amended rules on defense equipment transfers. Core defense spending for fiscal 2027-2031 rises to about 66.3 trillion yen ($411 billion) from about 43 trillion yen under the current plan, while total defense and security-base spending reaches about 90 trillion yen over five years and roughly 3% of projected GDP by fiscal 2031. The strategy upholds the Three Non-Nuclear Principles as a policy guideline without writing in an exception, while the defense strategy directs Japan to study nuclear-powered submarines and reach a conclusion within fiscal 2027.",
+   "why": "Japan, a key U.S. ally, is accelerating its largest postwar military buildup and studying nuclear-powered submarines as it calls China's posture its greatest strategic challenge.",
+   "impact": 4,
+   "topic": "globe",
+   "region": "World",
+   "time": "2026-12-18T02:30:00-05:00",
+   "time_known": false,
+   "source": "Prime Minister's Office of Japan",
+   "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026121802.html"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-22",
+   "when": "Before the open; call 9:30 a.m. ET",
+   "text": "Paychex reports fiscal second-quarter results before the market opens Tuesday; conference call 9:30 a.m. ET.",
+   "detail": "Release before the open and call at 9:30 a.m. ET, per Paychex's Dec. 8 announcement.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "when": "10:00 a.m. ET",
+   "text": "December Consumer Confidence Index (Conference Board), 10:00 a.m. ET.",
+   "detail": "Next release Tuesday, Dec. 22, at 10 a.m. ET, per The Conference Board.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "when": "After the close; call 5:00 p.m. ET",
+   "text": "KB Home reports fourth-quarter and fiscal-year results after the market closes Tuesday; conference call 5:00 p.m. ET.",
+   "detail": "Release after the close and call at 2 p.m. Pacific (5 p.m. ET), per KB Home's Dec. 8 announcement.",
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

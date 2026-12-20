@@ -1,0 +1,275 @@
+{
+ "date": "2026-12-20",
+ "edition": "morning",
+ "subject": "Sunday, Dec 20 - Morning edition",
+ "published": "2026-12-20T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-20-senate-blocks-ndaa-defense-bill",
+   "section": "news",
+   "text": "The annual defense policy bill failed to advance in the Senate early Sunday, threatening a 65-year streak of passage.",
+   "detail": "Senators voted 56-42 on a procedural motion to take up the Fiscal Year 2027 National Defense Authorization Act (S. 4784), four votes short of the 60 needed (roll call 340, 3:38 a.m. ET). Every voting Republican backed the measure along with five members of the Democratic caucus—Sens. John Fetterman, Angus King, Jack Reed, Jeanne Shaheen and Sheldon Whitehouse—while most Democrats opposed it after Republicans rejected an amendment limiting offensive military operations against Iran. The House also failed to pass its version Wednesday, and the Senate adjourned early Sunday until the 120th Congress convenes Jan. 3, leaving the measure's path uncertain.",
+   "why": "Congress has enacted the annual defense authorization bill every year for 65 years; its failure leaves military pay and defense policy authorities in limbo as the session closes.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "U.S.",
+   "time": "2026-12-20T03:38:00-05:00",
+   "time_known": true,
+   "source": "U.S. Senate",
+   "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm"
+  },
+  {
+   "id": "2026-12-20-senate-passes-fisa-702-renewal",
+   "section": "news",
+   "text": "A short-term renewal of the Section 702 foreign surveillance program passed the Senate 73-25 early Sunday, sending the measure to President Trump.",
+   "detail": "The bill (S. 1353, roll call 339, 3:15 a.m. ET) extends Section 702 of the Foreign Intelligence Surveillance Act through June 17, 2027, without adding a warrant requirement for searches that sweep in Americans' communications. Forty-five Republicans and 28 Democrats and independents voted yes, while six Republicans and 19 Democrats and independents opposed it. The extension takes effect only after the director of national intelligence releases a declassified March 17, 2026 FISA Court opinion and the Treasury Department provides Congress an unredacted accounting of the Judgment Fund, both due within 45 days of enactment. The House passed the measure 333-88 on Dec. 16.",
+   "why": "Preserves warrantless foreign intelligence collection authority that spy agencies call essential, while pushing a broader fight over Americans' privacy protections into next year.",
+   "impact": 4,
+   "topic": "security",
+   "region": "U.S.",
+   "time": "2026-12-20T03:15:00-05:00",
+   "time_known": true,
+   "source": "U.S. Senate",
+   "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00339.htm"
+  },
+  {
+   "id": "2026-12-20-senate-passes-protect-college-sports-act",
+   "section": "news",
+   "text": "The Protect College Sports Act passed the Senate 71-27 early Sunday, sending the first federal overhaul of college athlete pay and transfers to President Trump.",
+   "detail": "Senators concurred in the House-amended bill (S. 4668, roll call 333, 1:32 a.m. ET), with five Republicans and 22 Democrats and independents voting no. The law sets national name, image and likeness rules with an annual school spending cap of about $48.8 million, gives athletes five years of eligibility and one penalty-free transfer, preempts state laws and grants the NCAA, conferences and schools a limited antitrust shield. House additions cap coach buyouts at schools with more than $80 million in athletics revenue, limit international athletes to 20% of most rosters starting July 1, 2029, and restrict football conferences above $600 million in revenue from expanding past 22 members.",
+   "why": "Establishes the first federal rules governing college athlete pay, transfers, coaching buyouts and conference realignment across U.S. universities.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "U.S.",
+   "time": "2026-12-20T01:32:00-05:00",
+   "time_known": true,
+   "source": "U.S. Senate",
+   "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00333.htm"
+  },
+  {
+   "id": "2026-12-20-houthi-drone-strikes-jeddah-gas-company",
+   "section": "news",
+   "text": "A Houthi drone struck Khazeen Gas Co in the Saudi Red Sea city of Jeddah, the Saudi-led coalition said Sunday.",
+   "detail": "Coalition spokesman Turki al-Malki said authorities were responding to the strike on the liquefied petroleum gas company, a subsidiary of Saudi Arabia's National Gas and Industrialization Company, and warned that attacks on civilian infrastructure would draw a firm response. No casualties or damage figures were immediately reported, and Yemen's Houthis did not immediately claim responsibility. The strike followed Saturday's Houthi threat to target Jeddah and other Saudi Red Sea ports after coalition action against three vessels accused of smuggling supplies to Ras Isa.",
+   "why": "Marks an escalation against Saudi energy and civilian infrastructure in Jeddah just a day after the Houthis threatened Saudi Red Sea ports.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-20T03:14:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/"
+  },
+  {
+   "id": "2026-12-20-senate-confirms-103-nominees-rejects-mufarrige-morris",
+   "section": "news",
+   "text": "A bloc of 103 Trump nominees, including CFPB pick Brian Johnson, was confirmed by the Senate 50-47 early Sunday, while FTC pick Christopher Mufarrige was rejected.",
+   "detail": "The party-line en bloc vote under S. Res. 979 (roll call 331, 12:46 a.m. ET) confirmed Capital One executive Brian Johnson to a five-year term leading the Consumer Financial Protection Bureau, along with SEC nominees Steven Levine and Kristin N. Johnson, Surgeon General nominee Nicole Saphier, NCTC Director Joseph Weirsky, roughly 25 ambassadors and four D.C. Superior Court judges. Separately, the Senate confirmed 5th Circuit nominee Gregory Todd Butler, district judge Brian S. Meyers, CPSC Chairman Peter Feldman and ODNI General Counsel Gary Lawkowski (all 51-47), while rejecting FTC nominee Christopher Mufarrige (47-51, roll call 334) and Colombia ambassador nominee Nathaniel Morris (44-54, roll call 337) as Republican senators joined Democrats in opposition.",
+   "why": "Fills key regulatory, health and judicial posts—putting Johnson in charge of the CFPB—while handing the White House rare late-session nomination defeats.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "U.S.",
+   "time": "2026-12-20T00:46:00-05:00",
+   "time_known": true,
+   "source": "U.S. Senate",
+   "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00331.htm"
+  },
+  {
+   "id": "2026-12-20-us-intel-links-gru-serbia-munitions-blast",
+   "section": "news",
+   "text": "Russia's GRU military intelligence agency was behind the deadly Dec. 12 blasts at Serbia's Prva Iskra munitions plant, U.S. intelligence agencies assessed.",
+   "detail": "The New York Times reported Saturday, citing U.S. and allied intelligence officials, that the U.S. intelligence community concluded the GRU carried out the explosions at the state-owned explosives factory in Baric, near Belgrade, which killed at least 14 people—with some counts at 16—and damaged hundreds of homes. Serbia's National Security Council decided Saturday to seek international help with the investigation, while Russia's Foreign Ministry dismissed earlier allegations of Russian involvement as speculation.",
+   "why": "Links a major fatal blast at a European defense plant to Russian military intelligence, escalating concerns over Moscow's sabotage operations in Europe.",
+   "impact": 4,
+   "topic": "security",
+   "region": "World",
+   "time": "2026-12-19T15:21:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/us-links-russias-gru-military-intelligence-serbia-plant-blasts-nyt-reports-2026-12-19/"
+  },
+  {
+   "id": "2026-12-19-scotus-dobbs-leak-privilege-memo",
+   "section": "news",
+   "text": "A Supreme Court memo to the Justice Department asserted judicial privilege to limit investigators in the 2022 Dobbs leak probe, The New York Times reported.",
+   "detail": "The court's legal counsel, Ethan V. Torrey, wrote to Assistant U.S. Attorney Carlton Davis on Oct. 23 that clerks and court employees are barred by law from discussing justices' deliberations and internal communications, even after leaving the court. The memo said the Justice Department indicated it would not seek deliberations or the outcome in Dobbs v. Jackson Women's Health Organization, while identifying employee locations and draft-printing practices as potentially relevant. The justices also hired Washington litigator Beth Wilkinson as outside counsel to advise the court on dealing with prosecutors.",
+   "why": "Marks an extraordinary separation-of-powers clash between the Supreme Court and the Justice Department over an active criminal leak investigation.",
+   "impact": 4,
+   "topic": "court",
+   "region": "U.S.",
+   "time": "2026-12-19T14:00:00-05:00",
+   "time_known": false,
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
+  },
+  {
+   "id": "2026-12-20-us-caribbean-strike-alleged-drug-boat-kills-four",
+   "section": "news",
+   "text": "A U.S. military strike on an alleged drug-trafficking boat in the Caribbean killed four people Saturday, U.S. Southern Command said.",
+   "detail": "Southern Command said confirmed intelligence showed the vessel was actively involved in narco-trafficking along established routes. The strike followed a Thursday Caribbean strike that killed three people and a Friday eastern Pacific strike that left three survivors, whom a merchant ship rescued and transferred to the U.S. Coast Guard. According to the Associated Press, the U.S. boat-strike campaign launched in September 2025 has now killed at least 257 people.",
+   "why": "Continues an expanding U.S. lethal maritime interdiction campaign in the Caribbean and eastern Pacific that has drawn scrutiny over evidence and legal authority.",
+   "impact": 3,
+   "topic": "security",
+   "region": "U.S.",
+   "time": "2026-12-19T22:17:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/us-strike-alleged-drug-boat-caribbean-kills-four-2026-12-20/"
+  },
+  {
+   "id": "2026-12-20-tel-aviv-anti-government-protest-turns-violent",
+   "section": "news",
+   "text": "Violent anti-government protests in Tel Aviv injured 43 police officers and led to 45 arrests Saturday night, Israel's largest rally since Gadi Eisenkot took office.",
+   "detail": "Thousands of right-wing demonstrators blocked Tel Aviv's main highway and lit bonfires after former Prime Minister Benjamin Netanyahu addressed the crowd by livestream and vowed to keep protesting until the new government falls. Police used water cannons and stun grenades after demonstrators threw stones, sending 13 officers to hospitals. On Sunday, Prime Minister Eisenkot told his cabinet the government would not surrender to violence ahead of his Tuesday meeting with President Trump in Florida.",
+   "why": "Tests Israel's fragile new government just days after Eisenkot replaced Netanyahu and ahead of his first meeting with President Trump.",
+   "impact": 3,
+   "topic": "globe",
+   "region": "World",
+   "time": "2026-12-19T20:00:00-05:00",
+   "time_known": false,
+   "source": "PBS NewsHour / AP",
+   "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office"
+  },
+  {
+   "id": "2026-12-19-france-arrests-370-christmas-protests",
+   "section": "news",
+   "text": "French police arrested 370 people nationwide as 70,000 officers deployed to contain pre-Christmas cost-of-living protests across major cities.",
+   "detail": "France's interior ministry said 73,000 demonstrators turned out Saturday across the country—down from earlier waves—after authorities stepped up bag checks at major train stations and restricted rallies. Cities ramped up security ahead of the final pre-Christmas shopping weekend after earlier unrest deterred tourists and disrupted retail areas.",
+   "why": "Shows France's heavy security crackdown containing but not ending nationwide cost-of-living unrest ahead of Christmas.",
+   "impact": 3,
+   "topic": "globe",
+   "region": "World",
+   "time": "2026-12-19T13:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 5
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-19-cdc-reinstates-250-employees-settlement",
+   "section": "health",
+   "text": "About 250 CDC employees placed on paid administrative leave after last year's layoff notices are being reinstated under a federal court settlement.",
+   "detail": "The return follows a legal settlement between the Trump administration and a federal workers' labor union over layoff notices issued last year that left the employees in limbo on paid leave.",
+   "why": "Restores roughly 250 public health workers to active duty at the nation's top disease-control agency.",
+   "impact": 3,
+   "topic": "health",
+   "region": "U.S.",
+   "time": "2026-12-18T18:00:00-05:00",
+   "time_known": false,
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/health/health-news/cdc-bring-back-employees-trump-administration-lawsuit-rcna615364"
+  },
+  {
+   "id": "2026-12-18-whitecaps-win-first-mls-cup",
+   "section": "sports",
+   "text": "The Vancouver Whitecaps won their first MLS Cup championship, defeating the New England Revolution 1-0 on a 62nd-minute goal by Mathías Laborda.",
+   "detail": "Playing before a sellout crowd of 54,620 at BC Place in Vancouver on Friday night, the Whitecaps became the second Canadian club to win Major League Soccer's title after Toronto in 2017. New England, one of MLS's 10 original teams, dropped to 0-6 in league championship matches in its first final appearance since 2014.",
+   "why": "Crowns Major League Soccer's 2026 champion, delivering Vancouver's first league title.",
+   "impact": 3,
+   "topic": "sports",
+   "region": "World",
+   "time": "2026-12-18T23:30:00-05:00",
+   "time_known": false,
+   "source": "Associated Press",
+   "url": "https://apnews.com/article/whitecaps-revolution-score-491cc3be9aefd36dde3d1edd59e5308e"
+  },
+  {
+   "id": "2026-12-19-taiwan-investigates-us-chip-blacklist-firms",
+   "section": "tech",
+   "text": "Taiwan's economy ministry said it will investigate and visit local companies added to the new U.S. AI chip export blacklist.",
+   "detail": "The Ministry of Economic Affairs said Saturday it will inspect Taiwanese firms among the 47 entities and individuals the U.S. Commerce Department placed on the Entity List Friday over alleged smuggling of advanced AI chips and servers to China, checking whether they also violated domestic export laws.",
+   "why": "Follows up Friday's U.S. export-control crackdown with domestic enforcement in the world's top semiconductor hub.",
+   "impact": 3,
+   "topic": "trade",
+   "region": "World",
+   "time": "2026-12-19T09:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/"
+  }
+ ],
+ "week": [
+  {
+   "id": "2026-12-17-congress-overrides-epstein-veto",
+   "section": "news",
+   "text": "The Epstein Files Transparency Act II became law after Congress overrode President Trump's veto, 415-5 in the House and 98-1 in the Senate.",
+   "detail": "The House voted 415-5 on Thursday morning (roll call 379) to override Trump's Dec. 16 veto of H.R. 185, with five Republicans voting to sustain. Hours later, the Senate voted 98-1 (roll call 316) to complete the override, with Sen. Tommy Tuberville (R-Ala.) casting the lone vote to sustain and Sen. Chris Murphy not voting. The law lets survivors, state attorneys general and members of Congress sue the Justice Department over withheld or redacted Jeffrey Epstein records.",
+   "why": "A rare congressional veto override enacts the enforcement law over the president's objection, opening federal courts to challenges over withheld Epstein files.",
+   "impact": 5,
+   "topic": "capitol",
+   "region": "US",
+   "time": "2026-12-17T14:01:00-05:00",
+   "time_known": true,
+   "source": "U.S. Senate",
+   "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.htm"
+  },
+  {
+   "id": "2026-12-19-un-security-council-caretaker-pollard",
+   "section": "news",
+   "text": "UN Undersecretary-General Catherine Pollard was put forward by the Security Council as caretaker chief after members deadlocked on picking a new secretary-general.",
+   "detail": "Council diplomats said Friday that members agreed to have Pollard, a Guyanese official with decades at the U.N., temporarily lead the organization after António Guterres' 10-year term ends Dec. 31. It is the first time since 1961 that the Security Council failed to agree on a successor before a secretary-general's term expired.",
+   "why": "Leaves the United Nations under an interim caretaker leader for the first time since 1961 amid Security Council deadlock.",
+   "impact": 4,
+   "topic": "diplomacy",
+   "region": "World",
+   "time": "2026-12-18T21:00:00-05:00",
+   "time_known": false,
+   "source": "Associated Press",
+   "url": "https://apnews.com/article/un-secretary-general-caretaker-guterres-cb05abe0f85a96b4f96c03bd8e9c9361"
+  },
+  {
+   "id": "2026-12-18-us-notifies-congress-israel-arms-sales",
+   "section": "news",
+   "text": "Proposed U.S. arms sales totaling $7.775 billion to four countries, including nearly $7 billion for Israel, were formally notified to Congress by the State Department.",
+   "detail": "A State Department spokesperson said Friday the administration notified Congress of 13 arms sales cases covering Israel, the United Arab Emirates, El Salvador and Georgia, pushing past holds placed by senior Democratic lawmakers. Senate Foreign Relations ranking Democrat Jeanne Shaheen condemned the move to advance $6 billion in offensive weapons—including tens of thousands of heavy bombs—to Israel, calling it premature while urging Israel to uphold the Gaza ceasefire and avoid re-escalation with Iran. The State Department said the sales were fully consulted with Congress and support key security partners and the U.S. defense industrial base.",
+   "why": "Advances nearly $7 billion in heavy munitions and offensive weapons for Israel and three other partners over senior Democratic holds.",
+   "impact": 4,
+   "topic": "diplomacy",
+   "region": "World",
+   "time": "2026-12-18T20:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/government/trump-administration-moved-send-7-billion-arms-israel-ny-times-reports-2026-12-19/"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-21",
+   "when": "Before the open",
+   "text": "Nasdaq-100 annual reconstitution takes effect before Monday's open: Anthropic, General Motors, Hilton, Kimberly-Clark and Medline join, and Alnylam, CoreWeave, DexCom, Microchip Technology and Old Dominion Freight Line leave.",
+   "detail": "Effective before the open Monday, Dec. 21, per Nasdaq's Dec. 11 announcement of the annual reconstitution.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "when": "Before the open; call 9:30 a.m. ET",
+   "text": "Paychex reports fiscal second-quarter results before the market opens Tuesday; conference call 9:30 a.m. ET.",
+   "detail": "Release before the open and call at 9:30 a.m. ET, per Paychex's Dec. 8 announcement.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "when": "10:00 a.m. ET",
+   "text": "December Consumer Confidence Index (Conference Board), 10:00 a.m. ET.",
+   "detail": "Next release Tuesday, Dec. 22, at 10 a.m. ET, per The Conference Board.",
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-20-morning",
+   "date": "2026-12-20",
+   "edition": "morning",
+   "count": 10,
+   "lead": "The annual defense policy bill failed to advance in the Senate early Sunday, threatening a 65-year streak of passage."
+  },
+  {
    "key": "2026-12-19-evening",
    "date": "2026-12-19",
    "edition": "evening",
@@ -1128,5 +1135,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-19T16:30:38-05:00"
+ "updated": "2026-12-20T05:34:36-05:00"
 }

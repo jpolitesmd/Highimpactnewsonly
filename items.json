@@ -1,6 +1,220 @@
 {
-  "updated": "2026-12-19T16:36:00-05:00",
+  "updated": "2026-12-20T05:38:00-05:00",
   "items": [
+    {
+      "id": "2026-12-20-senate-blocks-ndaa-defense-bill",
+      "impact": 4,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "capitol",
+      "text": "The annual defense policy bill failed to advance in the Senate early Sunday, threatening a 65-year streak of passage.",
+      "detail": "Senators voted 56-42 on a procedural motion to take up the Fiscal Year 2027 National Defense Authorization Act (S. 4784), four votes short of the 60 needed (roll call 340, 3:38 a.m. ET). Every voting Republican backed the measure along with five members of the Democratic caucus—Sens. John Fetterman, Angus King, Jack Reed, Jeanne Shaheen and Sheldon Whitehouse—while most Democrats opposed it after Republicans rejected an amendment limiting offensive military operations against Iran. The House also failed to pass its version Wednesday, and the Senate adjourned early Sunday until the 120th Congress convenes Jan. 3, leaving the measure's path uncertain.",
+      "why": "Congress has enacted the annual defense authorization bill every year for 65 years; its failure leaves military pay and defense policy authorities in limbo as the session closes.",
+      "time": "2026-12-20T03:38:00-05:00",
+      "time_known": true,
+      "source": "U.S. Senate",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm",
+      "tags": [
+        "ndaa",
+        "congress",
+        "senate",
+        "defense"
+      ],
+      "added_at": "2026-12-20T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-senate-passes-fisa-702-renewal",
+      "impact": 4,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "security",
+      "text": "A short-term renewal of the Section 702 foreign surveillance program passed the Senate 73-25 early Sunday, sending the measure to President Trump.",
+      "detail": "The bill (S. 1353, roll call 339, 3:15 a.m. ET) extends Section 702 of the Foreign Intelligence Surveillance Act through June 17, 2027, without adding a warrant requirement for searches that sweep in Americans' communications. Forty-five Republicans and 28 Democrats and independents voted yes, while six Republicans and 19 Democrats and independents opposed it. The extension takes effect only after the director of national intelligence releases a declassified March 17, 2026 FISA Court opinion and the Treasury Department provides Congress an unredacted accounting of the Judgment Fund, both due within 45 days of enactment. The House passed the measure 333-88 on Dec. 16.",
+      "why": "Preserves warrantless foreign intelligence collection authority that spy agencies call essential, while pushing a broader fight over Americans' privacy protections into next year.",
+      "time": "2026-12-20T03:15:00-05:00",
+      "time_known": true,
+      "source": "U.S. Senate",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00339.htm",
+      "tags": [
+        "fisa",
+        "surveillance",
+        "senate",
+        "congress"
+      ],
+      "added_at": "2026-12-20T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-senate-passes-protect-college-sports-act",
+      "impact": 4,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "capitol",
+      "text": "The Protect College Sports Act passed the Senate 71-27 early Sunday, sending the first federal overhaul of college athlete pay and transfers to President Trump.",
+      "detail": "Senators concurred in the House-amended bill (S. 4668, roll call 333, 1:32 a.m. ET), with five Republicans and 22 Democrats and independents voting no. The law sets national name, image and likeness rules with an annual school spending cap of about $48.8 million, gives athletes five years of eligibility and one penalty-free transfer, preempts state laws and grants the NCAA, conferences and schools a limited antitrust shield. House additions cap coach buyouts at schools with more than $80 million in athletics revenue, limit international athletes to 20% of most rosters starting July 1, 2029, and restrict football conferences above $600 million in revenue from expanding past 22 members.",
+      "why": "Establishes the first federal rules governing college athlete pay, transfers, coaching buyouts and conference realignment across U.S. universities.",
+      "time": "2026-12-20T01:32:00-05:00",
+      "time_known": true,
+      "source": "U.S. Senate",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00333.htm",
+      "tags": [
+        "congress",
+        "senate",
+        "college-sports",
+        "ncaa"
+      ],
+      "added_at": "2026-12-20T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-us-intel-links-gru-serbia-munitions-blast",
+      "impact": 4,
+      "region": "World",
+      "section": "news",
+      "topic": "security",
+      "thread": "serbia-blast",
+      "text": "Russia's GRU military intelligence agency was behind the deadly Dec. 12 blasts at Serbia's Prva Iskra munitions plant, U.S. intelligence agencies assessed.",
+      "detail": "The New York Times reported Saturday, citing U.S. and allied intelligence officials, that the U.S. intelligence community concluded the GRU carried out the explosions at the state-owned explosives factory in Baric, near Belgrade, which killed at least 14 people—with some counts at 16—and damaged hundreds of homes. Serbia's National Security Council decided Saturday to seek international help with the investigation, while Russia's Foreign Ministry dismissed earlier allegations of Russian involvement as speculation.",
+      "why": "Links a major fatal blast at a European defense plant to Russian military intelligence, escalating concerns over Moscow's sabotage operations in Europe.",
+      "time": "2026-12-19T15:21:00-05:00",
+      "time_known": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us-links-russias-gru-military-intelligence-serbia-plant-blasts-nyt-reports-2026-12-19/",
+      "tags": [
+        "russia",
+        "serbia",
+        "gru",
+        "intelligence",
+        "sabotage"
+      ],
+      "added_at": "2026-12-20T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-senate-confirms-103-nominees-rejects-mufarrige-morris",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "capitol",
+      "text": "A bloc of 103 Trump nominees, including CFPB pick Brian Johnson, was confirmed by the Senate 50-47 early Sunday, while FTC pick Christopher Mufarrige was rejected.",
+      "detail": "The party-line en bloc vote under S. Res. 979 (roll call 331, 12:46 a.m. ET) confirmed Capital One executive Brian Johnson to a five-year term leading the Consumer Financial Protection Bureau, along with SEC nominees Steven Levine and Kristin N. Johnson, Surgeon General nominee Nicole Saphier, NCTC Director Joseph Weirsky, roughly 25 ambassadors and four D.C. Superior Court judges. Separately, the Senate confirmed 5th Circuit nominee Gregory Todd Butler, district judge Brian S. Meyers, CPSC Chairman Peter Feldman and ODNI General Counsel Gary Lawkowski (all 51-47), while rejecting FTC nominee Christopher Mufarrige (47-51, roll call 334) and Colombia ambassador nominee Nathaniel Morris (44-54, roll call 337) as Republican senators joined Democrats in opposition.",
+      "why": "Fills key regulatory, health and judicial posts—putting Johnson in charge of the CFPB—while handing the White House rare late-session nomination defeats.",
+      "time": "2026-12-20T00:46:00-05:00",
+      "time_known": true,
+      "source": "U.S. Senate",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00331.htm",
+      "tags": [
+        "senate",
+        "nominations",
+        "cfpb",
+        "ftc",
+        "congress"
+      ],
+      "added_at": "2026-12-20T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-houthi-drone-strikes-jeddah-gas-company",
+      "impact": 3,
+      "region": "World",
+      "section": "news",
+      "topic": "conflict",
+      "thread": "iran-war",
+      "text": "A Houthi drone struck Khazeen Gas Co in the Saudi Red Sea city of Jeddah, the Saudi-led coalition said Sunday.",
+      "detail": "Coalition spokesman Turki al-Malki said authorities were responding to the strike on the liquefied petroleum gas company, a subsidiary of Saudi Arabia's National Gas and Industrialization Company, and warned that attacks on civilian infrastructure would draw a firm response. No casualties or damage figures were immediately reported, and Yemen's Houthis did not immediately claim responsibility. The strike followed Saturday's Houthi threat to target Jeddah and other Saudi Red Sea ports after coalition action against three vessels accused of smuggling supplies to Ras Isa.",
+      "why": "Marks an escalation against Saudi energy and civilian infrastructure in Jeddah just a day after the Houthis threatened Saudi Red Sea ports.",
+      "time": "2026-12-20T03:14:00-05:00",
+      "time_known": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/",
+      "tags": [
+        "houthis",
+        "saudi-arabia",
+        "jeddah",
+        "middle-east"
+      ],
+      "added_at": "2026-12-20T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-ohio-supreme-court-upholds-minors-gender-care-ban",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "court",
+      "text": "Ohio's ban on gender-transition medical care for minors was upheld 6-1 by the Ohio Supreme Court on Saturday.",
+      "detail": "In Moe v. Wilson, the court reversed a March 2025 appellate ruling that had blocked the SAFE Act, enacted as part of House Bill 68 in 2024 to bar physicians from prescribing puberty blockers or cross-sex hormones or performing transition surgeries for minors. The justices rejected claims under Ohio's Health Care Freedom Amendment and substantive due process, leaving the law in force while sending two remaining legal claims back to the appeals court.",
+      "why": "Keeps Ohio's statewide ban on gender-transition treatments for minors in effect and reinforces similar state restrictions nationwide.",
+      "time": "2026-12-19T12:47:00-05:00",
+      "time_known": false,
+      "source": "Ohio Attorney General",
+      "url": "https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/AG-Wilson-Secures-Landmark-Constitutional-Victory",
+      "tags": [
+        "ohio",
+        "courts",
+        "healthcare",
+        "state-supreme-court"
+      ],
+      "added_at": "2026-12-20T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-us-caribbean-strike-alleged-drug-boat-kills-four",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "security",
+      "text": "A U.S. military strike on an alleged drug-trafficking boat in the Caribbean killed four people Saturday, U.S. Southern Command said.",
+      "detail": "Southern Command said confirmed intelligence showed the vessel was actively involved in narco-trafficking along established routes. The strike followed a Thursday Caribbean strike that killed three people and a Friday eastern Pacific strike that left three survivors, whom a merchant ship rescued and transferred to the U.S. Coast Guard. According to the Associated Press, the U.S. boat-strike campaign launched in September 2025 has now killed at least 257 people.",
+      "why": "Continues an expanding U.S. lethal maritime interdiction campaign in the Caribbean and eastern Pacific that has drawn scrutiny over evidence and legal authority.",
+      "time": "2026-12-19T22:17:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us-strike-alleged-drug-boat-caribbean-kills-four-2026-12-20/",
+      "tags": [
+        "military",
+        "southcom",
+        "caribbean",
+        "narcotics"
+      ],
+      "added_at": "2026-12-20T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-tel-aviv-anti-government-protest-turns-violent",
+      "impact": 3,
+      "region": "World",
+      "section": "news",
+      "topic": "globe",
+      "text": "Violent anti-government protests in Tel Aviv injured 43 police officers and led to 45 arrests Saturday night, Israel's largest rally since Gadi Eisenkot took office.",
+      "detail": "Thousands of right-wing demonstrators blocked Tel Aviv's main highway and lit bonfires after former Prime Minister Benjamin Netanyahu addressed the crowd by livestream and vowed to keep protesting until the new government falls. Police used water cannons and stun grenades after demonstrators threw stones, sending 13 officers to hospitals. On Sunday, Prime Minister Eisenkot told his cabinet the government would not surrender to violence ahead of his Tuesday meeting with President Trump in Florida.",
+      "why": "Tests Israel's fragile new government just days after Eisenkot replaced Netanyahu and ahead of his first meeting with President Trump.",
+      "time": "2026-12-19T20:00:00-05:00",
+      "time_known": false,
+      "source": "PBS NewsHour / AP",
+      "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
+      "tags": [
+        "israel",
+        "protests",
+        "eisenkot",
+        "netanyahu"
+      ],
+      "added_at": "2026-12-20T05:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-australia-home-affairs-cyberattack",
+      "impact": 2,
+      "region": "World",
+      "section": "tech",
+      "topic": "security",
+      "text": "Australia's Department of Home Affairs took some online portals offline Sunday after a cyberattack hit non-core public-facing services.",
+      "detail": "The department said in an alert Sunday that the incident affected a discrete public-facing system rather than core operational systems and had been identified and contained through internal monitoring. Officials did not disclose which portals were affected or who carried out the attack, the latest in a string of cyber incidents targeting Australian organizations.",
+      "why": "Disrupts public-facing systems at Australia's main domestic security and immigration agency amid a broader wave of cyberattacks on Australian institutions.",
+      "time": "2026-12-19T20:39:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/australias-home-affairs-hit-by-cyber-attack-online-services-2026-12-20/",
+      "tags": [
+        "australia",
+        "cyberattack",
+        "security",
+        "tech"
+      ],
+      "added_at": "2026-12-20T05:38:00-05:00"
+    },
     {
       "id": "2026-12-19-scotus-dobbs-leak-privilege-memo",
       "impact": 4,

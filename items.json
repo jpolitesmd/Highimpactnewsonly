@@ -1,6 +1,179 @@
 {
-  "updated": "2026-12-20T05:38:00-05:00",
+  "updated": "2026-12-20T16:38:00-05:00",
   "items": [
+    {
+      "id": "2026-12-20-senate-passes-ai-chip-export-controls",
+      "impact": 4,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "capitol",
+      "text": "A sweeping package of AI chip export controls aimed at China passed the Senate unanimously early Sunday and heads to the House Monday.",
+      "detail": "Senators approved three bills by unanimous consent—the AI Overwatch Act, the MATCH Act and the Chip Security Act—after the collapse of the annual defense bill threatened to stall them. The package expands congressional oversight of advanced chip exports, restricts overseas sales of high-end chipmaking tools and requires security tracking mechanisms on restricted chips to prevent diversion to China, following recent investigations into Nvidia chip smuggling. The House is set to consider the measures Monday.",
+      "why": "The bipartisan package would tighten U.S. export rules on Nvidia and other semiconductor makers and curb China's access to advanced AI hardware.",
+      "time": "2026-12-20T12:02:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "tags": [
+        "congress",
+        "senate",
+        "ai",
+        "chips",
+        "china",
+        "nvidia"
+      ],
+      "thread": "trade-tariffs",
+      "added_at": "2026-12-20T16:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-senate-passes-health-care-extenders-act",
+      "impact": 4,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "congress",
+      "text": "The bipartisan Health Care Extenders and Improvement Act passed the Senate by voice vote early Sunday, sending Medicare and drug-pricing reforms to President Trump.",
+      "detail": "The legislation, which cleared the House 358-6 on Dec. 14, blocks a 2027 Medicare physician pay cut, requires hospitals and insurers to post standard prices, bans pharmacy benefit manager spread pricing in Medicaid and orders Medicare Advantage plans to issue prior authorization decisions within three days. It also increases funding for Community Health Centers, expands the National Health Service Corps and allows Medicare reimbursement for certain flu, strep and RSV testing at community pharmacies.",
+      "why": "The package averts a cut to doctor pay, adds price-transparency rules for hospitals and insurers and curbs pharmacy benefit manager practices nationwide.",
+      "time": "2026-12-20T11:30:00-05:00",
+      "time_known": false,
+      "source": "U.S. Senate Committee on Finance",
+      "url": "https://www.finance.senate.gov/chairmans-news/finance-help-committee-leaders-applaud-senate-passage-of-bipartisan-health-care-reforms/",
+      "tags": [
+        "congress",
+        "senate",
+        "healthcare",
+        "medicare",
+        "pbm"
+      ],
+      "added_at": "2026-12-20T16:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-ukraine-strikes-halt-crimean-bridge-rail",
+      "impact": 3,
+      "region": "World",
+      "section": "news",
+      "topic": "war",
+      "text": "Rail traffic across the Crimean Bridge was completely halted Sunday after overnight Ukrainian drone and missile strikes damaged the crossing, Kyiv said.",
+      "detail": "Ukraine's General Staff said a multi-stage raid scored more than 20 hits on the 19-kilometer Kerch Bridge's railway section, including FP-5 Flamingo missiles striking an arch column joint. The Russian-installed head of Crimea said Ukraine launched more than 200 drones and missiles and confirmed services across the bridge were suspended for structural inspections. The crossing, which links mainland Russia to occupied Crimea, also suffered road and arch damage in November strikes.",
+      "why": "The Kerch Bridge is Russia's primary rail supply link to occupied Crimea and southern Ukraine.",
+      "time": "2026-12-20T09:42:00-05:00",
+      "time_known": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/",
+      "tags": [
+        "ukraine",
+        "russia",
+        "crimea",
+        "war"
+      ],
+      "thread": "russia-ukraine",
+      "added_at": "2026-12-20T16:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-beirut-hezbollah-rally-two-killed",
+      "impact": 3,
+      "region": "World",
+      "section": "news",
+      "topic": "world",
+      "text": "Two people were killed and several wounded in gunfire near central Beirut after tens of thousands of Hezbollah supporters protested government disarmament plans Sunday.",
+      "detail": "Supporters waved Hezbollah flags near Lebanon's government headquarters in the group's largest anti-government demonstration since cabinet decisions to disarm the Shia armed movement and a U.S.-brokered Lebanon-Israel deal. In a broadcast speech, Hezbollah leader Naim Qassem called for expelling U.S. Ambassador Michel Issa and warned of no limits on future rallies, while unidentified gunmen opened fire as crowds dispersed.",
+      "why": "The deadly shooting deepens Lebanon's worst standoff between Hezbollah and the central government in nearly two decades.",
+      "time": "2026-12-20T09:24:00-05:00",
+      "time_known": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-beirut-2026-12-20/",
+      "tags": [
+        "lebanon",
+        "hezbollah",
+        "beirut",
+        "middle-east"
+      ],
+      "added_at": "2026-12-20T16:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-india-pakistan-summon-diplomats-border-shooting",
+      "impact": 3,
+      "region": "World",
+      "section": "news",
+      "topic": "world",
+      "text": "India and Pakistan summoned each other's senior diplomats Sunday to protest a fatal shooting along their shared Punjab border.",
+      "detail": "Islamabad's Foreign Ministry accused India's Border Security Force of unprovoked firing that killed an unarmed Pakistani farmer near Kasur on Thursday. New Delhi's External Affairs Ministry countered that the man was an armed intruder carrying narcotics who had crossed about 180 meters into Indian territory. Relations between the nuclear-armed neighbors have remained tense since a brief military clash last year.",
+      "why": "The reciprocal diplomatic protests underscore fragile border security between India and Pakistan after last year's conflict.",
+      "time": "2026-12-20T05:44:00-05:00",
+      "time_known": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/india/india-summons-pakistan-diplomat-over-border-incident-2026-12-20/",
+      "tags": [
+        "india",
+        "pakistan",
+        "diplomacy",
+        "border"
+      ],
+      "added_at": "2026-12-20T16:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-berkshire-hathaway-raises-delta-stake",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "money",
+      "topic": "markets",
+      "text": "Berkshire Hathaway lifted its stake in Delta Air Lines to 10.6% after buying 3.8 million shares for more than $308 million, SEC filings show.",
+      "detail": "A Form 4 filed with the Securities and Exchange Commission reported purchases from Dec. 16 through Dec. 18 at prices ranging from $79.40 to $81.97 per share. The buying raised Berkshire's holdings to 69,607,000 shares—worth nearly $5.7 billion—and crossed the 10% threshold that triggers two-business-day insider disclosure rules.",
+      "why": "Crossing the 10% ownership mark signals a major conviction bet by Berkshire Hathaway on U.S. airline demand.",
+      "time": "2026-12-20T12:00:00-05:00",
+      "time_known": false,
+      "source": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/Archives/edgar/data/27904/000119312526503585/xslF345X06/ownership.xml",
+      "tags": [
+        "berkshire-hathaway",
+        "delta",
+        "airlines",
+        "sec"
+      ],
+      "added_at": "2026-12-20T16:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-spacex-scrubs-starship-flight-16",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "tech",
+      "topic": "space",
+      "text": "SpaceX scrubbed the 16th test flight of its Starship megarocket Sunday afternoon after a fuel leak in ground equipment halted the Texas countdown.",
+      "detail": "The Super Heavy booster and Starship upper stage were nearly halfway fueled at Starbase, Texas, when leaking launchpad equipment automatically stopped the countdown, according to the Associated Press and Reuters. SpaceX did not immediately announce a new launch window.",
+      "why": "Starship is the centerpiece of SpaceX's deep-space launch plans and NASA's Artemis lunar lander program.",
+      "time": "2026-12-20T15:00:00-05:00",
+      "time_known": false,
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985",
+      "tags": [
+        "spacex",
+        "starship",
+        "space"
+      ],
+      "added_at": "2026-12-20T16:38:00-05:00"
+    },
+    {
+      "id": "2026-12-20-iran-parliament-approves-bovard-oil-minister",
+      "impact": 3,
+      "region": "World",
+      "section": "news",
+      "topic": "world",
+      "text": "Iran's parliament confirmed Hamid Bovard as oil minister Sunday with 246 votes, state media and Reuters reported.",
+      "detail": "Bovard had been serving as acting oil minister following the resignation of his predecessor. His confirmation comes as Tehran manages wartime energy disruptions and negotiations over the Strait of Hormuz. Separately on Sunday, Pakistan's foreign ministry said four Pakistani nationals were killed and two seriously injured in an attack in Iran's southeastern Sistan-Baluchestan province.",
+      "why": "Permanent leadership at Iran's Oil Ministry is central to Tehran's crude exports and wartime energy policy.",
+      "time": "2026-12-20T09:00:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/irans-parliament-approves-hamid-bovard-oil-minister-2026-12-20/",
+      "tags": [
+        "iran",
+        "oil",
+        "energy",
+        "middle-east"
+      ],
+      "thread": "iran-war",
+      "added_at": "2026-12-20T16:38:00-05:00"
+    },
     {
       "id": "2026-12-20-senate-blocks-ndaa-defense-bill",
       "impact": 4,

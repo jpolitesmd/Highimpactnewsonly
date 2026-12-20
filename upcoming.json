@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "events": [
+  {
+   "date": "2026-12-21",
+   "when": "Before the open",
+   "text": "Nasdaq-100 annual reconstitution takes effect before Monday's open: Anthropic, General Motors, Hilton, Kimberly-Clark and Medline join, and Alnylam, CoreWeave, DexCom, Microchip Technology and Old Dominion Freight Line leave.",
+   "detail": "Effective before the open Monday, Dec. 21, per Nasdaq's Dec. 11 announcement of the annual reconstitution.",
+   "tags": [
+    "markets"
+   ]
+  },
   {
    "date": "2026-12-22",
    "when": "Before the open; call 9:30 a.m. ET",

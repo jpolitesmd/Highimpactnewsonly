@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-19T21:35:00-05:00",
   "audits": [
     {
       "run": "2026-09-29T21:41:09-04:00",
@@ -691,6 +691,36 @@
         }
       ],
       "not_missed_notes": "Covered Dec. 16 morning/evening and Dec. 17 morning: SCOTUS gun magazine bans, Carroll, and Alabama map mootness; DOJ debanking report; FTC $1B Google COPPA/Gemini settlement; Israeli fire killing Nepalese UN peacekeepers in Golan; EU-India trade deal; Iraq Basra tanker drone attacks; Nov. retail sales; Trump Epstein Files Act II veto; Major Richard Star Veterans Act; House NDAA failure; House FISA 702 renewal; Senate chip-equipment ban; Sara Duterte conviction."
+    },
+    {
+      "run": "2026-12-19T21:35:00-05:00",
+      "day": "2026-12-17 evening + 2026-12-18 (morning + evening)",
+      "missed": [
+        {
+          "id": "2026-12-17-census-net-migration-loss",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "U.S. Census Bureau reported the first net international migration loss in more than 70 years (since 1954), with 28,344 more people leaving than arriving in the year ended July 1, 2026 vs. +1.3M the prior year, and 17 states plus D.C. losing population (https://www.census.gov/library/stories/2026/12/historic-net-international-migration.html; Reuters https://www.reuters.com/world/us/us-records-first-net-migration-loss-more-than-70-years-census-bureau-says-2026-12-17/). Never run."
+        },
+        {
+          "id": "2026-12-18-nasa-authorization-act-clears-congress",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "Senate passed the NASA Authorization Act of 2026 (H.R. 7273) by unanimous consent late Friday Dec. 18, clearing Congress for Trump's desk; authorizes the first permanent Moon base and extends the ISS to 2032 (https://www.commerce.senate.gov/press/dem/release/nasa-authorization-act-passes-senate-goes-to-presidents-desk/; https://www.democrats.senate.gov/2026/12/18/wrap-up-for-friday-december-18-2026). Never run."
+        },
+        {
+          "id": "2026-12-18-soldier-convicted-polymarket-maduro",
+          "impact": 2,
+          "should_have_caught": "evening",
+          "reason": "Manhattan federal jury convicted U.S. Army Master Sgt. Gannon Ken Van Dyke of wire fraud for using insider military knowledge of the Maduro raid to win over $400,000 on Polymarket — first criminal conviction of its kind (Reuters https://www.reuters.com/legal/government/us-soldier-convicted-trial-over-polymarket-bets-maduros-ouster-2026-12-18/). Never run."
+        }
+      ],
+      "near_misses": [
+        "2026-12-18 Oklahoma became the first state (and a Republican-led one) to sue DOJ over Epstein files disclosure after the veto override (Reuters) - impact 2 follow-up",
+        "2026-12-18 China confirmed its first 3 MERS cases in 11 years in Urumqi, Xinjiang, including 1 death (CNA/regional press; no Western wire yet) - impact 2"
+      ],
+      "checklist_change": "Updated Congress line to check Senate Legislative Business unanimous-consent/voice-vote clearances in addition to roll-call votes; added census.gov/newsroom demographic milestones to Agency press-release pages line (kept at 20 active bullet lines).",
+      "not_missed_notes": "Covered Dec. 18 morning/evening and Dec. 19 morning: Japan defense overhaul, BOJ rate hike, DOJ Navy clearance charges, FDA CagriSema approval, India coal mine toll, U.S. tariff refunds extension, Guantanamo migrant detention block, Commerce BIS 47 AI-chip Entity List additions, UNSC UNIFIL drawdown, Senate Farm Bill passage, Hokkaido earthquake advisory, Mangione 35-year sentence, Iran petroleum sanctions, Israel arms sales notification, Rubio Somali refugees policy, Whitecaps MLS Cup, UC energy grants ruling."
     }
   ]
 }

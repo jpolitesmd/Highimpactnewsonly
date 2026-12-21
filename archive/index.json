@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-21-evening",
+   "date": "2026-12-21",
+   "edition": "evening",
+   "count": 8,
+   "lead": "Sweeping AI chip export controls aimed at China passed the House Monday and head to President Trump's desk."
+  },
+  {
    "key": "2026-12-21-morning",
    "date": "2026-12-21",
    "edition": "morning",
@@ -1149,5 +1156,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-21T05:37:41-05:00"
+ "updated": "2026-12-21T16:37:56-05:00"
 }

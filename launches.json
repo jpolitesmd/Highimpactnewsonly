@@ -1,30 +1,49 @@
 {
-  "updated": "2026-12-19T16:36:00-05:00",
+  "updated": "2026-12-21T04:29:51-05:00",
   "block": {
-    "start": "2026-12-07",
-    "end": "2026-12-20",
-    "refreshed": "2026-12-07"
+    "start": "2026-12-21",
+    "end": "2027-01-03",
+    "refreshed": "2026-12-21"
   },
   "source": "SpaceX launch schedule (spacex.com/launches) and SpaceX mission pages; NASA launch schedule",
   "launches": [
     {
-      "date": "2026-12-20",
-      "sort": "15:45",
-      "time": "3:45–7:45 p.m. window",
-      "rocket": "Falcon 9",
-      "mission": "Starlink 15-21",
-      "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
-      "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sort": "16:00",
       "time": "4:00–5:15 p.m. window",
       "rocket": "Starship",
       "mission": "Starship Flight 16",
       "site": "Pad 2, Starbase, Texas",
       "url": "https://www.spacex.com/launches/starship-flight-16",
-      "note": "Backup: Mon., Dec. 21 and Tue., Dec. 22."
+      "note": "Backup: Tue., Dec. 22."
+    },
+    {
+      "date": "2026-12-23",
+      "sort": "15:02",
+      "time": "3:02–7:02 p.m. window",
+      "rocket": "Falcon 9",
+      "mission": "Starlink 15-21",
+      "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
+      "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+      "date": "2026-12-27",
+      "sort": "20:48",
+      "time": "8:48 p.m.–12:48 a.m. window",
+      "rocket": "Falcon 9",
+      "mission": "USSF-494",
+      "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
+      "url": "https://www.spacex.com/launches/ussf494",
+      "note": "Backup: Mon., Dec. 28 at 8:34 p.m."
+    },
+    {
+      "date": "2026-12-30",
+      "sort": "13:21",
+      "time": "1:21–5:21 p.m. window",
+      "rocket": "Falcon 9",
+      "mission": "Starlink 15-19",
+      "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
+      "url": "https://www.spacex.com/launches/sl-15-19"
     }
   ]
 }

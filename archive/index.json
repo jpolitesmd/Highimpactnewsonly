@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-21-morning",
+   "date": "2026-12-21",
+   "edition": "morning",
+   "count": 10,
+   "lead": "Overhauled federal export rules for commercial spacecraft, satellites and space tourism were published Monday by the State and Commerce departments."
+  },
+  {
    "key": "2026-12-20-evening",
    "date": "2026-12-20",
    "edition": "evening",
@@ -1142,5 +1149,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-20T16:33:31-05:00"
+ "updated": "2026-12-21T05:37:41-05:00"
 }

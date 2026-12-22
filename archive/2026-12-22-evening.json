@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-22",
+ "edition": "evening",
+ "subject": "Tuesday, Dec 22 - Evening edition",
+ "published": "2026-12-22T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-22-starship-flight-16-double-catch",
+   "section": "tech",
+   "text": "SpaceX's Starship upper stage was caught by its Texas launch tower Tuesday, completing the first-ever full recovery of an orbital rocket in one flight.",
+   "detail": "At 2:45 p.m. EST at Starbase, South Texas, Starship Flight 16's Ship 43 upper stage reentered from orbit, relit its engines and settled into the launch tower's mechanical arms. The mission's Super Heavy booster had already been caught by the same tower Monday, about six and a half minutes after liftoff. SpaceX had caught a booster and an upper stage separately on prior flights, including its first upper-stage catch in November, but never both halves of the same orbital mission.",
+   "why": "Recovering both stages of the largest rocket ever built in a single mission marks a major engineering milestone toward full orbital reusability.",
+   "impact": 4,
+   "topic": "rocket",
+   "region": "U.S.",
+   "time": "2026-12-22T14:45:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/"
+  },
+  {
+   "id": "2026-12-22-oil-surges-middle-east-tanker-attacks",
+   "section": "money",
+   "text": "Global oil prices surged more than 3% Tuesday, with Brent settling at $93.90 a barrel, as Middle East tanker attacks threatened Gulf shipping.",
+   "detail": "Front-month ICE Brent crude rose 3.63% to settle at $93.90 a barrel Tuesday afternoon, while U.S. West Texas Intermediate rose about 3.3% to settle at $84.34, widening the Brent-WTI spread to $9.56. The jump followed Tuesday reports of projectile strikes on tankers off the UAE and Iraq, raising supply-disruption fears across Persian Gulf export routes.",
+   "why": "Higher crude prices ripple quickly into gasoline, jet fuel and freight costs for U.S. households and businesses.",
+   "impact": 3,
+   "topic": "energy",
+   "region": "World",
+   "time": "2026-12-22T14:30:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+  },
+  {
+   "id": "2026-12-22-ninth-circuit-dismisses-peltola-suit",
+   "section": "news",
+   "text": "A Trump administration lawsuit seeking to block Democrat Mary Peltola's Alaska Senate win was dismissed Tuesday by a federal appeals court as moot.",
+   "detail": "The 9th U.S. Circuit Court of Appeals granted the Justice Department's request to dismiss its pre-election challenge, which had argued against the presence of a second candidate named Dan Sullivan on the ballot. However, the appeals court refused DOJ's request to vacate the underlying lower-court order against the government. Peltola won an outright majority, giving Democrats a 56-44 Senate majority.",
+   "why": "The dismissal closes the federal legal fight over Alaska's Senate race and leaves the lower-court ruling intact.",
+   "impact": 3,
+   "topic": "court",
+   "region": "U.S.",
+   "time": "2026-12-22T13:36:00-05:00",
+   "time_known": true,
+   "source": "Associated Press",
+   "url": "https://apnews.com/article/alaska-senate-peltola-sullivan-lawsuit-certification-852dbef17a2251a3d5ecc9dc0ee06f36"
+  },
+  {
+   "id": "2026-12-22-white-house-ai-task-force-memo",
+   "section": "news",
+   "text": "A White House AI task force memo laid out existing federal laws the administration says it will enforce against artificial intelligence risks.",
+   "detail": "The 19-page legal memorandum from the White House Super Intelligence Force, compiled by Federal Trade Commission Chairman Andrew Ferguson, acknowledges broad AI risks while arguing excessive new regulation would hinder U.S. military and economic advantages. It instead catalogs current federal statutes the government says agencies can use to address harms from rapidly advancing AI tools.",
+   "why": "The memo signals the administration plans to police AI through existing laws rather than seeking sweeping new regulatory mandates.",
+   "impact": 3,
+   "topic": "agency",
+   "region": "U.S.",
+   "time": "2026-12-22T11:38:00-05:00",
+   "time_known": true,
+   "source": "Associated Press",
+   "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans"
+  },
+  {
+   "id": "2026-12-22-consumer-confidence-drops-december",
+   "section": "money",
+   "text": "The Conference Board Consumer Confidence Index fell 10.2 points to 92.2 in December, erasing most of November's gain.",
+   "detail": "Released at 10:00 a.m. ET, the preliminary survey (conducted Dec. 1–16) dropped from 102.4 in November to just above October's level. The Present Situation Index, tracking views of current business and labor conditions, fell 11.4 points to 119.9, and the Expectations Index for short-term income, business and labor outlooks fell 9.2 points to 73.8.",
+   "why": "The sharp pullback suggests U.S. households grew more cautious about business and job conditions during the holiday season.",
+   "impact": 3,
+   "topic": "economy",
+   "region": "U.S.",
+   "time": "2026-12-22T10:00:00-05:00",
+   "time_known": true,
+   "source": "The Conference Board",
+   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+  },
+  {
+   "id": "2026-12-22-us-finalizes-peptides-compounding-policy",
+   "section": "health",
+   "text": "Federal health regulators finalized a policy Tuesday allowing state-licensed pharmacies to compound certain unapproved peptides without federal enforcement action.",
+   "detail": "The finalized policy cements an interim directive introduced in October by Health Secretary Robert F. Kennedy Jr. covering six peptides, including BPC-157 and TB-500, under specified conditions while regulators weigh formally permitting their use in compounded drugs. Compounded drugs are not FDA-approved for safety, effectiveness or quality before marketing.",
+   "why": "The decision formalizes broader legal access to popular unapproved wellness and recovery peptides sold through compounding pharmacies.",
+   "impact": 3,
+   "topic": "health",
+   "region": "U.S.",
+   "time": "2026-12-22T09:49:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/litigation/us-finalizes-policy-easing-curbs-compounding-unapproved-peptides-2026-12-22/"
+  },
+  {
+   "id": "2026-12-22-bis-entity-list-47-entities-megaspeed",
+   "section": "news",
+   "text": "Forty-seven entities across 12 countries, including a Megaspeed unit in Indonesia, were published Tuesday on the U.S. Entity List export blacklist.",
+   "detail": "The Commerce Department Bureau of Industry and Security final rule (91 FR 84485, effective Dec. 18) adds Pt Megaspeed International Indonesia along with cloud and technology firms in Malaysia, Singapore, China, Brazil, France, Japan, Pakistan, South Korea, Taiwan, Thailand and the UAE, citing national security and foreign policy risks. Licenses face a presumption of denial. Three existing entries in Malaysia and Singapore were also modified.",
+   "why": "The formal Federal Register listing locks in sweeping export restrictions targeting overseas AI-chip diversion networks, including a firm tied to the Megaspeed probe.",
+   "impact": 3,
+   "topic": "trade",
+   "region": "U.S.",
+   "time": "2026-12-22T08:45:00-05:00",
+   "time_known": true,
+   "source": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list"
+  },
+  {
+   "id": "2026-12-22-red-cross-hq-sold-trump-library-foundation",
+   "section": "news",
+   "text": "The historic American Red Cross headquarters in Washington is being sold for $25 million to President Trump's presidential library foundation.",
+   "detail": "Trump confirmed Tuesday that the General Services Administration agreed to sell the landmark building across from the White House for $25 million—less than a quarter of its assessed value, according to CBS News—saying it would expand the White House complex without altering the main structure. The president's son Eric Trump sits on the foundation's board. The GSA said it followed all applicable laws; Democrats vowed to block the deal, calling it self-dealing, and some Republican allies raised concerns.",
+   "why": "Transferring a block-long federal landmark beside the White House to a sitting president's foundation at a steep discount raises major legal and ethics disputes.",
+   "impact": 3,
+   "topic": "whitehouse",
+   "region": "U.S.",
+   "time": "2026-12-22T07:33:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/us/trump-administration-agrees-sell-red-cross-hq-to-trumps-library-foundation-2026-12-22/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 8
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-22",
+   "when": "Before the open; call 9:30 a.m. ET",
+   "text": "Paychex reports fiscal second-quarter results before the market opens Tuesday; conference call 9:30 a.m. ET.",
+   "detail": "Release before the open and call at 9:30 a.m. ET, per Paychex's Dec. 8 announcement.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "when": "10:00 a.m. ET",
+   "text": "December Consumer Confidence Index (Conference Board), 10:00 a.m. ET.",
+   "detail": "Next release Tuesday, Dec. 22, at 10 a.m. ET, per The Conference Board.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "when": "After the close; call 5:00 p.m. ET",
+   "text": "KB Home reports fourth-quarter and fiscal-year results after the market closes Tuesday; conference call 5:00 p.m. ET.",
+   "detail": "Release after the close and call at 2 p.m. Pacific (5 p.m. ET), per KB Home's Dec. 8 announcement.",
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

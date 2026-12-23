@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-23",
+ "edition": "morning",
+ "subject": "Wednesday, Dec 23 - Morning edition",
+ "published": "2026-12-23T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-22-trump-eisenkot-backs-israel-hamas-no-iran-plan",
+   "section": "news",
+   "text": "President Trump said he would back Israeli action against Hamas if it refuses to disarm and has no immediate plan to strike Iran.",
+   "detail": "Trump spoke Tuesday after his first face-to-face meeting with Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Palm Beach, lasting more than an hour. On Hamas, Trump said he would support Israel \"going in and taking care of Hamas\" if it refuses to disarm under his 20-point Gaza plan. He said he believed Israel would return territory to Syria, though Eisenkot ruled out any withdrawal without security arrangements. Trump said the U.S. has no immediate plan for new action against Iran and that Eisenkot's government is likely to lose $3.8 billion in annual U.S. aid to Israel. Oil fell more than 2% early Wednesday after his remarks.",
+   "why": "It is the first U.S.-Israeli summit since Eisenkot replaced Netanyahu, setting the U.S. line on Gaza, Syria, Iran and Israeli aid.",
+   "impact": 3,
+   "topic": "diplomacy",
+   "region": "World",
+   "time": "2026-12-22T19:30:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/"
+  },
+  {
+   "id": "2026-12-23-russia-missile-drone-strikes-ukraine-before-christmas-ceasefire",
+   "section": "news",
+   "text": "Russian missile and drone attacks killed at least 14 people across Ukraine hours before a planned Christmas ceasefire.",
+   "detail": "Nine people died in Zaporizhzhia in overnight and morning strikes, Kyiv police reported two killed and 20 injured in the capital, and three died in the Dnipropetrovsk region, Reuters reported. Ukrainian President Volodymyr Zelenskiy said Russia launched about 30 ballistic missiles overnight plus cruise missiles Wednesday morning. Russia's Defense Ministry said it struck military, energy and port infrastructure. The first of three 48-hour holiday ceasefires is scheduled to start at 4 p.m. ET Wednesday (21:00 GMT), and both sides have pledged to observe it.",
+   "why": "The heavy strikes came hours before a planned holiday truce meant to pause fighting over Christmas.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-23T04:20:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+  },
+  {
+   "id": "2026-12-23-trump-chip-bill-trade-war-warning",
+   "section": "news",
+   "text": "Congress's bipartisan AI chip export bill would \"likely cause a large-scale trade war,\" President Trump warned in an overnight text.",
+   "detail": "In a text sent to The Wall Street Journal after 2 a.m. Wednesday, Trump wrote \"The chip market is crashing!\" and said the measure would hurt U.S. farmers by discouraging Chinese purchases. \"We should only be shielding the Blackwell, and future elite chips. Sell them everything else,\" he wrote, adding he is studying the bill closely without saying whether he would veto it. The Export Controls Modernization Act (S. 6088) passed the Senate by unanimous consent Dec. 20 and the House 331-0 Dec. 21, and Congress.gov lists it as presented to the president Dec. 21.",
+   "why": "Trump's sharpest criticism yet raises the risk of a veto or pocket veto on a bill Congress passed unanimously.",
+   "impact": 3,
+   "topic": "capitol",
+   "region": "U.S.",
+   "time": "2026-12-23T02:00:00-05:00",
+   "time_known": true,
+   "source": "The Wall Street Journal",
+   "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a"
+  },
+  {
+   "id": "2026-12-23-philippine-congress-confirms-sotto-vice-president",
+   "section": "news",
+   "text": "Sen. Vicente Sotto was unanimously confirmed as Philippine vice president Wednesday, replacing Sara Duterte after her impeachment removal.",
+   "detail": "Both the Philippine Senate and House of Representatives voted separately and unanimously to confirm President Ferdinand Marcos Jr.'s nominee, AFP reported. Sotto, 78, is the longest-serving senator in Philippine history and was one of the 15 senators who voted Dec. 17 to convict Duterte, removing her and permanently barring her from public office. He will serve the remainder of her term through June 30, 2028, and AP reports he is set to take the oath Thursday. Two Duterte-allied senators asked the Supreme Court Tuesday to block the vote, which did not halt it.",
+   "why": "It fills the vice presidency after the country's first impeachment removal of a sitting vice president.",
+   "impact": 3,
+   "topic": "globe",
+   "region": "World",
+   "time": "2026-12-23T01:59:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
+  },
+  {
+   "id": "2026-12-22-dhs-somali-refugees-feb-15-deadline",
+   "section": "news",
+   "text": "Homeland Security Secretary Markwayne Mullin gave Somali refugees until Feb. 15, 2027, to leave the U.S. voluntarily or face deportation.",
+   "detail": "Mullin posted on X on Tuesday that Somali nationals with refugee status have until Feb. 15 to self-deport with $3,000 and a free flight home or face immediate removal. Reuters reported the White House said last week the policy covers more than 4,400 Somalis admitted as refugees since 2021 who do not yet have green cards. It follows Secretary of State Marco Rubio's Dec. 18 determination citing \"serious foreign policy consequences.\" Three advocacy groups, including African Communities Together, sued in federal court in Boston on Tuesday to block the directive as unconstitutional.",
+   "why": "It sets a firm deadline to remove thousands of legally admitted refugees, with a federal lawsuit already challenging the order.",
+   "impact": 3,
+   "topic": "agency",
+   "region": "U.S.",
+   "time": "2026-12-22T19:02:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/government/us-homeland-security-gives-somali-refugees-two-months-leave-2026-12-22/"
+  },
+  {
+   "id": "2026-12-22-starship-flight-16-double-catch",
+   "section": "tech",
+   "text": "SpaceX's Starship upper stage was caught by its Texas launch tower Tuesday, completing the first-ever full recovery of an orbital rocket in one flight.",
+   "detail": "At 2:45 p.m. EST at Starbase, South Texas, Starship Flight 16's Ship 43 upper stage reentered from orbit, relit its engines and settled into the launch tower's mechanical arms. The mission's Super Heavy booster had already been caught by the same tower Monday, about six and a half minutes after liftoff. SpaceX had caught a booster and an upper stage separately on prior flights, including its first upper-stage catch in November, but never both halves of the same orbital mission.",
+   "why": "Recovering both stages of the largest rocket ever built in a single mission marks a major engineering milestone toward full orbital reusability.",
+   "impact": 4,
+   "topic": "rocket",
+   "region": "U.S.",
+   "time": "2026-12-22T14:45:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/"
+  },
+  {
+   "id": "2026-12-22-clint-eastwood-dies-96",
+   "section": "news",
+   "text": "Clint Eastwood, the actor and Oscar-winning director of \"Unforgiven\" and \"Million Dollar Baby,\" died Tuesday at 96.",
+   "detail": "Family spokesperson Susie Arons said Eastwood died peacefully of natural causes Tuesday at his ranch in Carmel, California; no time of death was released. Born May 31, 1930, in San Francisco, he rose to fame in Sergio Leone's Westerns and five \"Dirty Harry\" films starting in 1971. He won Oscars for producing and directing \"Unforgiven\" (1992) and \"Million Dollar Baby\" (2004), directed about three dozen films including \"Mystic River,\" \"American Sniper\" and 2024's \"Juror No. 2,\" and served two years as mayor of Carmel starting in 1986.",
+   "why": "One of the defining American actors and directors of the past six decades has died.",
+   "impact": 3,
+   "topic": "culture",
+   "region": "U.S.",
+   "time": "2026-12-22T17:43:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/media-telecom/clint-eastwood-famed-tough-guy-actor-oscar-winning-director-dies-96-2026-12-23/"
+  },
+  {
+   "id": "2026-12-22-oil-surges-middle-east-tanker-attacks",
+   "section": "money",
+   "text": "Global oil prices surged more than 3% Tuesday, with Brent settling at $93.90 a barrel, as Middle East tanker attacks threatened Gulf shipping.",
+   "detail": "Front-month ICE Brent crude rose 3.63% to settle at $93.90 a barrel Tuesday afternoon, while U.S. West Texas Intermediate rose about 3.3% to settle at $84.34, widening the Brent-WTI spread to $9.56. The jump followed Tuesday reports of projectile strikes on tankers off the UAE and Iraq, raising supply-disruption fears across Persian Gulf export routes.",
+   "why": "Higher crude prices ripple quickly into gasoline, jet fuel and freight costs for U.S. households and businesses.",
+   "impact": 3,
+   "topic": "energy",
+   "region": "World",
+   "time": "2026-12-22T14:30:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+  },
+  {
+   "id": "2026-12-22-ninth-circuit-dismisses-peltola-suit",
+   "section": "news",
+   "text": "A Trump administration lawsuit seeking to block Democrat Mary Peltola's Alaska Senate win was dismissed Tuesday by a federal appeals court as moot.",
+   "detail": "The 9th U.S. Circuit Court of Appeals granted the Justice Department's request to dismiss its pre-election challenge, which had argued against the presence of a second candidate named Dan Sullivan on the ballot. However, the appeals court refused DOJ's request to vacate the underlying lower-court order against the government. Peltola won an outright majority, giving Democrats a 56-44 Senate majority.",
+   "why": "The dismissal closes the federal legal fight over Alaska's Senate race and leaves the lower-court ruling intact.",
+   "impact": 3,
+   "topic": "court",
+   "region": "U.S.",
+   "time": "2026-12-22T13:36:00-05:00",
+   "time_known": true,
+   "source": "Associated Press",
+   "url": "https://apnews.com/article/alaska-senate-peltola-sullivan-lawsuit-certification-852dbef17a2251a3d5ecc9dc0ee06f36"
+  },
+  {
+   "id": "2026-12-22-white-house-ai-task-force-memo",
+   "section": "news",
+   "text": "A White House AI task force memo laid out existing federal laws the administration says it will enforce against artificial intelligence risks.",
+   "detail": "The 19-page legal memorandum from the White House Super Intelligence Force, compiled by Federal Trade Commission Chairman Andrew Ferguson, acknowledges broad AI risks while arguing excessive new regulation would hinder U.S. military and economic advantages. It instead catalogs current federal statutes the government says agencies can use to address harms from rapidly advancing AI tools.",
+   "why": "The memo signals the administration plans to police AI through existing laws rather than seeking sweeping new regulatory mandates.",
+   "impact": 3,
+   "topic": "agency",
+   "region": "U.S.",
+   "time": "2026-12-22T11:38:00-05:00",
+   "time_known": true,
+   "source": "Associated Press",
+   "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 5
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-22-us-finalizes-peptides-compounding-policy",
+   "section": "health",
+   "text": "Federal health regulators finalized a policy Tuesday allowing state-licensed pharmacies to compound certain unapproved peptides without federal enforcement action.",
+   "detail": "The finalized policy cements an interim directive introduced in October by Health Secretary Robert F. Kennedy Jr. covering six peptides, including BPC-157 and TB-500, under specified conditions while regulators weigh formally permitting their use in compounded drugs. Compounded drugs are not FDA-approved for safety, effectiveness or quality before marketing.",
+   "why": "The decision formalizes broader legal access to popular unapproved wellness and recovery peptides sold through compounding pharmacies.",
+   "impact": 3,
+   "topic": "health",
+   "region": "U.S.",
+   "time": "2026-12-22T09:49:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/litigation/us-finalizes-policy-easing-curbs-compounding-unapproved-peptides-2026-12-22/"
+  },
+  {
+   "id": "2026-12-22-australia-national-cabinet-cyberattack-criminal-syndicates",
+   "section": "tech",
+   "text": "Australia's cyber agency chief said offshore criminal syndicates, not foreign states, drove a cyberattack wave, and banks were not hacked.",
+   "detail": "Prime Minister Anthony Albanese chaired a virtual emergency National Cabinet meeting Tuesday, Dec. 22. Australian Signals Directorate Director-General Abigail Bradshaw reported 1,089 domestic cyber incident reports from July 1 to Dec. 21, up from 639 a year earlier, saying almost all public incidents were caused by well-resourced offshore cybercriminals seeking profit—not foreign governments. She said banks were not hacked and outages such as one at NAB were short denial-of-service attacks. Albanese said Woolworths stores stayed open and national supply chains had 'stabilised' after eased curfews, added freight and new ACCC coordination powers. Affected organizations include Woolworths, Australia Post, Bunnings and Monash IVF.",
+   "why": "Official attribution calms state-attack and banking fears while confirming a major surge in disruptive cybercrime.",
+   "impact": 3,
+   "topic": "security",
+   "region": "World",
+   "time": "2026-12-21T22:52:00-05:00",
+   "time_known": false,
+   "source": "Prime Minister of Australia",
+   "url": "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026"
+  }
+ ],
+ "week": [
+  {
+   "id": "2026-12-21-house-passes-ai-chip-export-controls",
+   "section": "news",
+   "text": "Sweeping AI chip export controls aimed at China passed the House Monday and head to President Trump's desk.",
+   "detail": "The House approved S. 6088 under suspension of the rules at 4:34 p.m. ET (Roll Call 382), clearing the two-thirds threshold after the Senate passed the measure unanimously early Sunday. The bill expands congressional authority over advanced integrated-circuit exports, requires companies to track restricted chips to curb smuggling, and tightens curbs on remote cloud access to controlled semiconductors.",
+   "why": "Final congressional approval puts binding new licensing and tracking rules for advanced U.S. AI chips one signature away from taking effect.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "U.S.",
+   "time": "2026-12-21T16:34:00-05:00",
+   "time_known": true,
+   "source": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+  },
+  {
+   "id": "2026-12-21-treasury-irs-refundable-credit-refund-eligibility",
+   "section": "news",
+   "text": "Treasury and the IRS finalized rules barring immigrants without qualifying status from refunds of four tax credits, including the child tax and earned income credits.",
+   "detail": "The final regulations, released Dec. 21 at 4:30 p.m. ET, treat the refunded portion of four individual income tax credits as a federal public benefit under the 1996 welfare law (PRWORA): the adoption tax credit, child tax credit, American opportunity tax credit and earned income tax credit. Taxpayers seeking the refunded portion must be a U.S. citizen, U.S. national or qualified alien (such as a green-card holder, asylee or refugee) on the filing date and declare eligibility under penalty of perjury; on a joint return, only one spouse must qualify. Non-qualifying filers can still claim the nonrefundable portion that offsets tax owed. The rules rely on a Justice Department Office of Legal Counsel analysis, apply starting in tax year 2026, are filed for Federal Register public inspection (2026-26208) for publication Dec. 23, and take effect 60 days after publication.",
+   "why": "The final rules tie cash refunds from four widely claimed tax credits to immigration status beginning with 2026 returns.",
+   "impact": 4,
+   "topic": "money",
+   "region": "U.S.",
+   "time": "2026-12-21T16:30:00-05:00",
+   "time_known": true,
+   "source": "U.S. Department of the Treasury",
+   "url": "https://home.treasury.gov/news/press-releases/sb0720"
+  },
+  {
+   "id": "2026-12-21-spacex-shares-hit-trump-accounts",
+   "section": "money",
+   "text": "SpaceX shares were automatically deposited into active children's Trump Accounts Monday, ahead of schedule.",
+   "detail": "Active account holders received one share directly from SpaceX and a matching share from CEO Elon Musk under a pledge announced in November, while Chief Operating Officer Gwynne Shotwell and her husband separately donated more than 2 million shares, CNBC reported. Temporary Treasury rules issued in September allow the tax-advantaged kids' accounts to hold stock donations, which must be held for five years or until Dec. 31 of the year the child turns 18, whichever comes first.",
+   "why": "The transfer marks the first large-scale corporate stock distribution into the new federal investment accounts for children.",
+   "impact": 4,
+   "topic": "money",
+   "region": "U.S.",
+   "time": "2026-12-21T11:34:00-05:00",
+   "time_known": true,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-23",
+   "when": "8:30 a.m. ET",
+   "text": "Third-quarter GDP (third estimate) and November personal income and outlays, including the PCE inflation gauge, 8:30 a.m. ET.",
+   "detail": "Release dates per the BEA news release schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "when": "8:30 a.m. ET",
+   "text": "November durable goods orders (Census advance report), 8:30 a.m. ET.",
+   "detail": "Release date per the Census Bureau economic indicator calendar.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "when": "10:00 a.m. ET",
+   "text": "November new-home sales (Census New Residential Sales), 10:00 a.m. ET.",
+   "detail": "Release date per the Census Bureau economic indicator calendar.",
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

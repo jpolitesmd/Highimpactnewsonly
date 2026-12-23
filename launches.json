@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:40:00-05:00",
+  "updated": "2026-12-23T05:38:00-05:00",
   "block": {
     "start": "2026-12-21",
     "end": "2027-01-03",
@@ -10,7 +10,7 @@
     {
       "date": "2026-12-23",
       "sort": "15:02",
-      "time": "3:02–7:02 p.m. window",
+      "time": "3:02 p.m. ET target (4-hour window previously listed)",
       "rocket": "Falcon 9",
       "mission": "Starlink 15-21",
       "site": "SLC-4E, Vandenberg Space Force Base, Calif.",

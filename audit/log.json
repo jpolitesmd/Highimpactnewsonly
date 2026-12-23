@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:35:00-05:00",
+  "updated": "2026-12-22T21:35:00-05:00",
   "audits": [
     {
       "run": "2026-09-29T21:41:09-04:00",
@@ -721,6 +721,46 @@
       ],
       "checklist_change": "Updated Congress line to check Senate Legislative Business unanimous-consent/voice-vote clearances in addition to roll-call votes; added census.gov/newsroom demographic milestones to Agency press-release pages line (kept at 20 active bullet lines).",
       "not_missed_notes": "Covered Dec. 18 morning/evening and Dec. 19 morning: Japan defense overhaul, BOJ rate hike, DOJ Navy clearance charges, FDA CagriSema approval, India coal mine toll, U.S. tariff refunds extension, Guantanamo migrant detention block, Commerce BIS 47 AI-chip Entity List additions, UNSC UNIFIL drawdown, Senate Farm Bill passage, Hokkaido earthquake advisory, Mangione 35-year sentence, Iran petroleum sanctions, Israel arms sales notification, Rubio Somali refugees policy, Whitecaps MLS Cup, UC energy grants ruling."
+    },
+    {
+      "run": "2026-12-22T21:35:00-05:00",
+      "day": "2026-12-21 (morning + evening) + 2026-12-22 check",
+      "missed": [
+        {
+          "id": "2026-12-21-trump-anthracite-coal-tariff-proclamation",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "President Trump signed a Section 232 proclamation imposing a 100% ad valorem tariff on U.S. anthracite coal imports (15% for EU, Japan, South Korea, Taiwan, Switzerland, Liechtenstein; 10% for UK), effective Jan. 11, 2027 (https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/; Reuters https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/). Never run."
+        },
+        {
+          "id": "2026-12-21-spain-pp-vox-parliament-leadership-deal",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "Spain's People's Party (PP) and far-right Vox reached an agreement giving PP lawmakers the speakership of the lower house and presidency of the Senate — follow-up to the Nov. 29 Spain election thread (Reuters https://www.reuters.com/world/spains-pp-lead-both-houses-parliament-after-agreement-with-far-right-vox-2026-12-21/). Never run."
+        },
+        {
+          "id": "2026-12-21-hhs-ccdf-proposed-rule-stay-at-home-parents",
+          "impact": 2,
+          "should_have_caught": "evening",
+          "reason": "HHS/ACF announced a proposed rule (FR 2026-26074, published Dec. 22) creating a 'parent-based child care' category allowing states to direct federal CCDF child-care subsidies to married stay-at-home parents whose spouse works 35+ hours/week and tightening citizenship/immigration verification (https://www.hhs.gov/press-room/hhs-announces-proposed-reforms-empower-parents-strengthen-program-integrity-reduce-burden-child-care-development-fund.html). Never run."
+        },
+        {
+          "id": "2026-12-21-klobuchar-names-morrison-senate-seat",
+          "impact": 2,
+          "should_have_caught": "evening",
+          "reason": "Minnesota Gov.-elect Amy Klobuchar named U.S. Rep. Kelly Morrison (D) to fill her U.S. Senate seat (Reuters https://www.reuters.com/legal/government/us-representative-morrison-named-fill-senate-seat-vacated-by-klobuchar-2026-12-21/). Never run."
+        }
+      ],
+      "near_misses": [
+        "2026-12-21 Rep. Lauren Boebert (R-CO) resigned immediately from Congress, cutting her term short by two weeks after losing re-election (The Guardian)",
+        "2026-12-21 New York state officials sued Trump over his August executive order renaming Lake Ontario to 'Lake America' (ABC News)",
+        "2026-12-19/21 Former U.S. ambassador Victor Manuel Rocha (convicted Cuban agent) agreed to be stripped of U.S. citizenship (AP)",
+        "2026-12-21 State Dept revoked visas of nine Caribbean/Central American individuals over alleged CCP influence",
+        "2026-12-21 Federal jury awarded >$24M to students in class-action suit against USC over inflated U.S. News rankings (NYT)",
+        "2026-12-21 Pakistan claimed investigation linked India and Afghanistan to a mining camp attack killing eight hostages; India dismissed the allegation (AP)"
+      ],
+      "checklist_change": "Updated Final rules/executive actions line to explicitly check whitehouse.gov/presidential-actions/ and whitehouse.gov/fact-sheets/ (Dec. 21 Section 232 anthracite coal tariff miss); added hhs.gov/press-room to Agency press-release pages line (Dec. 21 CCDF NPRM miss); logged Dec. 21 Spain PP-Vox parliamentary leadership deal under Overnight foreign election results line (kept at 20 active bullet lines).",
+      "not_missed_notes": "Strong overall Dec. 20–22 coverage (46 items Dec. 21, 19 Dec. 22): House passed S. 6088 AI chip export controls, DEATH BETS Act, SpaceX shares in Trump Accounts, Interior reorganizations, Treasury/IRS FR 2026-26208 tax-credit final rules, Title X ruling, HUD homelessness grant appeal ruling, Iraq drone strike & Iran Kuwait Patriot claim, Starship Flight 16 catch, Jazan port & Strait of Hormuz tanker strikes, BIS 47 Entity List additions, Red Cross HQ sale, Alaska Senate suit dismissed, Consumer Confidence drop, Kansas/USPS cyberattacks, Sudan mine collapse, Peru mudslide, Gendron verdict, DeSantis suspending Worrell, UNSC caretaker Pollard (ran Dec. 19), Saudi $12B satellite sale, FDA Zenddmya, Anthropic Claude 5.6, OpenAI Voyager/experiment shutdown."
     }
   ]
 }

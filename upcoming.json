@@ -1,33 +1,6 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "events": [
-  {
-   "date": "2026-12-22",
-   "when": "Before the open; call 9:30 a.m. ET",
-   "text": "Paychex reports fiscal second-quarter results before the market opens Tuesday; conference call 9:30 a.m. ET.",
-   "detail": "Release before the open and call at 9:30 a.m. ET, per Paychex's Dec. 8 announcement.",
-   "tags": [
-    "markets"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "when": "10:00 a.m. ET",
-   "text": "December Consumer Confidence Index (Conference Board), 10:00 a.m. ET.",
-   "detail": "Next release Tuesday, Dec. 22, at 10 a.m. ET, per The Conference Board.",
-   "tags": [
-    "markets"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "when": "After the close; call 5:00 p.m. ET",
-   "text": "KB Home reports fourth-quarter and fiscal-year results after the market closes Tuesday; conference call 5:00 p.m. ET.",
-   "detail": "Release after the close and call at 2 p.m. Pacific (5 p.m. ET), per KB Home's Dec. 8 announcement.",
-   "tags": [
-    "markets"
-   ]
-  },
   {
    "date": "2026-12-23",
    "when": "8:30 a.m. ET",
@@ -98,6 +71,26 @@
    "when": "Closed",
    "text": "U.S. stock and bond markets closed for New Year's Day.",
    "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's holiday schedule for New Year's Day 2026/2027.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "when": "10:00 a.m. ET",
+   "text": "November Job Openings and Labor Turnover Survey (JOLTS), 10:00 a.m. ET.",
+   "detail": "Date and time per the BLS January 2027 release schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "when": "10:00 a.m. ET",
+   "text": "December ISM Manufacturing PMI, 10:00 a.m. ET.",
+   "detail": "Date per ISM's 2027 release calendar, which lists Tuesday, Jan. 5, adjusted for the New Year's holiday schedule; reports are issued at 10:00 a.m. ET.",
+   "buzz": true,
    "tags": [
     "markets"
    ]

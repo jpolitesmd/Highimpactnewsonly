@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-23",
+ "edition": "evening",
+ "subject": "Wednesday, Dec 23 - Evening edition",
+ "published": "2026-12-23T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-23-us-china-extend-busan-trade-truce-july-2027",
+   "section": "money",
+   "text": "The U.S. and China extended their Busan trade truce by six months through July 10, 2027, avoiding a Jan. 10 expiration.",
+   "detail": "Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced the extension in a joint statement near the close of U.S. trading Wednesday. The Busan Agreement, reached in South Korea in October 2025 to ease tariff escalations, had been set to expire Jan. 10. Bessent said the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,\" though U.S. officials have raised concerns about Chinese rare earth shipments under the pact. The move came as President Trump weighs a bipartisan AI chip export-control bill that China has threatened to retaliate against.",
+   "why": "It keeps tariffs and trade restrictions between the world's two largest economies paused into mid-2027.",
+   "impact": 4,
+   "topic": "trade",
+   "region": "U.S.",
+   "time": "2026-12-23T16:05:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+  },
+  {
+   "id": "2026-12-23-november-pce-inflation-3-8",
+   "section": "money",
+   "text": "The PCE price index rose 3.8% in November from a year earlier, with core inflation up 3.4%, the Commerce Department reported.",
+   "detail": "The Bureau of Economic Analysis release at 8:30 a.m. ET showed the Federal Reserve's preferred inflation gauge rose 0.1% for the month in November and 3.8% year over year, while core PCE excluding food and energy rose 0.2% on the month and 3.4% from a year earlier. In October, headline and core PCE each rose 0.3%. Personal income increased $94.3 billion (0.3%), consumer spending rose $89.2 billion (0.4%), real spending climbed 0.3%, and the personal saving rate stood at 4.2%. The yearly reading came in slightly above economists' expectations, with the 10-year Treasury yield holding around 5.02%.",
+   "why": "It is the Federal Reserve's preferred inflation gauge and remains well above its 2% target.",
+   "impact": 4,
+   "topic": "money",
+   "region": "U.S.",
+   "time": "2026-12-23T08:30:00-05:00",
+   "time_known": true,
+   "source": "U.S. Bureau of Economic Analysis",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+  },
+  {
+   "id": "2026-12-23-russia-ukraine-christmas-ceasefire-begins",
+   "section": "news",
+   "text": "A 48-hour Russia-Ukraine Christmas ceasefire took effect Wednesday after Russian missile and drone strikes killed at least 20 people.",
+   "detail": "The first of three U.S.-brokered 48-hour holiday truces began at 4 p.m. ET (2100 GMT / 11 p.m. Kyiv time). Russia's Defense Ministry said the ceasefire was in effect, while Reuters reported no immediate confirmation from Kyiv; earlier, the BBC reported both defense ministries said they would uphold it. Hours before the truce began, Russia launched more than 80 missiles and 200 drones across Ukraine, killing at least 20 people per Reuters (AP put the toll at 17 and the BBC at least 16), including nine in Zaporizhzhia, six in Kyiv and three in Dnipropetrovsk region. A Russian drone also damaged the International Committee of the Red Cross offices in Kyiv, lightly injuring one person. Subsequent truces are planned for New Year's and Orthodox Christmas.",
+   "why": "It tests whether both sides will honor a temporary holiday halt in fighting after a deadly pre-truce barrage.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-23T16:00:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+  },
+  {
+   "id": "2026-12-23-tesla-delivers-first-cybercab-private-customer",
+   "section": "tech",
+   "text": "Tesla delivered its first steering-wheel-free Cybercab robotaxi to a private buyer in Austin while a federal safety probe remains open.",
+   "detail": "Tesla chief executive Elon Musk said Wednesday the first Cybercab — priced at $29,990 plus $299 a month — went to a private customer in Austin, Texas, completing the delivery autonomously without a steering wheel or pedals. The vehicle can currently operate only in approved robotaxi zones, including Austin, Dallas and Miami. The National Highway Traffic Safety Administration has an open investigation into whether the vehicle complies with federal safety standards.",
+   "why": "It marks the first private delivery of a production vehicle built without traditional driving controls under active federal scrutiny.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "U.S.",
+   "time": "2026-12-23T14:27:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/"
+  },
+  {
+   "id": "2026-12-23-basra-three-oil-tankers-drone-attacks",
+   "section": "news",
+   "text": "Three oil tankers were struck by drones in Iraqi waters near Basra port Wednesday, escalating attacks on Gulf shipping.",
+   "detail": "Iraq's Security Media Cell said drones hit the Floria around 5:45 a.m. ET, the MT Wildebeest around 7:00 a.m. ET and the Stella southwest of the Basra oil port around 8:50 a.m. ET. Iraqi officials reported material damage with no casualties, though security and port sources said the third tanker caught fire. U.K. Maritime Trade Operations Warning 266-26 confirmed a tanker south of Basra was struck by an unknown projectile at 5:48 a.m. ET with minor damage and a safe crew. An investigative panel ordered by Prime Minister Ali al-Zaidi said the attacks were not launched from Iraqi territory, and no attacker has been named. The strikes follow Monday's killing of IRGC members in Iraq and at least four tankers hit off Iraq and the UAE on Tuesday.",
+   "why": "Repeated attacks near Iraq's main oil export hub widen risks to global energy shipments in the Iran war.",
+   "impact": 3,
+   "topic": "ship",
+   "region": "World",
+   "time": "2026-12-23T13:49:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/energy/two-oil-tankers-attacked-off-iraqs-basra-port-2026-12-23/"
+  },
+  {
+   "id": "2026-12-23-judge-blocks-somali-refugee-deportation-plan",
+   "section": "news",
+   "text": "A federal judge in Boston temporarily blocked the Trump administration's plan to deport thousands of Somali refugees through Jan. 8.",
+   "detail": "U.S. District Judge Myong Joun in Massachusetts issued an administrative stay pausing enforcement through Jan. 8, 2027, to allow time for briefing. The order bars the State Department from implementing or enforcing Secretary of State Marco Rubio's Dec. 18 determination enabling DHS to begin removal proceedings against Somali refugees who lack green cards. Earlier coverage put the affected population at more than 4,400 people, and DHS had set a Feb. 15 voluntary-departure deadline. Refugee advocacy groups, including African Communities Together, filed the lawsuit Tuesday.",
+   "why": "It halts, for now, a federal bid to remove thousands of legally admitted refugees.",
+   "impact": 3,
+   "topic": "court",
+   "region": "U.S.",
+   "time": "2026-12-23T12:37:00-05:00",
+   "time_known": false,
+   "source": "Associated Press",
+   "url": "https://apnews.com/article/somali-refugee-deportation-trump-lawsuit-b6982120b90b63ef9fd8cea44a8d3706"
+  },
+  {
+   "id": "2026-12-23-spain-pp-vox-control-parliament",
+   "section": "news",
+   "text": "Spain's conservative People's Party and far-right Vox took control of both houses of parliament in Wednesday's opening sessions.",
+   "detail": "In the Congress of Deputies, Cayetana Álvarez de Toledo of the People's Party (PP) was elected speaker with 186 votes to 157 for Socialist incumbent Francina Armengol, with seven blank ballots. Together, PP and Vox hold five of nine seats on the lower house's governing board, their first majority control of it in seven and a half years. In the Senate, PP's Pedro Rollán was re-elected president with 156 votes and 108 blank ballots. King Felipe VI is scheduled to consult party leaders Dec. 28–29 ahead of coalition negotiations, with PP aiming to hold Alberto Núñez Feijóo's investiture vote in mid-January.",
+   "why": "It hands Spain's right-wing parties control over the legislative agenda and budgets while coalition talks continue.",
+   "impact": 3,
+   "topic": "ballot",
+   "region": "World",
+   "time": "2026-12-23T10:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/spains-right-takes-charge-both-houses-new-parliament-2026-12-23/"
+  },
+  {
+   "id": "2026-12-23-november-new-home-sales-drop",
+   "section": "money",
+   "text": "U.S. new single-family home sales dropped 11.1% in November to a 562,000 annual rate, the lowest pace since September 2022.",
+   "detail": "Joint estimates released at 10:00 a.m. ET by the Census Bureau and Department of Housing and Urban Development put November sales down 11.1% (±11.5%) from October's 632,000 rate and down 25.8% (±9.5%) from November 2025's 757,000. Economists had expected a monthly gain. There were 471,000 new homes on the market, representing a 10.1 months' supply, with a median sales price of $411,800.",
+   "why": "It signals sharply weaker U.S. housing demand and rising unsold inventory amid elevated borrowing costs.",
+   "impact": 3,
+   "topic": "housing",
+   "region": "U.S.",
+   "time": "2026-12-23T10:00:00-05:00",
+   "time_known": true,
+   "source": "U.S. Census Bureau / HUD",
+   "url": "https://www.census.gov/construction/nrs/current/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 8
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-23-fda-priority-review-compass-comp360",
+   "section": "health",
+   "text": "The FDA accepted Compass Pathways' psilocybin depression therapy COMP360 for priority review, setting a decision date of July 4, 2027.",
+   "detail": "Compass Pathways announced Wednesday the FDA accepted its New Drug Application for synthetic psilocybin therapy COMP360 for treatment-resistant depression and found no review issues, with no advisory committee meeting currently planned. The filing covers more than 1,000 participants across two Phase 3 trials and a Phase 2b study. The drug previously received a National Priority Voucher, and Compass said the agency indicated it plans to act early. If approved, it would be the first classic psychedelic cleared for treatment-resistant depression in the U.S., though commercial launch would also depend on DEA rescheduling.",
+   "why": "It moves a synthetic psychedelic closer to potential U.S. approval for treatment-resistant depression.",
+   "impact": 3,
+   "topic": "health",
+   "region": "U.S.",
+   "time": "2026-12-23T07:46:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/litigation/us-fda-grants-priority-review-compass-psychedelic-depression-drug-2026-12-23/"
+  }
+ ],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-23",
+   "when": "8:30 a.m. ET",
+   "text": "Third-quarter GDP (third estimate) and November personal income and outlays, including the PCE inflation gauge, 8:30 a.m. ET.",
+   "detail": "Release dates per the BEA news release schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "when": "8:30 a.m. ET",
+   "text": "November durable goods orders (Census advance report), 8:30 a.m. ET.",
+   "detail": "Release date per the Census Bureau economic indicator calendar.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "when": "10:00 a.m. ET",
+   "text": "November new-home sales (Census New Residential Sales), 10:00 a.m. ET.",
+   "detail": "Release date per the Census Bureau economic indicator calendar.",
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

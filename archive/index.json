@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-23-evening",
+   "date": "2026-12-23",
+   "edition": "evening",
+   "count": 8,
+   "lead": "The U.S. and China extended their Busan trade truce by six months through July 10, 2027, avoiding a Jan. 10 expiration."
+  },
+  {
    "key": "2026-12-23-morning",
    "date": "2026-12-23",
    "edition": "morning",
@@ -1177,5 +1184,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-23T05:40:24-05:00"
+ "updated": "2026-12-23T16:42:23-05:00"
 }

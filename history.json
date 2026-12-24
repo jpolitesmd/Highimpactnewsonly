@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "events": [
     {
       "date": "2026-01-03",
@@ -400,6 +400,13 @@
       "topic": "rocket",
       "text": "SpaceX completed the first full recovery of an orbital rocket in a single mission during Starship Flight 16, catching the Super Heavy booster on Dec. 21 and the Ship 43 upper stage on Dec. 22 with its Texas launch tower.",
       "url": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/"
+    },
+    {
+      "date": "2026-12-23",
+      "impact": 4,
+      "topic": "capitol",
+      "text": "President Trump signed H.R. 11270, the first comprehensive five-year Farm Bill since 2018, extending SNAP, crop insurance, farm payments and conservation programs through fiscal 2031 and codifying year-round E15 ethanol sales.",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/"
     }
   ]
 }

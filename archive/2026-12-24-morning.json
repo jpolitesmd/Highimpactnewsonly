@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-24",
+ "edition": "morning",
+ "subject": "Thursday, Dec 24 - Morning edition",
+ "published": "2026-12-24T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-23-trump-signs-five-year-farm-bill",
+   "section": "news",
+   "text": "The five-year Farm Bill became law Wednesday when President Trump signed H.R. 11270, extending SNAP and farm programs through fiscal 2031.",
+   "detail": "The Farm, Food, and National Security Act of 2026 is the first comprehensive five-year farm bill since 2018. It extends nutrition assistance, farm payments, crop insurance, conservation, credit, trade, research and international food aid through fiscal 2031, allocates 1.5 million additional base acres, codifies year-round E15 ethanol sales, requires USDA to share foreign farmland transaction data with CFIUS, authorizes interstate online sales of state-inspected meat, and codifies the USDA Office of Seafood and mandatory fertilizer price reporting.",
+   "why": "Locks in federal food-assistance and agricultural policy affecting millions of households and U.S. producers through 2031.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "U.S.",
+   "time": "2026-12-23T17:37:59-05:00",
+   "time_known": true,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/"
+  },
+  {
+   "id": "2026-12-24-tanker-struck-off-shinas-oman",
+   "section": "news",
+   "text": "An oil tanker at anchor near Shinas, Oman, was struck by an unknown projectile Thursday, the UK maritime agency reported.",
+   "detail": "The United Kingdom Maritime Trade Operations agency said all crew members were safe and accounted for and that there were no reports of environmental impact after the strike near the Omani coastal town close to the UAE border. The report followed three tanker drone attacks off Basra, Iraq, on Wednesday.",
+   "why": "Marks another confirmed strike on commercial shipping near the Strait of Hormuz corridor.",
+   "impact": 3,
+   "topic": "ship",
+   "region": "World",
+   "time": "2026-12-24T03:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/ar/world/BQPQTULTZBIL3KIPGZCV4G3S5I-2026-12-24/"
+  },
+  {
+   "id": "2026-12-24-japan-democratic-reform-party-dissolves",
+   "section": "news",
+   "text": "Japan's Democratic Reform Party announced it will dissolve by year-end after 14 of its 18 lawmakers submitted resignations.",
+   "detail": "Party leader Junya Ogawa said Thursday the mass departures dropped the group below Japan's five-seat legal party threshold just three months after its September founding. Eight departing Lower House lawmakers plan to rejoin the Constitutional Democratic Party and one is expected to join former lawmaker Ichiro Ozawa's new Liberal Party, further fragmenting opposition to Prime Minister Sanae Takaichi's government.",
+   "why": "Reshapes Japan's opposition lineup in parliament just days after the cabinet advanced a record FY 2027 budget.",
+   "impact": 3,
+   "topic": "globe",
+   "region": "World",
+   "time": "2026-12-24T03:06:00-05:00",
+   "time_known": true,
+   "source": "Asahi Shimbun",
+   "url": "https://www.asahi.com/articles/ASVDS2VCTVDSUTFK00NM.html"
+  },
+  {
+   "id": "2026-12-24-saudi-intercepts-houthi-missile",
+   "section": "news",
+   "text": "The Saudi-led coalition intercepted a Houthi ballistic missile aimed at eastern Saudi Arabia Thursday as the group claimed energy-site attacks.",
+   "detail": "The coalition said falling debris from the interception caused no injuries. Houthi forces said they targeted the Shedgum gas plant in Saudi Arabia's Eastern Province, as well as a power station and refinery in Riyadh and a distillation tower at the Yanbu refinery on the Red Sea; Saudi authorities and Aramco did not immediately comment on those claims. Separately, Saudi forces reported downing drones amid ongoing strikes across Yemen.",
+   "why": "Extends direct attacks on major Saudi energy hubs as regional Gulf conflict escalates.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-24T03:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-2026-12-24/"
+  },
+  {
+   "id": "2026-12-24-china-shanxi-chemical-plant-blast",
+   "section": "news",
+   "text": "A chemical plant explosion in China's Shanxi Province left five workers missing and prompted evacuations of more than 1,000 villagers.",
+   "detail": "The blast struck late Wednesday in Xinjiang County's economic and technological development zone near Yuncheng, home to firms producing crude benzene, methanol, sulfur black and sodium thiosulfate. State media initially reported at least two deaths; on Thursday morning, the county emergency management bureau listed five workers missing and one lightly injured, with 10 of 15 on-duty workers rescued. Authorities evacuated residents from three villages over the risk of secondary explosions as the cause remained under investigation.",
+   "why": "Highlights industrial safety risks and large-scale evacuations after a major chemical-zone blast in northern China.",
+   "impact": 3,
+   "topic": "disaster",
+   "region": "World",
+   "time": "2026-12-24T01:00:00-05:00",
+   "time_known": false,
+   "source": "AFP",
+   "url": "https://jen.jiji.com/afp/20261224049747a/"
+  },
+  {
+   "id": "2026-12-23-us-china-extend-busan-trade-truce-july-2027",
+   "section": "money",
+   "text": "The U.S. and China extended their Busan trade truce by six months through July 10, 2027, avoiding a Jan. 10 expiration.",
+   "detail": "Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced the extension in a joint statement near the close of U.S. trading Wednesday. The Busan Agreement, reached in South Korea in October 2025 to ease tariff escalations, had been set to expire Jan. 10. Bessent said the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,\" though U.S. officials have raised concerns about Chinese rare earth shipments under the pact. The move came as President Trump weighs a bipartisan AI chip export-control bill that China has threatened to retaliate against.",
+   "why": "It keeps tariffs and trade restrictions between the world's two largest economies paused into mid-2027.",
+   "impact": 4,
+   "topic": "trade",
+   "region": "U.S.",
+   "time": "2026-12-23T16:05:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+  },
+  {
+   "id": "2026-12-23-november-pce-inflation-3-8",
+   "section": "money",
+   "text": "The PCE price index rose 3.8% in November from a year earlier, with core inflation up 3.4%, the Commerce Department reported.",
+   "detail": "The Bureau of Economic Analysis release at 8:30 a.m. ET showed the Federal Reserve's preferred inflation gauge rose 0.1% for the month in November and 3.8% year over year, while core PCE excluding food and energy rose 0.2% on the month and 3.4% from a year earlier. In October, headline and core PCE each rose 0.3%. Personal income increased $94.3 billion (0.3%), consumer spending rose $89.2 billion (0.4%), real spending climbed 0.3%, and the personal saving rate stood at 4.2%. The yearly reading came in slightly above economists' expectations, with the 10-year Treasury yield holding around 5.02%.",
+   "why": "It is the Federal Reserve's preferred inflation gauge and remains well above its 2% target.",
+   "impact": 4,
+   "topic": "money",
+   "region": "U.S.",
+   "time": "2026-12-23T08:30:00-05:00",
+   "time_known": true,
+   "source": "U.S. Bureau of Economic Analysis",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+  },
+  {
+   "id": "2026-12-23-trump-snap-eo-pesticide-memo",
+   "section": "news",
+   "text": "President Trump signed an executive order directing USDA to recover improper SNAP payments from states and tighten eligibility oversight.",
+   "detail": "The order directs the agriculture secretary to immediately use existing authority under 7 U.S.C. 2020(h) to recover the full value of benefits improperly issued due to state negligence or fraud, and to propose rules within 90 days updating negligence standards and expanding annual quality-control reviews across seven graduated tiers ranging from 1% to at least 10% of participating households in high-error states. In a separate memorandum signed the same day, Trump directed the EPA to expedite pending registration reviews of glyphosate, atrazine, paraquat and chlorpyrifos with completion dates by the end of his term, and told USDA and OMB to seek legislation restoring FY 2027–2029 EQIP conservation funding.",
+   "why": "Shifts greater financial liability onto states administering SNAP while accelerating EPA reviews of widely used farm chemicals.",
+   "impact": 3,
+   "topic": "whitehouse",
+   "region": "U.S.",
+   "time": "2026-12-23T17:47:08-05:00",
+   "time_known": true,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/"
+  },
+  {
+   "id": "2026-12-23-laredo-warehouse-collapse-kills-three",
+   "section": "news",
+   "text": "A warehouse under construction near Laredo, Texas, collapsed Wednesday, killing three workers and injuring at least three others.",
+   "detail": "The Webb County Sheriff's Office said authorities responded around 10:45 a.m. Wednesday after the Forza Transportation Service building collapsed into rubble off a highway near the Mexican border. All three people killed were workers who died at the scene. Laredo Mayor Victor Treviño declared a local emergency to mobilize hospital and search-and-rescue resources as investigators began examining the cause.",
+   "why": "Deadly industrial collapse triggered a local emergency declaration near a major U.S.-Mexico trade corridor.",
+   "impact": 3,
+   "topic": "disaster",
+   "region": "U.S.",
+   "time": "2026-12-23T16:30:00-05:00",
+   "time_known": false,
+   "source": "CNN",
+   "url": "https://www.cnn.com/2026/12/23/us/casualties-injuries-texas-warehouse-collapse"
+  },
+  {
+   "id": "2026-12-23-russia-ukraine-christmas-ceasefire-begins",
+   "section": "news",
+   "text": "A 48-hour Russia-Ukraine Christmas ceasefire took effect Wednesday after Russian missile and drone strikes killed at least 20 people.",
+   "detail": "The first of three U.S.-brokered 48-hour holiday truces began at 4 p.m. ET (2100 GMT / 11 p.m. Kyiv time). Russia's Defense Ministry said the ceasefire was in effect, while Reuters reported no immediate confirmation from Kyiv; earlier, the BBC reported both defense ministries said they would uphold it. Hours before the truce began, Russia launched more than 80 missiles and 200 drones across Ukraine, killing at least 20 people per Reuters (AP put the toll at 17 and the BBC at least 16), including nine in Zaporizhzhia, six in Kyiv and three in Dnipropetrovsk region. A Russian drone also damaged the International Committee of the Red Cross offices in Kyiv, lightly injuring one person. Subsequent truces are planned for New Year's and Orthodox Christmas.",
+   "why": "It tests whether both sides will honor a temporary holiday halt in fighting after a deadly pre-truce barrage.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-23T16:00:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 5
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-23-fda-priority-review-compass-comp360",
+   "section": "health",
+   "text": "The FDA accepted Compass Pathways' psilocybin depression therapy COMP360 for priority review, setting a decision date of July 4, 2027.",
+   "detail": "Compass Pathways announced Wednesday the FDA accepted its New Drug Application for synthetic psilocybin therapy COMP360 for treatment-resistant depression and found no review issues, with no advisory committee meeting currently planned. The filing covers more than 1,000 participants across two Phase 3 trials and a Phase 2b study. The drug previously received a National Priority Voucher, and Compass said the agency indicated it plans to act early. If approved, it would be the first classic psychedelic cleared for treatment-resistant depression in the U.S., though commercial launch would also depend on DEA rescheduling.",
+   "why": "It moves a synthetic psychedelic closer to potential U.S. approval for treatment-resistant depression.",
+   "impact": 3,
+   "topic": "health",
+   "region": "U.S.",
+   "time": "2026-12-23T07:46:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/litigation/us-fda-grants-priority-review-compass-psychedelic-depression-drug-2026-12-23/"
+  },
+  {
+   "id": "2026-12-23-tesla-delivers-first-cybercab-private-customer",
+   "section": "tech",
+   "text": "Tesla delivered its first steering-wheel-free Cybercab robotaxi to a private buyer in Austin while a federal safety probe remains open.",
+   "detail": "Tesla chief executive Elon Musk said Wednesday the first Cybercab — priced at $29,990 plus $299 a month — went to a private customer in Austin, Texas, completing the delivery autonomously without a steering wheel or pedals. The vehicle can currently operate only in approved robotaxi zones, including Austin, Dallas and Miami. The National Highway Traffic Safety Administration has an open investigation into whether the vehicle complies with federal safety standards.",
+   "why": "It marks the first private delivery of a production vehicle built without traditional driving controls under active federal scrutiny.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "U.S.",
+   "time": "2026-12-23T14:27:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/"
+  }
+ ],
+ "week": [
+  {
+   "id": "2026-12-22-starship-flight-16-double-catch",
+   "section": "tech",
+   "text": "SpaceX's Starship upper stage was caught by its Texas launch tower Tuesday, completing the first-ever full recovery of an orbital rocket in one flight.",
+   "detail": "At 2:45 p.m. EST at Starbase, South Texas, Starship Flight 16's Ship 43 upper stage reentered from orbit, relit its engines and settled into the launch tower's mechanical arms. The mission's Super Heavy booster had already been caught by the same tower Monday, about six and a half minutes after liftoff. SpaceX had caught a booster and an upper stage separately on prior flights, including its first upper-stage catch in November, but never both halves of the same orbital mission.",
+   "why": "Recovering both stages of the largest rocket ever built in a single mission marks a major engineering milestone toward full orbital reusability.",
+   "impact": 4,
+   "topic": "rocket",
+   "region": "U.S.",
+   "time": "2026-12-22T14:45:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/"
+  },
+  {
+   "id": "2026-12-21-house-passes-ai-chip-export-controls",
+   "section": "news",
+   "text": "Sweeping AI chip export controls aimed at China passed the House Monday and head to President Trump's desk.",
+   "detail": "The House approved S. 6088 under suspension of the rules at 4:34 p.m. ET (Roll Call 382), clearing the two-thirds threshold after the Senate passed the measure unanimously early Sunday. The bill expands congressional authority over advanced integrated-circuit exports, requires companies to track restricted chips to curb smuggling, and tightens curbs on remote cloud access to controlled semiconductors.",
+   "why": "Final congressional approval puts binding new licensing and tracking rules for advanced U.S. AI chips one signature away from taking effect.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "U.S.",
+   "time": "2026-12-21T16:34:00-05:00",
+   "time_known": true,
+   "source": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+  },
+  {
+   "id": "2026-12-21-treasury-irs-refundable-credit-refund-eligibility",
+   "section": "news",
+   "text": "Treasury and the IRS finalized rules barring immigrants without qualifying status from refunds of four tax credits, including the child tax and earned income credits.",
+   "detail": "The final regulations, released Dec. 21 at 4:30 p.m. ET, treat the refunded portion of four individual income tax credits as a federal public benefit under the 1996 welfare law (PRWORA): the adoption tax credit, child tax credit, American opportunity tax credit and earned income tax credit. Taxpayers seeking the refunded portion must be a U.S. citizen, U.S. national or qualified alien (such as a green-card holder, asylee or refugee) on the filing date and declare eligibility under penalty of perjury; on a joint return, only one spouse must qualify. Non-qualifying filers can still claim the nonrefundable portion that offsets tax owed. The rules rely on a Justice Department Office of Legal Counsel analysis, apply starting in tax year 2026, are filed for Federal Register public inspection (2026-26208) for publication Dec. 23, and take effect 60 days after publication.",
+   "why": "The final rules tie cash refunds from four widely claimed tax credits to immigration status beginning with 2026 returns.",
+   "impact": 4,
+   "topic": "money",
+   "region": "U.S.",
+   "time": "2026-12-21T16:30:00-05:00",
+   "time_known": true,
+   "source": "U.S. Department of the Treasury",
+   "url": "https://home.treasury.gov/news/press-releases/sb0720"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-24",
+   "when": "Early close 1:00 p.m. ET",
+   "text": "U.S. stock markets close early at 1:00 p.m. ET on Christmas Eve; the bond market's recommended early close is 2:00 p.m. ET.",
+   "detail": "Stock early close per NYSE Group's holiday and early closings calendar; bond-market early close per SIFMA's Dec. 11 recommendation.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "when": "Closed",
+   "text": "U.S. stock and bond markets closed for Christmas Day.",
+   "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's Dec. 11 recommendation.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "when": "2:00 p.m. ET",
+   "text": "Minutes of the Fed's Dec. 8-9 meeting, 2:00 p.m. ET.",
+   "detail": "Release date and time per the Federal Reserve Board's December 2026 calendar.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-24-morning",
+   "date": "2026-12-24",
+   "edition": "morning",
+   "count": 10,
+   "lead": "The five-year Farm Bill became law Wednesday when President Trump signed H.R. 11270, extending SNAP and farm programs through fiscal 2031."
+  },
+  {
    "key": "2026-12-23-evening",
    "date": "2026-12-23",
    "edition": "evening",
@@ -1184,5 +1191,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-23T16:42:23-05:00"
+ "updated": "2026-12-24T05:37:42-05:00"
 }

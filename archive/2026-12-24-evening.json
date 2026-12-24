@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-24",
+ "edition": "evening",
+ "subject": "Thursday, Dec 24 - Evening edition",
+ "published": "2026-12-24T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-24-trump-will-sign-chip-export-bill",
+   "section": "news",
+   "text": "The bipartisan China chip export-controls bill will be signed into law, President Trump said Thursday, reversing his warning of a trade war.",
+   "detail": "Trump told NBC News by phone he would sign the Export Controls Modernization Act of 2026 (S. 6088) 'soon, as it gets sent to me,' saying: 'I think it's a bill that can cause lots of problems but I'm going to sign it. ... I'm not going to do a veto.' On Wednesday, he had warned the measure could 'likely cause a large-scale trade war.' The bill tightens export controls on advanced AI chips to China, Russia, Iran, North Korea and Cuba. Chinese Foreign Ministry spokesperson Guo Jiakun warned Beijing will 'respond with resolute countermeasures.' Trump had not yet signed the bill as of late Thursday afternoon.",
+   "why": "Clears the path for sweeping U.S. semiconductor export restrictions on China despite a newly extended bilateral trade truce.",
+   "impact": 3,
+   "topic": "trade",
+   "region": "U.S.",
+   "time": "2026-12-24T12:38:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1"
+  },
+  {
+   "id": "2026-12-24-judge-orders-ice-restore-detainee-locator",
+   "section": "news",
+   "text": "ICE's removal of thousands of detainees from its public online locator was blocked Thursday by a federal judge in Boston.",
+   "detail": "U.S. District Judge Allison D. Burroughs (D. Mass.) granted a stay under 5 U.S.C. § 705 in Greater Boston Legal Services v. Mullin (No. 26-cv-14869-ADB), halting DHS and ICE from implementing a policy begun around Sept. 15, 2026, that removed detainees with final orders of removal from the Online Detainee Locator System. The court ordered agencies to restore the 16-year practice of keeping them searchable, finding plaintiffs likely to succeed on claims the change was arbitrary and capricious because the government offered 'no explanation for the policy change itself.'",
+   "why": "Restores public and legal-aid tracking for thousands of immigration detainees facing removal.",
+   "impact": 3,
+   "topic": "court",
+   "region": "U.S.",
+   "time": "2026-12-24T13:49:00-05:00",
+   "time_known": false,
+   "source": "U.S. District Court, D. Mass.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.mad.308315/gov.uscourts.mad.308315.62.0.pdf"
+  },
+  {
+   "id": "2026-12-24-trump-cuba-military-action-remarks",
+   "section": "news",
+   "text": "Potential U.S. military action against Cuba will be decided within \"a couple of weeks,\" President Trump told NBC News Thursday.",
+   "detail": "In an interview published at 1:38 p.m. ET, Trump said, 'We don't know, but over the next couple of weeks we'll figure it out,' adding, 'We don't know if they are making weapons or anything, but we'll figure it out.' Asked whether military action would change Cuba's leadership, he said 'nobody knows.' The Wall Street Journal separately reported Trump is weighing strike options ranging from targeting senior regime figures to destroying weapons, quoting him as saying 'Cuba doesn't have oil.' Havana had issued no immediate Dec. 24 response.",
+   "why": "Signals the administration is actively weighing military options in the Western Hemisphere on a short timeline.",
+   "impact": 3,
+   "topic": "globe",
+   "region": "U.S.",
+   "time": "2026-12-24T13:38:00-05:00",
+   "time_known": true,
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313"
+  },
+  {
+   "id": "2026-12-24-pentagon-ice-deportation-flights-memo",
+   "section": "news",
+   "text": "Up to nine weekly U.S. military deportation flights for ICE were authorized through fiscal 2027, according to a Pentagon memo reported Thursday.",
+   "detail": "The Dec. 21 memo, signed by Defense Department Executive Secretary Anthony Fuscellaro in response to a late-October DHS request, approves up to 800 flight hours through September 2027: up to six domestic flights per week (at no cost to DHS) plus up to three weekly flights from Harlingen, Texas, to San Pedro Sula, Honduras (reimbursed). Flights must be at least 80% full and exclude minors, pregnant women and detainees with acute medical conditions. Separately, a September memo authorized up to 5,000 National Guard troops to support ICE facilities.",
+   "why": "Expands military aircraft support for federal immigration enforcement across fiscal 2027.",
+   "impact": 3,
+   "topic": "immigration",
+   "region": "U.S.",
+   "time": "2026-12-24T13:20:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18"
+  },
+  {
+   "id": "2026-12-24-trump-offshoring-white-collar-memo",
+   "section": "news",
+   "text": "A Trump presidential memorandum Thursday ordered federal reviews of corporate offshoring of white-collar jobs, including whether to restrict federal contractors.",
+   "detail": "The memo directs the Council of Economic Advisers, consulting Commerce and Labor, to assess the economic impact and wage losses from white-collar offshoring within 45 days. Within 90 days, the Domestic Policy Council, OMB and CEA must review whether the Federal Property and Administrative Services Act of 1949 can be used to discourage or bar offshoring by federal contractors and subcontractors, including a possible executive order. The memo cites Kroger's plan to eliminate 3,000 corporate roles (37% of its corporate workforce) and says U.S. firms run nearly 1,800 Global Capability Centers employing roughly 2 million people. Separately, India's tech trade body Nasscom urged the review to weigh broader economic benefits, telling CNBC-TV18 that 'job gains in one country do not have to mean job losses in another.'",
+   "why": "Lays groundwork for potential procurement restrictions targeting U.S. companies that shift salaried roles overseas.",
+   "impact": 3,
+   "topic": "whitehouse",
+   "region": "U.S.",
+   "time": "2026-12-24T12:30:00-05:00",
+   "time_known": true,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
+  },
+  {
+   "id": "2026-12-24-tanker-struck-sohar-oman-hormuz-incident",
+   "section": "news",
+   "text": "A tanker anchored off Sohar, Oman, was struck Thursday with multiple casualties, followed by a separate Hormuz security incident off Khasab.",
+   "detail": "UKMTO Warning 268-26 reported a tanker struck 22 nautical miles north of Sohar at 2:00 a.m. ET (reported 3:53 a.m. ET), resulting in 'multiple casualties,' though no exact count was released. Later, UKMTO Warning 269-26 reported a tanker exiting the Strait of Hormuz experienced a 'maritime security incident' 19 nautical miles northeast of Khasab at 11:34 a.m. ET; the crew was reported safe and UKMTO did not confirm an impact.",
+   "why": "Escalates confirmed attacks on commercial shipping along the Strait of Hormuz and Gulf of Oman corridor.",
+   "impact": 3,
+   "topic": "ship",
+   "region": "World",
+   "time": "2026-12-24T11:34:00-05:00",
+   "time_known": true,
+   "source": "UKMTO",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_268-26.pdf"
+  },
+  {
+   "id": "2026-12-24-kinshasa-floods-kill-115",
+   "section": "news",
+   "text": "Flooding across Kinshasa, Congo's capital, has killed at least 115 people this week, with 12 missing, health ministry data showed Thursday.",
+   "detail": "Days of heavy rain and flooding swept parts of Kinshasa, Democratic Republic of the Congo. AP reported 81 of the deaths occurred between Wednesday and Thursday alone, affecting at least 5,600 households.",
+   "why": "Ranks among the deadliest urban flooding events in Congo's capital this year.",
+   "impact": 3,
+   "topic": "weather",
+   "region": "World",
+   "time": "2026-12-24T11:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/floods-kill-115-congos-capital-this-week-health-ministry-report-shows-2026-12-24/"
+  },
+  {
+   "id": "2026-12-24-pakistan-qambar-khel-funeral-bombing",
+   "section": "news",
+   "text": "A funeral suicide bombing in Qambar Khel, northwestern Pakistan, killed at least 27 people and wounded about 20 Thursday, officials said.",
+   "detail": "The blast hit a funeral gathering in Qambar Khel in Khyber Pakhtunkhwa province. No group claimed responsibility, and the Pakistani Taliban (TTP) denied involvement. Early local reports cited higher injury counts, while AP reported about 20 wounded.",
+   "why": "Marks one of the deadliest attacks in northwestern Pakistan in recent months.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-24T10:30:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/pakistan-funeral-bombing-northwest-85b9b651ac246fdf24edbb4fc076f188"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 8
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-24-congo-ebola-cases-exceed-official-figures",
+   "section": "health",
+   "text": "Ebola cases in rebel-held eastern Congo total 44 with 24 deaths, documents reviewed by Reuters Thursday showed, well above official tallies.",
+   "detail": "Local records from rebel-held areas list 44 Ebola cases and 24 deaths, compared with national government figures showing 11 cases and 7 deaths.",
+   "why": "Suggests the active Ebola outbreak in eastern Congo is four times larger than officially reported.",
+   "impact": 3,
+   "topic": "health",
+   "region": "World",
+   "time": "2026-12-24T09:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/ebola-cases-rebel-held-congo-exceed-official-figures-documents-show-2026-12-24/"
+  },
+  {
+   "id": "2026-12-24-ny-data-center-protections-law",
+   "section": "tech",
+   "text": "New York's Responsible Data Center Development Act became law Thursday, requiring 70% renewable power by 2040 and extending a moratorium.",
+   "detail": "Gov. Kathy Hochul signed S.10642/A.11560, requiring data centers of 20 megawatts or more to source at least 70% of their electricity from renewables by 2040 and ending state sales-tax breaks and discounted NYPA hydropower incentives for them. Centers of 36 megawatts or larger must hold two public hearings, sign binding community benefits agreements and pay at least $1 million per megawatt into a community fund. The law also extends a moratorium on 36MW+ hyperscale facilities by an additional six months after the state completes its environmental review.",
+   "why": "Sets strict state-level energy, tax and community requirements for large AI and cloud data centers.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "U.S.",
+   "time": "2026-12-24T10:00:00-05:00",
+   "time_known": false,
+   "source": "New York Governor's Office",
+   "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+  }
+ ],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-24",
+   "when": "Early close 1:00 p.m. ET",
+   "text": "U.S. stock markets close early at 1:00 p.m. ET on Christmas Eve; the bond market's recommended early close is 2:00 p.m. ET.",
+   "detail": "Stock early close per NYSE Group's holiday and early closings calendar; bond-market early close per SIFMA's Dec. 11 recommendation.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "when": "Closed",
+   "text": "U.S. stock and bond markets closed for Christmas Day.",
+   "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's Dec. 11 recommendation.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "when": "2:00 p.m. ET",
+   "text": "Minutes of the Fed's Dec. 8-9 meeting, 2:00 p.m. ET.",
+   "detail": "Release date and time per the Federal Reserve Board's December 2026 calendar.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

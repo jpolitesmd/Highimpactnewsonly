@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:40:00-05:00",
+  "updated": "2026-12-24T16:45:00-05:00",
   "block": {
     "start": "2026-12-21",
     "end": "2027-01-03",
@@ -17,19 +17,19 @@
       "url": "https://www.spacex.com/launches/sl-15-21"
     },
     {
-      "date": "2026-12-27",
-      "sort": "20:48",
-      "time": "8:48 p.m.–12:48 a.m. window",
+      "date": "2026-12-29",
+      "sort": "20:20",
+      "time": "8:20 p.m.–12:20 a.m. window",
       "rocket": "Falcon 9",
       "mission": "USSF-494",
       "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
       "url": "https://www.spacex.com/launches/ussf494",
-      "note": "Backup: Mon., Dec. 28 at 8:34 p.m."
+      "note": "SpaceX page header shows Dec. 29; body text still references Dec. 27."
     },
     {
-      "date": "2026-12-30",
-      "sort": "13:21",
-      "time": "1:21–5:21 p.m. window",
+      "date": "2027-01-02",
+      "sort": "12:38",
+      "time": "12:38–4:38 p.m. window",
       "rocket": "Falcon 9",
       "mission": "Starlink 15-19",
       "site": "SLC-4E, Vandenberg Space Force Base, Calif.",

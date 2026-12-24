@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22T16:37:46-05:00",
+  "updated": "2026-12-24T16:45:00-05:00",
   "corrections": [
     {
       "date": "2026-10-11T16:52:00-04:00",
@@ -49,6 +49,13 @@
       "was": "Two Russian missiles and a jet-powered drone crashed in Poland",
       "now": "All three objects were Russian Kh-101 cruise missiles, Polish prosecutors said Nov. 22",
       "why": "Prosecutors revised the military's initial identification"
+    },
+    {
+      "date": "2026-12-24T16:45:00-05:00",
+      "item_id": "2026-12-24-tanker-struck-off-shinas-oman",
+      "was": "An oil tanker at anchor near Shinas, Oman, was struck by an unknown projectile Thursday, the UK maritime agency reported.",
+      "now": "UKMTO Warning 267-26 Update 001 said 'the tanker was not struck' and a tug attached to it took the impact; India's shipping minister separately said the tanker MT AL TARF was struck, with two Indian seafarers missing and three injured.",
+      "why": "UKMTO issued Update 001 clarifying the tug, not the tanker, was hit; Indian officials reported conflicting details."
     }
   ]
 }

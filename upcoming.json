@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "events": [
-  {
-   "date": "2026-12-24",
-   "when": "Early close 1:00 p.m. ET",
-   "text": "U.S. stock markets close early at 1:00 p.m. ET on Christmas Eve; the bond market's recommended early close is 2:00 p.m. ET.",
-   "detail": "Stock early close per NYSE Group's holiday and early closings calendar; bond-market early close per SIFMA's Dec. 11 recommendation.",
-   "tags": [
-    "markets"
-   ]
-  },
   {
    "date": "2026-12-25",
    "when": "Closed",
@@ -81,6 +72,26 @@
    "when": "10:00 a.m. ET",
    "text": "December ISM Manufacturing PMI, 10:00 a.m. ET.",
    "detail": "Date per ISM's 2027 release calendar, which lists Tuesday, Jan. 5, adjusted for the New Year's holiday schedule; reports are issued at 10:00 a.m. ET.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "when": "Last day of trading",
+   "text": "Last trading day for two ProShares crypto futures ETFs set to close and liquidate: Bitcoin & Ether Equal Weight (BETE) and Bitcoin & Ether Market Cap Weight (BETH); trading on the exchange is halted before the open on Jan. 6, and remaining shares are redeemed for cash on or about Jan. 20.",
+   "detail": "Last day for creation and redemption orders Jan. 5, trading halt before the open Jan. 6, and cash redemption on or about Jan. 20, per ProShares' Dec. 9 announcement.",
+   "tags": [
+    "crypto",
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "when": "10:00 a.m. ET",
+   "text": "December ISM Services PMI, 10:00 a.m. ET.",
+   "detail": "ISM releases the Services PMI on the third business day of the month at 10:00 a.m. ET, and on the fourth business day in January; published 2027 calendars list Thursday, Jan. 7.",
    "buzz": true,
    "tags": [
     "markets"

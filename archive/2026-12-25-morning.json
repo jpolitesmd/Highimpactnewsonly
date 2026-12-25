@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-25",
+ "edition": "morning",
+ "subject": "Friday, Dec 25 - Morning edition",
+ "published": "2026-12-25T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-25-japan-mynaportal-hack-300k",
+   "section": "tech",
+   "text": "Japan's MynaPortal government portal suffered unauthorized access that may have leaked data of about 300,000 people, including 9,000 national ID numbers.",
+   "detail": "Japan's Digital Agency said Friday that unauthorized access detected Dec. 19 affected local-government and corporate-incorporation online application systems using MynaPortal. Potentially exposed data covers about 300,000 people in total, including names, addresses, email addresses, phone numbers, roughly 9,000 My Number national ID numbers and about 11,000 bank account numbers entered on application forms (deposit balances were not leaked). The agency suspended affected online services — including passport, moving and corporate applications — aiming to restore them in January 2027, and said no misuse has been confirmed so far. Substance impact 3, raised to 4 under the X Trending bump rule (top 50 Worldwide).",
+   "why": "Exposes sensitive national ID and bank details across Japan's flagship digital government portal and halts key online services.",
+   "impact": 4,
+   "topic": "tech",
+   "region": "World",
+   "time": "2026-12-25T01:51:00-05:00",
+   "time_known": true,
+   "source": "Digital Agency of Japan",
+   "url": "https://www.digital.go.jp/en/press/20261225_01"
+  },
+  {
+   "id": "2026-12-25-south-korea-customs-ai-hack",
+   "section": "tech",
+   "text": "South Korea's customs declaration website hit by a suspected AI-assisted hack may have exposed personal data of about 860,000 travelers.",
+   "detail": "The Korea Customs Service said Friday it detected unusual access Tuesday, blocked it and notified potentially affected users via KakaoTalk. Data collected over roughly five years — including names, dates of birth, the first three digits of passport numbers and the number of accompanying family members — may have been exposed. South Korea's Office of National Security said it is stepping up cyber preparedness across government, military and private networks over the year-end holidays.",
+   "why": "Marks a large suspected AI-assisted breach of a national border agency's traveler system.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "World",
+   "time": "2026-12-25T02:44:00-05:00",
+   "time_known": true,
+   "source": "Yonhap News Agency",
+   "url": "https://en.yna.co.kr/view/AEN20261225002551320"
+  },
+  {
+   "id": "2026-12-25-trump-ukraine-patriot-missiles-nato",
+   "section": "news",
+   "text": "U.S. Patriot air-defense missiles will be sent to Ukraine through NATO allies, President Trump said.",
+   "detail": "Speaking to a Bloomberg reporter at Mar-a-Lago, Trump said the United States would provide 'a few Patriot missiles' to NATO allies in Europe, with NATO paying for them, to help Ukraine meet what he called a desperate need for interceptors. He did not give a quantity or delivery timeline. Ukrainian President Volodymyr Zelenskyy had previously criticized delays in U.S. air-defense deliveries.",
+   "why": "Signals fresh U.S. air-defense supplies moving to Kyiv through NATO financing amid ongoing ceasefire talks.",
+   "impact": 3,
+   "topic": "war",
+   "region": "U.S.",
+   "time": "2026-12-25T01:33:00-05:00",
+   "time_known": false,
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-25/trump-says-ukraine-will-get-us-air-defense-interceptors-soon"
+  },
+  {
+   "id": "2026-12-25-japan-us-troop-hosting-deal",
+   "section": "news",
+   "text": "Japan's host-nation support for U.S. troops will rise to a record 1.66 trillion yen ($10 billion) over five years starting April 2027.",
+   "detail": "Japan announced Friday the new five-year cost-sharing agreement, up sharply from 1.06 trillion yen under the prior deal, averaging 332 billion yen per year. Tokyo will also pay up to 225 billion yen for a new U.S. Forces Japan headquarters building, partly covered by the five-year deal, with construction running from fiscal 2030 to fiscal 2034. Sources had said the Trump administration initially sought more than 3 trillion yen.",
+   "why": "Locks in a roughly 57% jump in Tokyo's contribution to hosting U.S. forces in the Indo-Pacific.",
+   "impact": 3,
+   "topic": "world",
+   "region": "World",
+   "time": "2026-12-25T00:11:00-05:00",
+   "time_known": true,
+   "source": "Kyodo News",
+   "url": "https://english.kyodonews.net/articles/-/95583"
+  },
+  {
+   "id": "2026-12-25-japan-cabinet-approves-fy2027-budget",
+   "section": "money",
+   "text": "Japan's record 151.66 trillion yen ($940 billion) fiscal 2027 budget won Cabinet approval, leaving planned tax-cut funding unclear.",
+   "detail": "Prime Minister Sanae Takaichi's Cabinet approved the general-account budget Friday — nearly 30 trillion yen above the initial fiscal 2026 budget and the third straight annual record — folding former supplementary spending into higher defense, growth, social security and debt-servicing outlays. The Cabinet also approved a 14.1 trillion yen second supplementary budget for fiscal 2026, bringing combined spending to 165.8 trillion yen. Both budgets still require parliamentary approval.",
+   "why": "Commits the world's fourth-largest economy to its largest initial budget jump on record amid fiscal pressures.",
+   "impact": 3,
+   "topic": "economy",
+   "region": "World",
+   "time": "2026-12-24T23:06:00-05:00",
+   "time_known": true,
+   "source": "Kyodo News",
+   "url": "https://english.kyodonews.net/articles/-/95558"
+  },
+  {
+   "id": "2026-12-24-turkey-s400-transfer-indonesia",
+   "section": "news",
+   "text": "Turkey began moving its Russian-made S-400 missile defense systems toward transfer to Indonesia, sources and Turkish media reported.",
+   "detail": "Two sources familiar with the matter, including a U.S. official, told Reuters on Thursday that Turkey was set to begin the physical transfer within hours. Turkish broadcaster Haberturk reported Friday that S-400 equipment left Murted Air Base late Thursday night by road and sea, with additional components to be flown out and delivery taking 25 to 45 days. Shedding the S-400s would remove the main obstacle to Ankara buying U.S. F-35 fighter jets.",
+   "why": "Could resolve a years-long U.S.-Turkey impasse over F-35 fighter jets while shifting Southeast Asian air defenses.",
+   "impact": 3,
+   "topic": "world",
+   "region": "World",
+   "time": "2026-12-24T16:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/turkey-set-transfer-russian-s-400-missile-systems-indonesia-sources-say-2026-12-24/"
+  },
+  {
+   "id": "2026-12-24-judge-orders-ice-restore-detainee-locator",
+   "section": "news",
+   "text": "ICE's removal of thousands of detainees from its public online locator was blocked Thursday by a federal judge in Boston.",
+   "detail": "U.S. District Judge Allison D. Burroughs (D. Mass.) granted a stay under 5 U.S.C. § 705 in Greater Boston Legal Services v. Mullin (No. 26-cv-14869-ADB), halting DHS and ICE from implementing a policy begun around Sept. 15, 2026, that removed detainees with final orders of removal from the Online Detainee Locator System. The court ordered agencies to restore the 16-year practice of keeping them searchable, finding plaintiffs likely to succeed on claims the change was arbitrary and capricious because the government offered 'no explanation for the policy change itself.'",
+   "why": "Restores public and legal-aid tracking for thousands of immigration detainees facing removal.",
+   "impact": 3,
+   "topic": "court",
+   "region": "U.S.",
+   "time": "2026-12-24T13:49:00-05:00",
+   "time_known": false,
+   "source": "U.S. District Court, D. Mass.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.mad.308315/gov.uscourts.mad.308315.62.0.pdf"
+  },
+  {
+   "id": "2026-12-24-trump-cuba-military-action-remarks",
+   "section": "news",
+   "text": "Potential U.S. military action against Cuba will be decided within \"a couple of weeks,\" President Trump told NBC News Thursday.",
+   "detail": "In an interview published at 1:38 p.m. ET, Trump said, 'We don't know, but over the next couple of weeks we'll figure it out,' adding, 'We don't know if they are making weapons or anything, but we'll figure it out.' Asked whether military action would change Cuba's leadership, he said 'nobody knows.' The Wall Street Journal separately reported Trump is weighing strike options ranging from targeting senior regime figures to destroying weapons, quoting him as saying 'Cuba doesn't have oil.' Havana had issued no immediate Dec. 24 response.",
+   "why": "Signals the administration is actively weighing military options in the Western Hemisphere on a short timeline.",
+   "impact": 3,
+   "topic": "globe",
+   "region": "U.S.",
+   "time": "2026-12-24T13:38:00-05:00",
+   "time_known": true,
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313"
+  },
+  {
+   "id": "2026-12-24-pentagon-ice-deportation-flights-memo",
+   "section": "news",
+   "text": "Up to nine weekly U.S. military deportation flights for ICE were authorized through fiscal 2027, according to a Pentagon memo reported Thursday.",
+   "detail": "The Dec. 21 memo, signed by Defense Department Executive Secretary Anthony Fuscellaro in response to a late-October DHS request, approves up to 800 flight hours through September 2027: up to six domestic flights per week (at no cost to DHS) plus up to three weekly flights from Harlingen, Texas, to San Pedro Sula, Honduras (reimbursed). Flights must be at least 80% full and exclude minors, pregnant women and detainees with acute medical conditions. Separately, a September memo authorized up to 5,000 National Guard troops to support ICE facilities.",
+   "why": "Expands military aircraft support for federal immigration enforcement across fiscal 2027.",
+   "impact": 3,
+   "topic": "immigration",
+   "region": "U.S.",
+   "time": "2026-12-24T13:20:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18"
+  },
+  {
+   "id": "2026-12-24-trump-will-sign-chip-export-bill",
+   "section": "news",
+   "text": "The bipartisan China chip export-controls bill will be signed into law, President Trump said Thursday, reversing his warning of a trade war.",
+   "detail": "Trump told NBC News by phone he would sign the Export Controls Modernization Act of 2026 (S. 6088) 'soon, as it gets sent to me,' saying: 'I think it's a bill that can cause lots of problems but I'm going to sign it. ... I'm not going to do a veto.' On Wednesday, he had warned the measure could 'likely cause a large-scale trade war.' The bill tightens export controls on advanced AI chips to China, Russia, Iran, North Korea and Cuba. Chinese Foreign Ministry spokesperson Guo Jiakun warned Beijing will 'respond with resolute countermeasures.' Trump had not yet signed the bill as of late Thursday afternoon.",
+   "why": "Clears the path for sweeping U.S. semiconductor export restrictions on China despite a newly extended bilateral trade truce.",
+   "impact": 3,
+   "topic": "trade",
+   "region": "U.S.",
+   "time": "2026-12-24T12:38:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 5
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-24-congo-ebola-cases-exceed-official-figures",
+   "section": "health",
+   "text": "Ebola cases in rebel-held eastern Congo total 44 with 24 deaths, documents reviewed by Reuters Thursday showed, well above official tallies.",
+   "detail": "Local records from rebel-held areas list 44 Ebola cases and 24 deaths, compared with national government figures showing 11 cases and 7 deaths.",
+   "why": "Suggests the active Ebola outbreak in eastern Congo is four times larger than officially reported.",
+   "impact": 3,
+   "topic": "health",
+   "region": "World",
+   "time": "2026-12-24T09:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/ebola-cases-rebel-held-congo-exceed-official-figures-documents-show-2026-12-24/"
+  },
+  {
+   "id": "2026-12-24-ny-data-center-protections-law",
+   "section": "tech",
+   "text": "New York's Responsible Data Center Development Act became law Thursday, requiring 70% renewable power by 2040 and extending a moratorium.",
+   "detail": "Gov. Kathy Hochul signed S.10642/A.11560, requiring data centers of 20 megawatts or more to source at least 70% of their electricity from renewables by 2040 and ending state sales-tax breaks and discounted NYPA hydropower incentives for them. Centers of 36 megawatts or larger must hold two public hearings, sign binding community benefits agreements and pay at least $1 million per megawatt into a community fund. The law also extends a moratorium on 36MW+ hyperscale facilities by an additional six months after the state completes its environmental review.",
+   "why": "Sets strict state-level energy, tax and community requirements for large AI and cloud data centers.",
+   "impact": 3,
+   "topic": "tech",
+   "region": "U.S.",
+   "time": "2026-12-24T10:00:00-05:00",
+   "time_known": false,
+   "source": "New York Governor's Office",
+   "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+  }
+ ],
+ "week": [
+  {
+   "id": "2026-12-23-trump-signs-five-year-farm-bill",
+   "section": "news",
+   "text": "The five-year Farm Bill became law Wednesday when President Trump signed H.R. 11270, extending SNAP and farm programs through fiscal 2031.",
+   "detail": "The Farm, Food, and National Security Act of 2026 is the first comprehensive five-year farm bill since 2018. It extends nutrition assistance, farm payments, crop insurance, conservation, credit, trade, research and international food aid through fiscal 2031, allocates 1.5 million additional base acres, codifies year-round E15 ethanol sales, requires USDA to share foreign farmland transaction data with CFIUS, authorizes interstate online sales of state-inspected meat, and codifies the USDA Office of Seafood and mandatory fertilizer price reporting.",
+   "why": "Locks in federal food-assistance and agricultural policy affecting millions of households and U.S. producers through 2031.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "U.S.",
+   "time": "2026-12-23T17:37:59-05:00",
+   "time_known": true,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/"
+  },
+  {
+   "id": "2026-12-23-us-china-extend-busan-trade-truce-july-2027",
+   "section": "money",
+   "text": "The U.S. and China extended their Busan trade truce by six months through July 10, 2027, avoiding a Jan. 10 expiration.",
+   "detail": "Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced the extension in a joint statement near the close of U.S. trading Wednesday. The Busan Agreement, reached in South Korea in October 2025 to ease tariff escalations, had been set to expire Jan. 10. Bessent said the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,\" though U.S. officials have raised concerns about Chinese rare earth shipments under the pact. The move came as President Trump weighs a bipartisan AI chip export-control bill that China has threatened to retaliate against.",
+   "why": "It keeps tariffs and trade restrictions between the world's two largest economies paused into mid-2027.",
+   "impact": 4,
+   "topic": "trade",
+   "region": "U.S.",
+   "time": "2026-12-23T16:05:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+  },
+  {
+   "id": "2026-12-23-november-pce-inflation-3-8",
+   "section": "money",
+   "text": "The PCE price index rose 3.8% in November from a year earlier, with core inflation up 3.4%, the Commerce Department reported.",
+   "detail": "The Bureau of Economic Analysis release at 8:30 a.m. ET showed the Federal Reserve's preferred inflation gauge rose 0.1% for the month in November and 3.8% year over year, while core PCE excluding food and energy rose 0.2% on the month and 3.4% from a year earlier. In October, headline and core PCE each rose 0.3%. Personal income increased $94.3 billion (0.3%), consumer spending rose $89.2 billion (0.4%), real spending climbed 0.3%, and the personal saving rate stood at 4.2%. The yearly reading came in slightly above economists' expectations, with the 10-year Treasury yield holding around 5.02%.",
+   "why": "It is the Federal Reserve's preferred inflation gauge and remains well above its 2% target.",
+   "impact": 4,
+   "topic": "money",
+   "region": "U.S.",
+   "time": "2026-12-23T08:30:00-05:00",
+   "time_known": true,
+   "source": "U.S. Bureau of Economic Analysis",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-25",
+   "when": "Closed",
+   "text": "U.S. stock and bond markets closed for Christmas Day.",
+   "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's Dec. 11 recommendation.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "when": "2:00 p.m. ET",
+   "text": "Minutes of the Fed's Dec. 8-9 meeting, 2:00 p.m. ET.",
+   "detail": "Release date and time per the Federal Reserve Board's December 2026 calendar.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "when": "Bond market early close 2:00 p.m. ET",
+   "text": "U.S. bond market's recommended early close is 2:00 p.m. ET on New Year's Eve; U.S. stock markets trade a full day.",
+   "detail": "Bond-market early close per SIFMA's holiday schedule for New Year's Day 2026/2027; NYSE Group's holiday calendar lists no early close for Dec. 31.",
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

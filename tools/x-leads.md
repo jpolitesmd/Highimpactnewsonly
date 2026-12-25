@@ -145,7 +145,7 @@ Already in `items.json` (not repeated as new leads): `2026-12-25-japan-mynaporta
 
 - **Carryover (Dec. 23, not yet in `items.json`): SpaceX reportedly on track to buy $250 billion in Nvidia chips in 2027.**
   - Confirmed fact: Forbes (Dec. 23, citing NYT) reported SpaceX plans to purchase roughly $250 billion in Nvidia chips in 2027, making it Nvidia's largest customer with preferential terms.
-  - Original source URL: https://www.forbes.com/sites/maryroeloffs/2026/12/23/spacexs-reported-250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-
+  - Original source URL: https://www.forbes.com/sites/maryroeloffs/2026/12/23/spacexs-reported-250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-access/
   - Suggested section: Tech (`tech`) or Money (`money`)
   - Trending: low — 170 non-retweet X posts in 24h; not in top 50 trends.
   - Seen: Dec. 25, 2026, ~4:20–4:26 p.m. EST

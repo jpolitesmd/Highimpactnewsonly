@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:35:00-05:00",
+  "updated": "2026-12-24",
   "audits": [
     {
       "run": "2026-09-29T21:41:09-04:00",
@@ -761,6 +761,39 @@
       ],
       "checklist_change": "Updated Final rules/executive actions line to explicitly check whitehouse.gov/presidential-actions/ and whitehouse.gov/fact-sheets/ (Dec. 21 Section 232 anthracite coal tariff miss); added hhs.gov/press-room to Agency press-release pages line (Dec. 21 CCDF NPRM miss); logged Dec. 21 Spain PP-Vox parliamentary leadership deal under Overnight foreign election results line (kept at 20 active bullet lines).",
       "not_missed_notes": "Strong overall Dec. 20–22 coverage (46 items Dec. 21, 19 Dec. 22): House passed S. 6088 AI chip export controls, DEATH BETS Act, SpaceX shares in Trump Accounts, Interior reorganizations, Treasury/IRS FR 2026-26208 tax-credit final rules, Title X ruling, HUD homelessness grant appeal ruling, Iraq drone strike & Iran Kuwait Patriot claim, Starship Flight 16 catch, Jazan port & Strait of Hormuz tanker strikes, BIS 47 Entity List additions, Red Cross HQ sale, Alaska Senate suit dismissed, Consumer Confidence drop, Kansas/USPS cyberattacks, Sudan mine collapse, Peru mudslide, Gendron verdict, DeSantis suspending Worrell, UNSC caretaker Pollard (ran Dec. 19), Saudi $12B satellite sale, FDA Zenddmya, Anthropic Claude 5.6, OpenAI Voyager/experiment shutdown."
+    },
+    {
+      "run": "2026-12-24T21:35:00-05:00",
+      "day": "2026-12-23 (morning + evening) + 2026-12-24 spot check",
+      "missed": [
+        {
+          "id": "2026-12-23-treasury-genius-act-final-rule",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "U.S. Treasury published its GENIUS Act final rule establishing 'substantially similar' principles for state-level payment stablecoin regimes (issuers up to $10B) and a 12-month transitional safe harbor for existing state-licensed issuers (https://home.treasury.gov/news/press-releases/sb0721). Companion to the Oct. 21 OCC GENIUS Act final rule we ran; never run."
+        },
+        {
+          "id": "2026-12-23-nigeria-appeals-court-atiku-nomination",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "Nigeria's Court of Appeal upheld the annulment of former VP Atiku Abubakar's 2027 presidential nomination ahead of January's election (Reuters https://www.reuters.com/world/africa/nigerian-appeals-court-upholds-annulment-atikus-presidential-nomination-2026-12-23/; RFI). Follow-up to the Nov. 8 card (2026-11-08-atiku-nomination-voided); never run."
+        },
+        {
+          "id": "2026-12-23-finland-hornet-shoots-down-suspected-drone",
+          "impact": 2,
+          "should_have_caught": "morning",
+          "reason": "Finland's Air Force F/A-18 Hornet intercepted and shot down a suspected drone believed to have crossed its eastern border near Pihtipudas (Yle https://yle.fi/a/74-20263893; Reuters https://www.reuters.com/business/aerospace-defense/finlands-air-force-intercepts-suspected-unmanned-aircraft-2026-12-23/). Never run."
+        }
+      ],
+      "near_misses": [
+        "2026-12-23 Chile's mining regulator ordered an open-ended halt of Anglo American's Los Bronces copper mine after acidic discharges reached Santiago's Mapocho River (MINING.COM/AFP)",
+        "2026-12-23 Singapore BKE-CTE runaway bus rampage damaged 45+ vehicles and injured 21; driver fatally shot by police (CNA/Straits Times)",
+        "2026-12-23 Myanmar military announced a two-day Christmas offensive pause (Reuters)",
+        "2026-12-23 DOJ secured dismissal/relief ending its challenge to Colorado's 'algorithmic discrimination' AI law (justice.gov/opa)",
+        "2026-12-23 White House presidential memorandum 'Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research' (whitehouse.gov)"
+      ],
+      "checklist_change": "Expanded Crypto/SEC bullet (All tasks) to check home.treasury.gov/news/press-releases and banking regulators for non-sanctions crypto/stablecoin final rules (Dec. 23 GENIUS Act final rule miss); expanded Next steps bullet (All tasks) to include appellate rulings on previously reported candidate disqualifications (>3 days later, Dec. 23 Nigeria Atiku miss). Kept at 20 active bullet lines.",
+      "not_missed_notes": "Strong overall Dec. 23–24 coverage (35 items Dec. 23, 31 Dec. 24): Farm Bill H.R. 11270 signed, SNAP EO, U.S.-China Busan trade truce extension, PCE 3.8%/core 3.4%, Russia-Ukraine Christmas ceasefire & strikes, Basra/Sohar/Shinas tanker & tug strikes, Somali refugee deportation deadline & Boston TRO, ICE locator TRO, China chip export-controls reversal, offshoring memo, Cuba remarks, Pentagon military deportation flights, Starship catch, Cybercab delivery, Philippine VP Sotto confirmation, Spain PP-Vox parliament takeover, Japan DRP dissolution, Kenya Ebola-free, Shanxi plant explosion, Kinshasa floods, Qambar Khel bombing, Taiz fighting, Meta smart glasses Dutch ban."
     }
   ]
 }

@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "events": [
-  {
-   "date": "2026-12-25",
-   "when": "Closed",
-   "text": "U.S. stock and bond markets closed for Christmas Day.",
-   "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's Dec. 11 recommendation.",
-   "tags": [
-    "markets"
-   ]
-  },
   {
    "date": "2026-12-30",
    "when": "2:00 p.m. ET",
@@ -92,6 +83,16 @@
    "when": "10:00 a.m. ET",
    "text": "December ISM Services PMI, 10:00 a.m. ET.",
    "detail": "ISM releases the Services PMI on the third business day of the month at 10:00 a.m. ET, and on the fourth business day in January; published 2027 calendars list Thursday, Jan. 7.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "when": "8:30 a.m. ET",
+   "text": "December jobs report (Employment Situation), 8:30 a.m. ET.",
+   "detail": "Release date and time per the BLS January 2027 schedule.",
    "buzz": true,
    "tags": [
     "markets"

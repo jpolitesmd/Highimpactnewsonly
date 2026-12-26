@@ -169,3 +169,4 @@
 2026-12-25-morning
 2026-12-25-evening
 2026-12-26-morning
+2026-12-26-evening

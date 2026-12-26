@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-26",
+ "edition": "evening",
+ "subject": "Saturday, Dec 26 - Evening edition",
+ "published": "2026-12-26T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-26-israel-strikes-hezbollah-chief-bilal-abu-issa",
+   "section": "news",
+   "text": "Israel struck Hezbollah military chief of staff Bilal Abu Issa near Beirut, with initial Israeli assessments indicating he was likely killed.",
+   "detail": "The Israeli military said it struck a senior Hezbollah member in Dohat al-Hoss, in the Mount Lebanon area south of Beirut, on Saturday to remove an imminent threat. The Jerusalem Post and Times of Israel identified the target as Bilal Abu Issa, Hezbollah's military chief of staff and second in command to Secretary-General Naim Qassem, and reported IDF Chief of Staff Lt. Gen. Eyal Zamir oversaw the operation. An Israeli official told the Post the United States was notified in advance without seeking permission. No official confirmation of Abu Issa's death had been issued. It is the most significant strike near Beirut since Prime Minister Gadi Eisenkot took office and since the June ceasefire limited most strikes to southern Lebanon. Substance impact 3, raised to 4 under the X Trending bump rule (4 trend slots across U.S. and Worldwide top 50).",
+   "why": "Marks a sharp escalation near Lebanon's capital after months of limited southern Lebanon strikes and risks destabilizing the June ceasefire.",
+   "impact": 4,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-26T15:05:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+  },
+  {
+   "id": "2026-12-26-judge-denies-stay-transgender-troops-talbott",
+   "section": "news",
+   "text": "A federal judge denied the Justice Department's bid to pause an order protecting transgender troops while the government appeals.",
+   "detail": "U.S. District Judge Ana C. Reyes issued a 17-page memorandum opinion and order Saturday in Talbott v. United States (1:25-cv-00240-ACR) denying the government's motion to stay her preliminary injunction pending appeal. Reyes rejected the Justice Department's claim that she modified the injunction at a Dec. 17 emergency hearing when barring the Pentagon from forcing transgender plaintiffs to serve in their birth sex, writing that 'there is nothing to appeal' and that the earlier policy permitting service in self-identified gender remains in force. The order comes two days before plaintiffs are scheduled to return to duty Monday and nine days before trial.",
+   "why": "Keeps protections for transgender service members intact heading into Monday's return to duty and next month's trial.",
+   "impact": 3,
+   "topic": "court",
+   "region": "U.S.",
+   "time": "2026-12-26T13:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. District Court (D.D.C.)",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.276845/gov.uscourts.dcd.276845.209.0.pdf"
+  },
+  {
+   "id": "2026-12-26-yemen-taiz-school-drone-strike-ras-isa",
+   "section": "news",
+   "text": "A Houthi drone strike killed seven civilians and wounded 60 at a Yemen school sheltering displaced people, government and medical sources said.",
+   "detail": "A military spokesperson for Yemen's internationally recognized government and two medical workers in Taiz told Reuters the attack hit a school housing people displaced by fighting on the city's outskirts. Reuters could not independently verify the strike's origin, and the Houthis did not immediately comment. Separately Saturday, the Saudi-led coalition said it 'took action' against four vessels accused of smuggling vital resources to Houthi-held Ras Isa port without United Nations Verification and Inspection Mechanism (UNVIM) permits; Houthi-run Al-Masirah TV also reported Saudi strikes on Sanaa.",
+   "why": "Deepens civilian casualties around contested Taiz while tightening the maritime standoff at Yemen's key Red Sea oil terminal.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-26T11:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/seven-killed-strike-school-yemens-taiz-medical-sources-say-2026-12-26/"
+  },
+  {
+   "id": "2026-12-26-us-air-force-tankers-land-florida-cuba",
+   "section": "news",
+   "text": "More than a dozen U.S. Air Force refueling tankers flew to Florida as tensions over possible military action against Cuba rose.",
+   "detail": "Open-source flight-tracking data cited by the Miami Herald showed at least eight KC-135 Stratotankers landing at MacDill Air Force Base in Tampa and eight KC-46A Pegasus tankers arriving at Cecil Airport in Jacksonville on Friday and Saturday. An E-3 Sentry airborne command and radar plane also flew over South Florida. The Pentagon has not publicly explained the flights. The movements follow Thursday's sighting of the USS Hershel 'Woody' Williams off Cuba's coast and President Trump's remarks that he would decide within a couple of weeks on potential action against Havana.",
+   "why": "Points to visible U.S. air-mobility positioning in Florida alongside the naval presence off Cuba, though officials have not confirmed its purpose.",
+   "impact": 3,
+   "topic": "security",
+   "region": "U.S.",
+   "time": "2026-12-26T10:46:00-05:00",
+   "time_known": true,
+   "source": "Miami Herald",
+   "url": "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318737474.html"
+  },
+  {
+   "id": "2026-12-26-iraq-security-forces-highest-alert-kataib-hezbollah",
+   "section": "news",
+   "text": "Iraq placed all military and security forces on highest alert nationwide after Kataib Hezbollah warned residents near the U.S. Embassy in Baghdad.",
+   "detail": "Iraq's Security Media Cell ordered military and security units nationwide to raise alert and combat readiness to the highest level and intensify intelligence efforts on Saturday. The order came after Iran-backed militia Kataib Hezbollah warned residents near the U.S. Embassy in Baghdad to move away and threatened business partners of Prime Minister Ali al-Zaidi, who has been working to bring armed groups under state control. Interior Minister Yasser al-Maliki directed additional security forces to deploy across Baghdad.",
+   "why": "Heightens the risk of armed clashes in Baghdad and threats against U.S. diplomatic facilities amid the wider Iran-linked regional conflict.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-26T09:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/iraq-puts-security-forces-highest-alert-nationwide-after-kataib-hezbollah-2026-12-26/"
+  },
+  {
+   "id": "2026-12-26-riyadh-houthi-missile-debris-kills-two",
+   "section": "news",
+   "text": "Falling debris from an intercepted Houthi missile killed two women and wounded 24 people in Saudi Arabia's Riyadh region, authorities said.",
+   "detail": "Saudi Civil Defense said the two women killed were Syrian and Egyptian nationals and that the 24 wounded included eight Saudi citizens. The deaths are the first reported in Riyadh since October. Houthi military spokesperson Yahya Saree said the group carried out three military operations against Saudi Arabia on Saturday, two targeting the capital, claiming direct hits.",
+   "why": "Brings the first reported fatalities in the Saudi capital in two months as cross-border Houthi-Saudi fighting intensifies.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-26T09:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+  },
+  {
+   "id": "2026-12-26-nigeria-bauchi-christmas-crowd-crush",
+   "section": "news",
+   "text": "At least 20 women died in a crowd crush at a Christmas food distribution in Nigeria's Bauchi state, the governor and police said.",
+   "detail": "Bauchi State Gov. Bala Mohammed said the crowd broke through a gate at the state government house on Saturday while gathered to receive Christmas food handouts. It is Nigeria's second deadly holiday food-distribution crush in two days, after at least 19 people died Friday in a separate stampede in the southern city of Calabar.",
+   "why": "Marks at least 39 deaths in two Nigerian food-handout crushes in 48 hours amid severe economic strain.",
+   "impact": 3,
+   "topic": "disaster",
+   "region": "World",
+   "time": "2026-12-26T08:45:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/christmas-crowd-crush-kills-least-20-northern-nigeria-governor-says-2026-12-26/"
+  },
+  {
+   "id": "2026-12-26-hhs-covid-device-euas-terminate",
+   "section": "health",
+   "text": "Federal emergency use authorizations for COVID-19 diagnostic tests, respirators and medical devices terminated Saturday under a June HHS determination.",
+   "detail": "Per the Department of Health and Human Services notice (Docket No. HHS-ASPR-2026-0200, published June 30) and FDA guidance, three emergency use authorization declarations issued during the COVID-19 pandemic ended effective Dec. 26, 2026. The termination covers remaining EUA-authorized SARS-CoV-2 in vitro diagnostic tests, personal respiratory protective devices, and other medical devices, which are no longer authorized for distribution or emergency use under those declarations unless they have full FDA clearance or approval.",
+   "why": "Closes out the last federal pandemic-era device emergency authorizations nationwide, affecting hospitals, labs and manufacturers relying on EUA status.",
+   "impact": 3,
+   "topic": "health",
+   "region": "U.S.",
+   "time": "2026-12-26T06:00:00-05:00",
+   "time_known": false,
+   "source": "Federal Register (HHS)",
+   "url": "https://public-inspection.federalregister.gov/2026-13373.pdf"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 8
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-26-pointclickcare-security-incident-ehr-outage",
+   "section": "tech",
+   "text": "PointClickCare confirmed a security incident caused the Senior Care EHR outage affecting nursing homes since Christmas Day.",
+   "detail": "In a 2:07 p.m. EST status update Saturday, PointClickCare said external cybersecurity consultants completed required checks after the company took its Senior Care electronic health record platform offline Friday over suspicious activity. The firm began bringing the platform back online in phases while monitoring performance and security; it did not disclose whether patient data was accessed.",
+   "why": "Disrupts electronic records workflows at long-term care facilities during the holiday weekend.",
+   "impact": 2,
+   "topic": "tech",
+   "region": "U.S.",
+   "time": "2026-12-26T14:07:00-05:00",
+   "time_known": true,
+   "source": "PointClickCare",
+   "url": "https://status.pointclickcare.com/"
+  }
+ ],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-30",
+   "when": "2:00 p.m. ET",
+   "text": "Minutes of the Fed's Dec. 8-9 meeting, 2:00 p.m. ET.",
+   "detail": "Release date and time per the Federal Reserve Board's December 2026 calendar.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "when": "Bond market early close 2:00 p.m. ET",
+   "text": "U.S. bond market's recommended early close is 2:00 p.m. ET on New Year's Eve; U.S. stock markets trade a full day.",
+   "detail": "Bond-market early close per SIFMA's holiday schedule for New Year's Day 2026/2027; NYSE Group's holiday calendar lists no early close for Dec. 31.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "when": "Closed",
+   "text": "U.S. stock and bond markets closed for New Year's Day.",
+   "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's holiday schedule for New Year's Day 2026/2027.",
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-26-evening",
+   "date": "2026-12-26",
+   "edition": "evening",
+   "count": 8,
+   "lead": "Israel struck Hezbollah military chief of staff Bilal Abu Issa near Beirut, with initial Israeli assessments indicating he was likely killed."
+  },
+  {
    "key": "2026-12-26-morning",
    "date": "2026-12-26",
    "edition": "morning",
@@ -1219,5 +1226,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-26T05:37:25-05:00"
+ "updated": "2026-12-26T16:37:55-05:00"
 }

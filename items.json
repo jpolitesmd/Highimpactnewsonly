@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:37:54-05:00",
+  "updated": "2026-12-27T05:50:00-05:00",
   "items": [
     {
       "id": "2026-12-26-israel-gaza-strikes-kill-eight",
@@ -32106,6 +32106,99 @@
         "consumer-health"
       ],
       "added_at": "2026-12-23T16:45:00-05:00"
+    },
+    {
+      "id": "2026-12-27-hezbollah-confirms-bilal-abu-issa-killed",
+      "impact": 3,
+      "region": "World",
+      "world_region": "mideast",
+      "section": "news",
+      "topic": "war",
+      "thread": "iran-war",
+      "text": "Hezbollah confirmed that an Israeli strike south of Beirut killed its military chief of staff, Bilal Abu Issa.",
+      "detail": "Hezbollah said Sunday that Abu Issa, whose full name was Mohammed Ali Sharf, was killed in Saturday's strike in the Mount Lebanon area, the closest Israeli attack to Beirut since the June ceasefire. The Israeli military said the strike was based on precise intelligence and \"intended to remove an immediate threat to Israeli civilians and IDF troops.\" On Sunday, Israel carried out a series of airstrikes in Lebanon's eastern Bekaa Valley, including two on a building in Nabi Chit after its first evacuation warning in Lebanon since early September, and more than 17 airstrikes on the nearby Shaara Heights, security sources told Reuters; two civil defense personnel were wounded. Lebanese President Joseph Aoun called the weekend strikes \"a dangerous escalation and a flagrant violation of Lebanon's sovereignty.\" Hezbollah suspended its sit-in outside Beirut's airport to prepare for Abu Issa's funeral.",
+      "why": "Confirms the death of Hezbollah's military chief and follows with new Israeli strikes in the Bekaa Valley, testing the June ceasefire.",
+      "time": "2026-12-27T02:12:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/",
+      "tags": [
+        "israel",
+        "hezbollah",
+        "lebanon",
+        "bekaa",
+        "bilal-abu-issa",
+        "middle-east"
+      ],
+      "added_at": "2026-12-27T05:50:00-05:00"
+    },
+    {
+      "id": "2026-12-26-appeals-court-tohono-oodham-border-wall-injunction",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "court",
+      "text": "A federal appeals court temporarily barred the government from crossing or occupying Tohono O'odham Nation lands outside the border strip for wall construction.",
+      "detail": "A per curiam order filed Dec. 26 by the U.S. Court of Appeals for the D.C. Circuit in Tohono O'odham Nation v. Mullin (No. 26-5306) entered an administrative injunction against the government's \"traversing, or its temporary or permanent occupation of, Nation lands outside the Roosevelt Reservation or rights of way granted by the Nation.\" The court said the order gives it time to get briefing and consider the Nation's emergency motion for an injunction pending appeal, and does not reflect any decision on the merits; Judge Katsas dissented. The government must respond by 5 p.m. Dec. 28, with any reply due Dec. 29. The order came a day before DHS had said construction would begin; DHS had issued a Dec. 23 waiver tied to a planned 62-mile wall along the reservation.",
+      "why": "Temporarily halts disputed border-wall activity on a tribal nation's lands in Arizona while the appeals court weighs the case.",
+      "time": "2026-12-26T20:29:00-05:00",
+      "time_known": false,
+      "source": "U.S. Court of Appeals for the D.C. Circuit",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cadc.43527/gov.uscourts.cadc.43527.01208921530.0.pdf",
+      "tags": [
+        "courts",
+        "border-wall",
+        "tohono-oodham",
+        "dhs",
+        "arizona",
+        "dc-circuit"
+      ],
+      "added_at": "2026-12-27T05:50:00-05:00"
+    },
+    {
+      "id": "2026-12-26-dominican-republic-seizes-cuba-bound-diesel",
+      "impact": 3,
+      "region": "World",
+      "world_region": "americas",
+      "section": "news",
+      "topic": "diplomacy",
+      "thread": "cuba-tensions",
+      "text": "The Dominican Republic seized 70,200 gallons of diesel bound for Cuba from the ship MV Grace, with two U.S. agencies helping inspect the containers.",
+      "detail": "The Dominican Ministry of Industry, Commerce and Mipymes said Saturday that it and the CECCOM fuel-control corps, with prosecutors, seized 10 containers holding 70,200 gallons of diesel linked to the Comoros-flagged MV Grace, which entered the port of Haina in international transit with Cuba as its declared destination. The ministry said the cargo had altered seals that did not match the manifest and was valued at about 31.6 million pesos, and that the inspection was carried out with support from Dominican customs, U.S. Homeland Security Investigations and U.S. Customs and Border Protection. The seizure comes as U.S. pressure on Cuba has cut off most of the island's fuel imports.",
+      "why": "Adds to the squeeze on Cuba's fuel supply, with U.S. agencies involved, amid rising tension over possible U.S. military action.",
+      "time": "2026-12-26T17:54:00-05:00",
+      "time_known": false,
+      "source": "Dominican Ministry of Industry, Commerce and Mipymes",
+      "url": "https://micm.gob.do/micm-y-ceccom-decomisan-70200-galones-de-diesel-con-destino-a-cuba/",
+      "tags": [
+        "cuba",
+        "dominican-republic",
+        "fuel",
+        "diesel",
+        "sanctions"
+      ],
+      "added_at": "2026-12-27T05:50:00-05:00"
+    },
+    {
+      "id": "2026-12-26-american-dream-mall-shot-fired",
+      "impact": 2,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "crime",
+      "text": "A gunman fired at least one shot inside New Jersey's crowded American Dream mall Saturday night, and no injuries were reported.",
+      "detail": "New Jersey State Police said they received multiple 911 calls from patrons at about 7:35 p.m. Saturday, and shoppers were told to shelter in place. Based on the preliminary investigation, three men were together near JD Sports on the lower level when one produced a firearm and discharged at least one round, then the three fled, police said. Troopers and local and county officers cleared the mall, and at about 12:37 a.m. the building was cleared and the suspect was determined to be gone. No detailed description of the suspects had been released early Sunday.",
+      "why": "Disrupted post-Christmas shopping at one of the largest malls in the country and prompted a hours-long police search.",
+      "time": "2026-12-26T19:35:00-05:00",
+      "time_known": true,
+      "source": "NBC New York",
+      "url": "https://www.nbcnewyork.com/news/local/large-police-presence-at-american-dream-mall-in-new-jersey/6588797/",
+      "tags": [
+        "new-jersey",
+        "american-dream",
+        "shooting",
+        "east-rutherford"
+      ],
+      "added_at": "2026-12-27T05:50:00-05:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "events": [
   {
    "date": "2026-12-30",
@@ -79,6 +79,15 @@
    ]
   },
   {
+   "date": "2027-01-06",
+   "when": "After the close",
+   "text": "Constellation Brands reports fiscal third-quarter results after the close; conference call 8:00 a.m. ET on Jan. 7.",
+   "detail": "Results posted after the close Jan. 6 and conference call at 8:00 a.m. ET Jan. 7, per Constellation Brands' Dec. 10 announcement.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
    "date": "2027-01-07",
    "when": "10:00 a.m. ET",
    "text": "December ISM Services PMI, 10:00 a.m. ET.",
@@ -94,6 +103,15 @@
    "text": "December jobs report (Employment Situation), 8:30 a.m. ET.",
    "detail": "Release date and time per the BLS January 2027 schedule.",
    "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "when": "10:00 a.m. ET",
+   "text": "University of Michigan preliminary January consumer sentiment, 10:00 a.m. ET.",
+   "detail": "Preliminary January release date per the University of Michigan Surveys of Consumers schedule; releases are at 10:00 a.m. ET.",
    "tags": [
     "markets"
    ]

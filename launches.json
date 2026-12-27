@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:31:00-05:00",
+  "updated": "2026-12-27T16:40:00-05:00",
   "block": {
     "start": "2026-12-21",
     "end": "2027-01-03",
@@ -14,8 +14,7 @@
       "rocket": "Falcon 9",
       "mission": "USSF-494",
       "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
-      "url": "https://www.spacex.com/launches/ussf494",
-      "note": "SpaceX page header shows Dec. 29; body text still references Dec. 27."
+      "url": "https://www.spacex.com/launches/ussf494"
     },
     {
       "date": "2027-01-02",

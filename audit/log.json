@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "audits": [
     {
       "run": "2026-09-29T21:41:09-04:00",
@@ -794,6 +794,31 @@
       ],
       "checklist_change": "Expanded Crypto/SEC bullet (All tasks) to check home.treasury.gov/news/press-releases and banking regulators for non-sanctions crypto/stablecoin final rules (Dec. 23 GENIUS Act final rule miss); expanded Next steps bullet (All tasks) to include appellate rulings on previously reported candidate disqualifications (>3 days later, Dec. 23 Nigeria Atiku miss). Kept at 20 active bullet lines.",
       "not_missed_notes": "Strong overall Dec. 23–24 coverage (35 items Dec. 23, 31 Dec. 24): Farm Bill H.R. 11270 signed, SNAP EO, U.S.-China Busan trade truce extension, PCE 3.8%/core 3.4%, Russia-Ukraine Christmas ceasefire & strikes, Basra/Sohar/Shinas tanker & tug strikes, Somali refugee deportation deadline & Boston TRO, ICE locator TRO, China chip export-controls reversal, offshoring memo, Cuba remarks, Pentagon military deportation flights, Starship catch, Cybercab delivery, Philippine VP Sotto confirmation, Spain PP-Vox parliament takeover, Japan DRP dissolution, Kenya Ebola-free, Shanxi plant explosion, Kinshasa floods, Qambar Khel bombing, Taiz fighting, Meta smart glasses Dutch ban."
+    },
+    {
+      "run": "2026-12-26T21:40:00-05:00",
+      "day": "2026-12-24 (morning + evening) + 2026-12-25 (morning + evening)",
+      "missed": [
+        {
+          "id": "2026-12-23-judge-mcfadden-voids-ed-ies-research-cuts",
+          "impact": 3,
+          "should_have_caught": "morning (Dec. 24)",
+          "reason": "D.D.C. Judge Trevor N. McFadden ruled Dec. 23, 2026 (reported Dec. 23-24) that the U.S. Department of Education violated the APA when it cancelled/cut back 11 national education studies at the Institute of Education Sciences (IES), ended its outside grant peer-review contract, and stopped processing restricted-use data applications. Set aside the actions and ordered a two-month remediation update (Public Citizen https://www.citizen.org/news/court-holds-that-trump-administration-illegally-cut-education-research/; IHEP https://www.ihep.org/press/federal-court-rules-in-favor-of-ihep-in-lawsuit-over-cuts-to-education-research/; CASRAI https://casrai.org/news/ies-mcfadden-education-research-cuts-ruling-2026). Never run."
+        },
+        {
+          "id": "2026-12-23-judge-sooknanan-vacates-ed-fscs-grant-priorities",
+          "impact": 3,
+          "should_have_caught": "morning (Dec. 24)",
+          "reason": "D.D.C. Judge Sparkle L. Sooknanan ruled Dec. 23, 2026 (Bloomberg Law Dec. 24) vacating the Education Department's new funding priorities used to unlawfully discontinue 13 multi-year Full-Service Community Schools grants (including Duke University and University of Maryland, Baltimore) without required notice-and-comment procedures (https://news.bloomberglaw.com/federal-contracting/judge-vacates-us-education-departments-grant-cancellations-move; CASRAI https://casrai.org/news/education-department-grant-continuation-ruling-sooknanan-2026). Never run."
+        }
+      ],
+      "near_misses": [
+        "2026-12-24 China launched a four-day 'special maritime law enforcement operation' east of Taiwan (Reuters, Taipei Times/CGA, SCMP, Bloomberg); we covered only its Dec. 26 conclusion (2026-12-26-china-concludes-taiwan-maritime-operation, impact 2).",
+        "2026-12-25 Kyrgyzstan curbed economic activity and electricity use to tackle a fuel 'crisis' (Reuters https://www.reuters.com/business/energy/kyrgyzstan-curbs-economic-activity-power-use-tackle-fuel-crisis-2026-12-25/).",
+        "2026-12-24 China released its annual 2026 WTO compliance report accusing the U.S. of violating WTO obligations (Reuters, SCIO)."
+      ],
+      "checklist_change": "Expanded Federal district courts bullet (All tasks) to include Bloomberg Law (news.bloomberglaw.com), citizen.org, and APA grant/research vacatur queries ('unlawfully'+'grants', 'arbitrary and capricious', 'set aside') after missing two Dec. 23/24 D.D.C. Education Department rulings (McFadden IES cuts; Sooknanan 13 FSCS grants). Added holiday-hiatus fallback (Reuters World News Summary) to the Daily roundup bullet. Kept at 20 active bullet lines.",
+      "not_missed_notes": "Strong overall Dec. 24–25 coverage (42 items Dec. 24, 27 Dec. 25): Farm Bill aftermath, Trump offshoring memo, China chip export bill pledge, ICE detainee locator TRO, Pentagon ICE deportation flights, Cuba remarks & USS Hershel 'Woody' Williams off Cuba (Dec. 26), Sohar/Shinas/Al Jubail tanker strikes, Houthi missile & Taiz fighting, Russia-Ukraine ceasefire violations & Kyiv strike, Finland Kh-101 cruise missile & aircraft probe, Japan FY2027 budget & MynaPortal hack, South Korea customs AI hack, Coinbase bug, Congo Ebola 44→7,000+, Kinshasa floods, Qambar Khel bombing, Calabar stampede, Amsterdam Meta glasses ban, NY data-center law, Kenya health-deal appeal, Turkey S-400 transfer/denial, Trinidad-Cuba downgrade."
     }
   ]
 }

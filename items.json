@@ -1,6 +1,156 @@
 {
-  "updated": "2026-12-28T05:40:00-05:00",
+  "updated": "2026-12-28T16:45:00-05:00",
   "items": [
+    {
+      "id": "2026-12-28-oil-falls-despite-cuba-strike",
+      "impact": 2,
+      "region": "U.S.",
+      "section": "money",
+      "topic": "markets",
+      "text": "Oil prices fell more than $1 a barrel Monday, shaking off a brief spike after the U.S. strike on Cuba.",
+      "detail": "Investors weighed the chances of a U.S.-Iran diplomatic breakthrough, Reuters reported, outweighing the brief jump that followed the strike on Havana.",
+      "why": "Shows markets so far see the Cuba strike as limited, keeping a lid on fuel prices.",
+      "time": "2026-12-28T14:30:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/",
+      "tags": [
+        "oil",
+        "markets",
+        "cuba"
+      ],
+      "added_at": "2026-12-28T16:45:00-05:00"
+    },
+    {
+      "id": "2026-12-28-leverkusen-building-collapse",
+      "impact": 2,
+      "region": "World",
+      "section": "news",
+      "topic": "disaster",
+      "text": "A four-story apartment building in Leverkusen, Germany, collapsed early Monday, killing at least two people and leaving 10 missing.",
+      "detail": "The building in the Alkenrath district collapsed at about 3:30 a.m. local time for reasons not yet known, the fire brigade said. North Rhine-Westphalia Interior Minister Herbert Reul said four people had been rescued so far and indicated the collapse may have been caused by an explosion on an upper floor. Criminal police opened an investigation, and about 300 emergency workers were at the scene.",
+      "why": "One of Germany's deadliest building collapses in years, with a search still under way.",
+      "time": "2026-12-28T14:02:00-05:00",
+      "time_known": false,
+      "source": "dpa",
+      "url": "https://dpa-international.com/general-news/urn:newsml:dpa.com:20090101:261228-930-211278/",
+      "tags": [
+        "germany",
+        "leverkusen",
+        "building-collapse"
+      ],
+      "added_at": "2026-12-28T16:45:00-05:00"
+    },
+    {
+      "id": "2026-12-28-democrats-vow-war-powers-votes-cuba",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "congress",
+      "thread": "cuba-tensions",
+      "text": "War Powers Resolutions to end the Cuba strikes will move swiftly once Democrats take control of Congress on Jan. 3, Sen. Tim Kaine said Monday.",
+      "detail": "Kaine (D-Va.), a member of the Armed Services and Foreign Relations committees, called the strikes a \"foolish and illegal war\" and said \"Cuba does not pose an imminent threat against the United States.\" He said the new Democratic majorities would also move to cut off Pentagon funding for unauthorized wars and hold public hearings with administration officials. Senate Democratic leader Chuck Schumer said Congress was not consulted before the strikes, and Republican Sen. Mike Lee of Utah asked why no declaration of war was sought.",
+      "why": "Sets up an early test of the incoming Democratic Congress's power to limit military action by the president.",
+      "time": "2026-12-28T12:00:00-05:00",
+      "time_known": false,
+      "source": "Sen. Tim Kaine",
+      "url": "https://www.kaine.senate.gov/press-releases/kaine-statement-on-trumps-foolish-and-illegal-war-against-cuba",
+      "tags": [
+        "cuba",
+        "war-powers",
+        "congress",
+        "kaine",
+        "schumer"
+      ],
+      "added_at": "2026-12-28T16:45:00-05:00"
+    },
+    {
+      "id": "2026-12-28-trump-signs-kayleighs-law",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "law",
+      "text": "Kayleigh's Law, which gives victims of federal violent and sex crimes lifelong no-contact orders against their abusers, was signed by President Trump on Monday.",
+      "detail": "The law (H.R. 8481) requires federal judges to issue a permanent no-contact order at sentencing that bars a defendant convicted of a crime involving violence or sexual abuse from contacting the victim directly or indirectly, even after prison, probation or supervised release ends, and no fee can be charged to the victim. It is named for Kayleigh Kozak, whose protections from her convicted abuser ended when his probation did. Trump also signed H.R. 9237, the Major Richard Star Take Care of America's Veterans Act, covering veterans' compensation, health care, education and survivor benefits.",
+      "why": "Creates a uniform federal standard for lifetime protection orders in federal cases, where state rules vary.",
+      "time": "2026-12-28T12:00:00-05:00",
+      "time_known": false,
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/",
+      "tags": [
+        "kayleighs-law",
+        "victims",
+        "veterans",
+        "law-signed"
+      ],
+      "added_at": "2026-12-28T16:45:00-05:00"
+    },
+    {
+      "id": "2026-12-28-fda-ends-covid-device-euas",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "health",
+      "health_beat": "policy",
+      "topic": "health",
+      "text": "All COVID-19 medical device emergency use authorizations, including tests and respirators, are no longer in effect, the FDA said Monday.",
+      "detail": "The HHS declarations authorizing emergency use of COVID-19 tests, personal respiratory protective devices and other medical devices were terminated effective Dec. 26, 2026, after the HHS secretary determined on June 29 that the circumstances justifying them no longer exist. The FDA said it is updating its COVID-19 EUA pages and pointed manufacturers to its transition guidance for returning to normal operations.",
+      "why": "Ends a pandemic-era pathway that let COVID tests and devices reach the market without full FDA clearance.",
+      "time": "2026-12-28T12:00:00-05:00",
+      "time_known": false,
+      "source": "FDA",
+      "url": "https://www.fda.gov/medical-devices/emergency-use-authorizations-medical-devices/covid-19-emergency-use-authorizations-medical-devices",
+      "tags": [
+        "fda",
+        "covid-19",
+        "eua",
+        "medical-devices"
+      ],
+      "added_at": "2026-12-28T16:45:00-05:00"
+    },
+    {
+      "id": "2026-12-28-cuba-severs-diplomatic-ties-us",
+      "impact": 5,
+      "region": "World",
+      "section": "news",
+      "topic": "conflict",
+      "thread": "cuba-tensions",
+      "text": "Cuba severed its remaining diplomatic ties with the United States on Monday, ordering American diplomats out and halting deportation flights after the U.S. strike on Havana.",
+      "detail": "Foreign Minister Bruno Rodríguez Parrilla announced at a press conference in Havana that Cuba would expel U.S. diplomats and stop accepting deportation flights of Cuban nationals, saying Cuba \"has every right to defend its independence, its sovereignty and its territorial integrity.\" He denied that Cuba was developing weapons to attack the U.S. President Miguel Díaz-Canel said one person was wounded and infrastructure was damaged in the strike, and said his government wants to avoid escalation but would \"respond forcefully\" to any attack. Speaking Monday, President Trump said the targeted Cuban drone and missile systems posed a threat and warned that \"we may go all the way,\" adding, \"We're not finished.\" Germany demanded an explanation from the U.S., according to the Associated Press.",
+      "why": "The most dramatic break in U.S.-Cuba relations in decades, cutting off diplomatic channels and deportation cooperation as Trump signals more strikes are possible.",
+      "time": "2026-12-28T09:00:00-05:00",
+      "time_known": false,
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/28/cuba-suspends-diplomatic-relations-with-the-us-01228251",
+      "tags": [
+        "cuba",
+        "havana",
+        "diplomacy",
+        "deportations",
+        "trump",
+        "rodriguez"
+      ],
+      "added_at": "2026-12-28T16:45:00-05:00"
+    },
+    {
+      "id": "2026-12-28-japan-executes-sagamihara-attacker",
+      "impact": 2,
+      "region": "World",
+      "section": "news",
+      "topic": "crime",
+      "text": "Satoshi Uematsu, who killed 19 residents of a Japanese care home for people with intellectual disabilities in 2016, was executed Monday, Japan's Justice Ministry said.",
+      "detail": "Uematsu, 36, stabbed residents at the Tsukui Yamayuri-en facility in Sagamihara, Kanagawa Prefecture, in July 2016, killing 19 and injuring 26. He was sentenced to death in March 2020. A second death-row inmate was also executed Monday.",
+      "why": "Closes the case of Japan's deadliest mass killing since World War II.",
+      "time": "2026-12-27T22:36:00-05:00",
+      "time_known": false,
+      "source": "Jiji Press",
+      "url": "https://www.nippon.com/en/articles/-/59615",
+      "tags": [
+        "japan",
+        "execution",
+        "sagamihara"
+      ],
+      "added_at": "2026-12-28T16:45:00-05:00"
+    },
     {
       "id": "2026-12-28-us-strikes-cuba-havana-naval-shipyard",
       "impact": 5,

@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-28-evening",
+   "date": "2026-12-28",
+   "edition": "evening",
+   "count": 6,
+   "lead": "Cuba severed its remaining diplomatic ties with the United States on Monday, ordering American diplomats out and halting deportation flights after the U.S. strike on Havana."
+  },
+  {
    "key": "2026-12-28-morning",
    "date": "2026-12-28",
    "edition": "morning",
@@ -1247,5 +1254,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-28T05:33:21-05:00"
+ "updated": "2026-12-28T16:32:29-05:00"
 }

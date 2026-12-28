@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-28",
+ "edition": "evening",
+ "subject": "Monday, Dec 28 - Evening edition",
+ "published": "2026-12-28T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-28-cuba-severs-diplomatic-ties-us",
+   "section": "news",
+   "text": "Cuba severed its remaining diplomatic ties with the United States on Monday, ordering American diplomats out and halting deportation flights after the U.S. strike on Havana.",
+   "detail": "Foreign Minister Bruno Rodríguez Parrilla announced at a press conference in Havana that Cuba would expel U.S. diplomats and stop accepting deportation flights of Cuban nationals, saying Cuba \"has every right to defend its independence, its sovereignty and its territorial integrity.\" He denied that Cuba was developing weapons to attack the U.S. President Miguel Díaz-Canel said one person was wounded and infrastructure was damaged in the strike, and said his government wants to avoid escalation but would \"respond forcefully\" to any attack. Speaking Monday, President Trump said the targeted Cuban drone and missile systems posed a threat and warned that \"we may go all the way,\" adding, \"We're not finished.\" Germany demanded an explanation from the U.S., according to the Associated Press.",
+   "why": "The most dramatic break in U.S.-Cuba relations in decades, cutting off diplomatic channels and deportation cooperation as Trump signals more strikes are possible.",
+   "impact": 5,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-28T09:00:00-05:00",
+   "time_known": false,
+   "source": "Politico",
+   "url": "https://www.politico.com/news/2026/12/28/cuba-suspends-diplomatic-relations-with-the-us-01228251"
+  },
+  {
+   "id": "2026-12-28-democrats-vow-war-powers-votes-cuba",
+   "section": "news",
+   "text": "War Powers Resolutions to end the Cuba strikes will move swiftly once Democrats take control of Congress on Jan. 3, Sen. Tim Kaine said Monday.",
+   "detail": "Kaine (D-Va.), a member of the Armed Services and Foreign Relations committees, called the strikes a \"foolish and illegal war\" and said \"Cuba does not pose an imminent threat against the United States.\" He said the new Democratic majorities would also move to cut off Pentagon funding for unauthorized wars and hold public hearings with administration officials. Senate Democratic leader Chuck Schumer said Congress was not consulted before the strikes, and Republican Sen. Mike Lee of Utah asked why no declaration of war was sought.",
+   "why": "Sets up an early test of the incoming Democratic Congress's power to limit military action by the president.",
+   "impact": 3,
+   "topic": "congress",
+   "region": "U.S.",
+   "time": "2026-12-28T12:00:00-05:00",
+   "time_known": false,
+   "source": "Sen. Tim Kaine",
+   "url": "https://www.kaine.senate.gov/press-releases/kaine-statement-on-trumps-foolish-and-illegal-war-against-cuba"
+  },
+  {
+   "id": "2026-12-28-trump-signs-kayleighs-law",
+   "section": "news",
+   "text": "Kayleigh's Law, which gives victims of federal violent and sex crimes lifelong no-contact orders against their abusers, was signed by President Trump on Monday.",
+   "detail": "The law (H.R. 8481) requires federal judges to issue a permanent no-contact order at sentencing that bars a defendant convicted of a crime involving violence or sexual abuse from contacting the victim directly or indirectly, even after prison, probation or supervised release ends, and no fee can be charged to the victim. It is named for Kayleigh Kozak, whose protections from her convicted abuser ended when his probation did. Trump also signed H.R. 9237, the Major Richard Star Take Care of America's Veterans Act, covering veterans' compensation, health care, education and survivor benefits.",
+   "why": "Creates a uniform federal standard for lifetime protection orders in federal cases, where state rules vary.",
+   "impact": 3,
+   "topic": "law",
+   "region": "U.S.",
+   "time": "2026-12-28T12:00:00-05:00",
+   "time_known": false,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/"
+  },
+  {
+   "id": "2026-12-28-fda-ends-covid-device-euas",
+   "section": "health",
+   "text": "All COVID-19 medical device emergency use authorizations, including tests and respirators, are no longer in effect, the FDA said Monday.",
+   "detail": "The HHS declarations authorizing emergency use of COVID-19 tests, personal respiratory protective devices and other medical devices were terminated effective Dec. 26, 2026, after the HHS secretary determined on June 29 that the circumstances justifying them no longer exist. The FDA said it is updating its COVID-19 EUA pages and pointed manufacturers to its transition guidance for returning to normal operations.",
+   "why": "Ends a pandemic-era pathway that let COVID tests and devices reach the market without full FDA clearance.",
+   "impact": 3,
+   "topic": "health",
+   "region": "U.S.",
+   "time": "2026-12-28T12:00:00-05:00",
+   "time_known": false,
+   "source": "FDA",
+   "url": "https://www.fda.gov/medical-devices/emergency-use-authorizations-medical-devices/covid-19-emergency-use-authorizations-medical-devices"
+  },
+  {
+   "id": "2026-12-28-oil-falls-despite-cuba-strike",
+   "section": "money",
+   "text": "Oil prices fell more than $1 a barrel Monday, shaking off a brief spike after the U.S. strike on Cuba.",
+   "detail": "Investors weighed the chances of a U.S.-Iran diplomatic breakthrough, Reuters reported, outweighing the brief jump that followed the strike on Havana.",
+   "why": "Shows markets so far see the Cuba strike as limited, keeping a lid on fuel prices.",
+   "impact": 2,
+   "topic": "markets",
+   "region": "U.S.",
+   "time": "2026-12-28T14:30:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
+  },
+  {
+   "id": "2026-12-28-leverkusen-building-collapse",
+   "section": "news",
+   "text": "A four-story apartment building in Leverkusen, Germany, collapsed early Monday, killing at least two people and leaving 10 missing.",
+   "detail": "The building in the Alkenrath district collapsed at about 3:30 a.m. local time for reasons not yet known, the fire brigade said. North Rhine-Westphalia Interior Minister Herbert Reul said four people had been rescued so far and indicated the collapse may have been caused by an explosion on an upper floor. Criminal police opened an investigation, and about 300 emergency workers were at the scene.",
+   "why": "One of Germany's deadliest building collapses in years, with a search still under way.",
+   "impact": 2,
+   "topic": "disaster",
+   "region": "World",
+   "time": "2026-12-28T14:02:00-05:00",
+   "time_known": false,
+   "source": "dpa",
+   "url": "https://dpa-international.com/general-news/urn:newsml:dpa.com:20090101:261228-930-211278/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 6
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-30",
+   "when": "2:00 p.m. ET",
+   "text": "Minutes of the Fed's Dec. 8-9 meeting, 2:00 p.m. ET.",
+   "detail": "Release date and time per the Federal Reserve Board's December 2026 calendar.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "when": "Bond market early close 2:00 p.m. ET",
+   "text": "U.S. bond market's recommended early close is 2:00 p.m. ET on New Year's Eve; U.S. stock markets trade a full day.",
+   "detail": "Bond-market early close per SIFMA's holiday schedule for New Year's Day 2026/2027; NYSE Group's holiday calendar lists no early close for Dec. 31.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "when": "Closed",
+   "text": "U.S. stock and bond markets closed for New Year's Day.",
+   "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's holiday schedule for New Year's Day 2026/2027.",
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

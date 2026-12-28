@@ -1,53 +1,42 @@
 # X big-story leads
 
-Scan: Sunday, Dec. 27, 2026, about 4:20–4:30 p.m. EST (pre-evening scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's U.S. and Worldwide top 50 trends at about 4:21 p.m. EST and non-retweet X post counts over the prior 24 hours (since Dec. 26, about 4:21 p.m. EST). U.S. trends are almost entirely NFL Sunday (Ravens, Steelers, Jets, Browns, Patriots) and Premier League (Arsenal); Frank Ocean trends worldwide.
+Scan: Monday, Dec. 28, 2026, about 4:28–4:40 a.m. EST (pre-morning scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's U.S. and Worldwide top 50 trends at about 4:29 a.m. EST and non-retweet X post counts over the prior 24 hours.
 
-The only substantive story in the top 50 is again **Cuba**: `Cuba` in Worldwide trends (~1.30M posts), with 253,754 non-retweet posts mentioning Cuba in 24h (**Trending: hard**). Already covered by `2026-12-26-us-warship-spotted-off-cuba`, `2026-12-26-us-air-force-tankers-land-florida-cuba` and `2026-12-26-dominican-republic-seizes-cuba-bound-diesel`; see the confirmed update below.
-
-Already in `items.json` (not repeated as new leads): all Dec. 27 morning items, including `2026-12-27-hezbollah-confirms-bilal-abu-issa-killed` (the X "Hezbollah chief of staff killed near Beirut" story is this same strike).
+**Cuba dominates X:** `Cuba` is the No. 1 U.S. trend and top-3 Worldwide (~1.76M posts), with Havana (~77k), Canel (~47k), Comando Sur, U.S. Southern Command, F-35s, Bay of Pigs and "No New Wars" also trending; Japanese and Korean trends read "precision strike", "military attack", "Havana port" and "Cuba airstrike".
 
 ## New confirmed leads
 
-- **Drone hits Iranian Kurdish opposition camp near Erbil, Iraq**
-  - Confirmed fact: An explosive-laden drone hit a camp belonging to an Iranian Kurdish opposition group northwest of Erbil in Iraq on Sunday, Dec. 27, two security sources told Reuters; it was not clear who launched it or whether anyone was hurt. Iran has repeatedly struck such camps before, accusing the groups of attacks inside Iran.
-  - Original source URL: https://www.reuters.com/business/media-telecom/explosive-laden-drone-hits-iranian-kurdish-opposition-group-camp-iraq-sources-2026-12-27/ (Reuters). Do not attribute it to Iran unless an official or wire source does.
-  - Suggested section: News (`news`) — fits the Iraq high-alert thread (`2026-12-26-iraq-security-forces-highest-alert-kataib-hezbollah`); low U.S. impact unless claimed or casualties are reported
-  - Trending: low — 68 non-retweet posts in 24h on Erbil/Koya drone; not in top 50 trends.
-  - Seen: Dec. 27, 2026, ~4:24 p.m. EST
+- **U.S. strikes military targets in Havana, Cuba (top lead candidate)**
+  - Confirmed fact: President Trump said Monday, Dec. 28, that "at my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program," saying a military facility and naval shipyard in Havana were hit and that "all offensive weapons... have been eliminated and destroyed" (Truth Social post, reported by Reuters). AP's live file reports Cuba's government calls the strike illegal under international law.
+  - Original source URL: https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/ (Reuters); also https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026 (AP live). Check https://www.southcom.mil/ and https://www.war.gov/News/ (or defense.gov) for an official statement, and Cuba's MINREX (https://misiones.cubaminrex.cu/en) for its response. Casualties not confirmed this scan; do not report any until a wire or official source does.
+  - Suggested section: News (`news`) — impact 5 candidate (U.S. military action against a nearby country); updates/supersedes `2026-12-26-us-warship-spotted-off-cuba`, `2026-12-26-us-air-force-tankers-land-florida-cuba`, `2026-12-27-us-lawmakers-warn-against-cuba-strike`. Look for congressional reaction (war powers), and History tab candidate.
+  - Trending: hard — No. 1 U.S. trend (~1.76M posts on Cuba) plus a dozen related trends worldwide; 8,655 non-retweet posts in 24h on "Cuba/Havana strike".
+  - Seen: Dec. 28, 2026, ~4:29 a.m. EST
 
-- **Nor'easter set to hit about 60 million people from North Carolina to Maine (carried from midday, still not in items.json)**
-  - Confirmed fact: The storm is projected to affect about 60 million people in at least 14 states and Washington, D.C., from Sunday night into Tuesday; the National Weather Service issued flood, high wind and coastal flood watches for all 21 New Jersey counties, and New York Gov. Kathy Hochul urged travelers to stay off roads at Monday's peak.
-  - Original source URL: https://forecast.weather.gov/product.php?site=hnx&issuedby=SPD&product=PMD (NWS WPC Short Range Forecast Discussion); Hochul statement should be linked from https://www.governor.ny.gov/news. AP via PBS (https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week) for the 60 million / 14-state figures. Recheck NWS products and any new emergency declarations before publishing.
-  - Suggested section: News (`news`) — Monday-commute / workplace-gossip candidate
-  - Trending: moderate — 1,132 non-retweet posts in 24h on nor'easter/bomb cyclone; not in top 50 trends; carried by AP, USA Today, UPI and PBS.
-  - Seen: Dec. 27, 2026, ~4:26 p.m. EST
+- **Six hurt in "targeted" shooting at California Sikh temple**
+  - Confirmed fact: The San Joaquin County Sheriff's Office said deputies responded shortly after 5 p.m. Sunday, Dec. 27, to a shooting at Gurdwara Sri Guru Hargobind Sahib ji in French Camp, Calif., during a large gathering; six people were hospitalized and one suspect was detained, and the sheriff called it targeted and isolated. Motive unknown.
+  - Original source URL: https://www.cnn.com/2026/12/28/us/california-sikh-temple-shooting-hnk (CNN, citing the sheriff's office); prefer the San Joaquin County Sheriff's Office statement or an AP story if found. Recheck the injury count (Sacramento Bee earlier reported seven wounded).
+  - Suggested section: News (`news`) — workplace-gossip / public-safety candidate
+  - Trending: moderate — "Sikh" (~12.5k) and "French Camp" (~3k) are in U.S. top 50 trends.
+  - Seen: Dec. 28, 2026, ~4:31 a.m. EST
 
-- **Crowd crush before rapper Tiakola's concert in Cameroon kills at least 21 (carried from midday)**
-  - Confirmed fact: At least 21 people died in a crush Saturday, Dec. 26, at a stadium in Yaounde, Cameroon, before a concert by French-Congolese rapper Tiakola, per a provisional toll from the prime minister's office.
-  - Original source URL: https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/ (Reuters)
-  - Suggested section: News (`news`)
-  - Trending: low — 4,995 non-retweet posts in 24h on Cameroon/Yaounde/Tiakola (up from 808 at midday); not in top 50 trends.
-  - Seen: Dec. 27, 2026, ~4:27 p.m. EST
-
-- **Slovakia's Fico flies to Moscow for fifth Putin meeting since invasion (carried from midday)**
-  - Confirmed fact: Slovak Prime Minister Robert Fico flew to Moscow on Sunday, Dec. 27, to meet Vladimir Putin, the main opposition leader said; no readout of the meeting was found this scan.
-  - Original source URL: https://www.reuters.com/world/slovak-pm-fico-heads-moscow-talks-with-putin-opposition-leader-says-2026-12-27/ (Reuters). Check the Kremlin (http://en.kremlin.ru/events/president/news) for a readout.
-  - Suggested section: News (`news`) — low U.S. impact; Russia-Ukraine rule applies (never a lead)
-  - Trending: low — 129 non-retweet posts in 24h; not in top 50 trends.
-  - Seen: Dec. 27, 2026, ~4:27 p.m. EST
+- **Japan executes 2016 Sagamihara care-home killer Satoshi Uematsu**
+  - Confirmed fact: Japan on Monday, Dec. 28, executed two death row inmates, including Satoshi Uematsu, 36, convicted of killing 19 disabled people in a 2016 knife attack at the Tsukui Yamayuri-en care home, the deadliest mass killing in postwar Japan (AP).
+  - Original source URL: https://apnews.com/article/japan-execution-uematsu-65c75528a514399b8cda1f1f2468a556 (AP); Japan's Justice Ministry (https://www.moj.go.jp/) for the official notice.
+  - Suggested section: News (`news`) — low U.S. impact (impact 2)
+  - Trending: moderate — 死刑執行 ("execution carried out") ~49.9k posts in Worldwide trends; 140 English non-retweet posts in 24h.
+  - Seen: Dec. 28, 2026, ~4:32 a.m. EST
 
 ## Confirmed updates to existing `items.json` stories
 
-- **Cuba (`2026-12-26-us-warship-spotted-off-cuba` and related):** Reuters (Dec. 27) now reports Democratic lawmakers and some Republicans voicing alarm over a possible U.S. military move on Cuba; it adds that Reuters verified video of the USS Hershel "Woody" Williams about 7 miles off Playa Covarrubias on Thursday, and that Trump said Rubio had been speaking to Cuba and declined to rule out military action. Source: https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/ (Reuters). Still no confirmed official U.S. military action. Trending: hard — top Worldwide trend, ~254k non-retweet posts in 24h.
-- **Lebanon (`2026-12-27-hezbollah-confirms-bilal-abu-issa-killed`):** Bekaa strike wave from the midday scan still stands (https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/). Trending: moderate — 10,879 non-retweet posts in 24h on Bekaa/Hezbollah; not in top 50 trends.
+- **Sheikh Hasina (`2026-12-27-india-west-bengal-security-sheikh-hasina`):** Hasina reached the Indian side of the Petrapole border Monday and said she was denied entry by Dhaka ("Illegal authority didn't allow me to go"); Reuters reports at least one killed and 20 injured as violence flared in Bangladesh, Bangladesh threatening her arrest, and (exclusive) her son saying she is unlikely to try again until the government changes. Sources: https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/ and https://www.reuters.com/world/asia-pacific/sheikh-hasina-unlikely-attempt-another-return-bangladesh-until-government-2026-12-28/ (Reuters). Trending: hard — "Sheikh Hasina" ~62k U.S./Worldwide trend, "Bangladesh" ~105k, "Petrapole" ~21k; 7,660 non-retweet posts in 24h. Low direct U.S. impact.
+- **Nor'easter (`2026-12-27-east-coast-noreaster-60-million`):** New Jersey Gov. Mikie Sherrill declared a state of emergency for all 21 counties starting at midnight, warning of heavy rain during Monday's morning commute and flooding on saturated ground. Link the governor's release at https://www.nj.gov/governor/news/ (not her X post); NJ.com coverage: https://www.nj.com/weather/2026/12/gov-sherrill-declares-state-of-emergency-ahead-of-monday-noreaster.html. Trending: low — 1,347 non-retweet posts in 24h; not in top 50.
 
 ## Dropped / checked and skipped
 
-- Syria renewing an offer to send troops into Lebanon against Hezbollah — Jerusalem Post, anonymous sources only; no wire or official confirmation.
-- "Trump waives Russia sanctions" X story — refers to an Oct. 16, 2026 executive order, not new.
-- Sen. Slotkin's 18-year Supreme Court term-limits bill — introduced Dec. 22; already in items.json.
-- Putin state-TV remarks on Trump, Zelenskyy remarks on peace talks — routine Russia-Ukraine commentary.
-- Trump AI football video, Bill Kristol and Brandon Tatum posts — commentary or viral.
-- Iran protest anniversary rallies and truckers' strike — no new wire confirmation this scan; recheck.
-- NHC Invest 95L (non-tropical low, low odds), Himachal Pradesh quakes, Jashore clash — low U.S. impact.
-- NFL and Premier League trends, Frank Ocean — below bar.
+- Claim that the U.S. pressed Díaz-Canel and Raúl Castro to accept exile in Turkey — X news summary only; no wire confirmation.
+- Nick Shirley Minnesota daycare fraud anniversary, ICE long-term-resident deportation features, adult estrangement debate — commentary/features, not new events.
+- Japanese yen near intervention levels, S&P 500 bank targets, India export records — no new official action; recheck in markets research.
+- China legged-robot export licenses (from Tuesday) — needs MOFCOM primary confirmation; recheck.
+- Taiwan trend — no new event found beyond Dec. 22–26 PLA patrols.
+- NFL (Cowboys, Jaguars), NHL, NBA trends; Mirra Andreeva exhibition win — below sports bar.

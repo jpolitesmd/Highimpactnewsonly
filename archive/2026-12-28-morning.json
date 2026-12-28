@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-28",
+ "edition": "morning",
+ "subject": "Monday, Dec 28 - Morning edition",
+ "published": "2026-12-28T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-28-us-strikes-cuba-havana-naval-shipyard",
+   "section": "news",
+   "text": "U.S. military strikes hit a naval shipyard in Havana early Monday, which President Trump said were meant to eliminate Cuba's drone and missile program.",
+   "detail": "In a Truth Social post just after 2 a.m. ET, Trump said that \"at my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba,\" and that the strike destroyed \"the Military Facility and Naval Shipyard in the Port of Havana,\" where he said Cuba had been building, assembling and testing attack drones. He called the strike \"completely successful\" and warned that if Cuba made \"any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them.\" Defense Secretary Pete Hegseth said the strikes were led by Southern Command and delivered by F-35 fighter jets, and Trump told Fox News that 32 bombs were dropped. The Federal Aviation Administration banned U.S. airlines from Cuban airspace until Monday afternoon over \"risks associated with ongoing military activity.\" Cuba's government called the attack a violation of international law, and its ambassador to the United Nations, Ernesto Soberon Guzman, called it an \"unacceptable assault on Cuba's sovereignty.\" The Associated Press reported the strikes were the most direct confrontation between the U.S. and Cuba since the failed Bay of Pigs invasion more than six decades ago; no casualties had been confirmed early Monday. AP noted it was not clear that Cuba has the drone and missile program Trump described.",
+   "why": "Marks the first direct U.S. military strike on Cuban territory in more than 60 years and a major escalation after months of U.S. pressure on Havana.",
+   "impact": 5,
+   "topic": "conflict",
+   "region": "U.S.",
+   "time": "2026-12-28T02:05:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026"
+  },
+  {
+   "id": "2026-12-28-sheikh-hasina-turned-back-bangladesh-border",
+   "section": "news",
+   "text": "Ousted Bangladeshi Prime Minister Sheikh Hasina said she was turned back Monday while trying to enter Bangladesh from exile in India.",
+   "detail": "Speaking to reporters at the Petrapole-Benapole border crossing, Hasina said Bangladeshi authorities had \"locked the gates\" and were \"not letting me enter Bangladesh,\" adding, \"I will try again.\" Her supporters clashed with police for a second day; her party claimed at least one person was killed, while the BBC Bengali service reported at least three deaths and about 30 people hospitalized, mostly with bullet injuries. Hasina, 79, faces a death sentence handed down in absentia over the 2024 uprising, and Prime Minister Tarique Rahman's government says she can return only through extradition. At least 26 people have been killed in violence since she announced her return plans in November.",
+   "why": "Ends, for now, a planned return that set off deadly clashes and strained relations between Bangladesh and India.",
+   "impact": 3,
+   "topic": "diplomacy",
+   "region": "World",
+   "time": "2026-12-28T03:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/"
+  },
+  {
+   "id": "2026-12-27-california-sikh-temple-shooting-french-camp",
+   "section": "news",
+   "text": "A shooting at a Sikh temple in French Camp, California, sent six people to the hospital Sunday evening during a large gathering.",
+   "detail": "The San Joaquin County Sheriff's Office said the shooting at Gurdwara Sri Guru Hargobind Sahib ji was reported shortly after 5 p.m. Sunday, when hundreds of people were present. The sheriff's office said it had arrested one suspect and was trying to determine what role that person played in the attack, and investigators believe it was a targeted incident. Details of the victims' injuries were not immediately available. The sheriff's office had initially said seven people were taken to a hospital but later corrected the number to six.",
+   "why": "An attack on a crowded house of worship that rattled the Sikh community in California's Central Valley.",
+   "impact": 3,
+   "topic": "crime",
+   "region": "U.S.",
+   "time": "2026-12-27T17:05:00-05:00",
+   "time_known": false,
+   "source": "Los Angeles Times",
+   "url": "https://www.latimes.com/business/story/2026-12-27/shooting-at-sikh-temple-in-california-6-hospitalized-suspect-detained"
+  },
+  {
+   "id": "2026-12-27-nj-state-of-emergency-noreaster",
+   "section": "news",
+   "text": "A state of emergency covering all 21 New Jersey counties took effect at midnight Monday as a nor'easter brought heavy rain, flooding and high winds.",
+   "detail": "Gov. Mikie Sherrill signed Executive Order No. 38 declaring the emergency, citing forecasts of 1 to 3 inches of rain, wind gusts up to 60 mph and moderate to major coastal flooding, with rivers still high after the Dec. 24 storm. The order lets the state close or reroute roads, order evacuations and call on the National Guard if needed. The governor's office said state offices that require in-person operations would close Monday and the administration would work remotely.",
+   "why": "Puts emergency powers in place for Monday's commute as the storm peaks across the New York metro area.",
+   "impact": 2,
+   "topic": "weather",
+   "region": "U.S.",
+   "time": "2026-12-28T00:00:00-05:00",
+   "time_known": true,
+   "source": "New Jersey Governor's Office",
+   "url": "https://www.nj.gov/infobank/eo/057sherrill/pdf/EO-38.pdf"
+  },
+  {
+   "id": "2026-12-27-trump-will-not-sign-chip-export-bill",
+   "section": "news",
+   "text": "The China chip export-controls bill will become law without his signature, President Trump said Sunday, reversing his pledge to sign it.",
+   "detail": "\"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,\" Trump wrote on Truth Social, calling the Export Controls Modernization Act of 2026 unnecessary and damaging to relations with China. On Thursday he had told NBC News, \"I'm going to sign it.\" A bill becomes law without a signature if the president neither signs nor vetoes it within 10 days, excluding Sundays; NBC News reported the bill was sent to Trump on Dec. 21, giving him until Jan. 1. Congress passed the bill with no opposition. In the same post, Trump wrote that \"almost all chips are made in China (Taiwan!),\" and Taiwan's Foreign Ministry responded Monday that Taiwan and China are not subordinate to each other. China's Foreign Ministry on Monday repeated that Beijing would take \"resolute countermeasures\" if the bill moves forward.",
+   "why": "Lets sweeping new limits on advanced AI chip exports to China take effect while underscoring the president's opposition.",
+   "impact": 3,
+   "topic": "trade",
+   "region": "U.S.",
+   "time": "2026-12-27T16:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+  },
+  {
+   "id": "2026-12-27-serbia-saicic-wins-presidential-election",
+   "section": "news",
+   "text": "Student-backed academic Radomir Saicic won Serbia's early presidential election with 86.6% of the vote in preliminary results after the former ruling party boycotted.",
+   "detail": "The Student List announced Saicic's victory shortly after polls closed Sunday in a race boycotted by ousted strongman Aleksandar Vucic's Serbian Progressive Party. The vote consolidates the student movement's governing takeover after 14 years of Vucic's party's rule and followed deadly Dec. 12 blasts at the Prva Iskra munitions plant near Belgrade.",
+   "why": "Completes the student movement's takeover of Serbia's top offices after Vucic's ouster.",
+   "impact": 3,
+   "topic": "elections",
+   "region": "World",
+   "time": "2026-12-27T15:30:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/serbias-saicic-set-win-presidential-vote-pollster-2026-12-27/"
+  },
+  {
+   "id": "2026-12-27-east-coast-noreaster-60-million",
+   "section": "news",
+   "text": "A powerful nor'easter is projected to hit about 60 million people across 14 East Coast states and Washington, D.C., starting Sunday night.",
+   "detail": "The storm stretches from North Carolina to Maine and is forecast to peak Monday as travelers return from the Christmas holiday weekend. The National Weather Service issued flood, high wind and coastal flood watches for all 21 New Jersey counties, warning that saturated ground from last week's storm raises the risk of flooding and downed trees. New York Gov. Kathy Hochul urged drivers to stay off roads during Monday's peak.",
+   "why": "Threatens widespread flooding, power outages and Monday commute disruptions along the I-95 corridor.",
+   "impact": 3,
+   "topic": "weather",
+   "region": "U.S.",
+   "time": "2026-12-27T13:20:00-05:00",
+   "time_known": true,
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/product.php?site=hnx&issuedby=SPD&product=PMD"
+  },
+  {
+   "id": "2026-12-27-us-lawmakers-warn-against-cuba-strike",
+   "section": "news",
+   "text": "Democratic lawmakers and some Republicans warned against a U.S. military strike on Cuba without congressional approval as a Navy warship operated off the island.",
+   "detail": "Incoming House Speaker Hakeem Jeffries and more than a dozen Democrats, along with some Republicans, said over the weekend that attacking Cuba without Congress's authorization would be illegal and risk another costly war alongside the U.S.-Israel conflict with Iran. Reuters verified video showing the USS Hershel 'Woody' Williams about 7 miles off Playa Covarrubias on Thursday; President Trump said Secretary of State Marco Rubio had been speaking with Cuba and declined to rule out military action.",
+   "why": "Signals bipartisan pushback in Congress ahead of the new House session if the administration weighs force against Havana.",
+   "impact": 3,
+   "topic": "diplomacy",
+   "region": "U.S.",
+   "time": "2026-12-27T12:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/"
+  },
+  {
+   "id": "2026-12-27-ukraine-domestic-missiles-strike-russia",
+   "section": "news",
+   "text": "Ukraine struck a Russian missile-components plant using solely domestically built missiles for the first time, President Volodymyr Zelenskyy said Sunday.",
+   "detail": "Zelenskyy said Ukrainian-made FP-5, Neptune, Sapsan and FP-7 missiles hit the Elektrodetal factory in Russia's Bryansk region, which produces components for Iskander and Kinzhal missiles. Bryansk Gov. Egor Kovalchuk confirmed a missile strike in Karachev killed three people.",
+   "why": "Marks Ukraine's first operational long-range strike inside Russia relying entirely on domestic missiles.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-27T09:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/aerospace-defense/ukraine-strikes-russia-using-only-domestic-missiles-first-time-zelenskiy-says-2026-12-27/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 4
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-30",
+   "when": "2:00 p.m. ET",
+   "text": "Minutes of the Fed's Dec. 8-9 meeting, 2:00 p.m. ET.",
+   "detail": "Release date and time per the Federal Reserve Board's December 2026 calendar.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "when": "Bond market early close 2:00 p.m. ET",
+   "text": "U.S. bond market's recommended early close is 2:00 p.m. ET on New Year's Eve; U.S. stock markets trade a full day.",
+   "detail": "Bond-market early close per SIFMA's holiday schedule for New Year's Day 2026/2027; NYSE Group's holiday calendar lists no early close for Dec. 31.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "when": "Closed",
+   "text": "U.S. stock and bond markets closed for New Year's Day.",
+   "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's holiday schedule for New Year's Day 2026/2027.",
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

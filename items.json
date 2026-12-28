@@ -1,6 +1,120 @@
 {
-  "updated": "2026-12-27T16:40:00-05:00",
+  "updated": "2026-12-28T05:40:00-05:00",
   "items": [
+    {
+      "id": "2026-12-28-us-strikes-cuba-havana-naval-shipyard",
+      "impact": 5,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "conflict",
+      "thread": "cuba-tensions",
+      "text": "U.S. military strikes hit a naval shipyard in Havana early Monday, which President Trump said were meant to eliminate Cuba's drone and missile program.",
+      "detail": "In a Truth Social post just after 2 a.m. ET, Trump said that \"at my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba,\" and that the strike destroyed \"the Military Facility and Naval Shipyard in the Port of Havana,\" where he said Cuba had been building, assembling and testing attack drones. He called the strike \"completely successful\" and warned that if Cuba made \"any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them.\" Defense Secretary Pete Hegseth said the strikes were led by Southern Command and delivered by F-35 fighter jets, and Trump told Fox News that 32 bombs were dropped. The Federal Aviation Administration banned U.S. airlines from Cuban airspace until Monday afternoon over \"risks associated with ongoing military activity.\" Cuba's government called the attack a violation of international law, and its ambassador to the United Nations, Ernesto Soberon Guzman, called it an \"unacceptable assault on Cuba's sovereignty.\" The Associated Press reported the strikes were the most direct confrontation between the U.S. and Cuba since the failed Bay of Pigs invasion more than six decades ago; no casualties had been confirmed early Monday. AP noted it was not clear that Cuba has the drone and missile program Trump described.",
+      "why": "Marks the first direct U.S. military strike on Cuban territory in more than 60 years and a major escalation after months of U.S. pressure on Havana.",
+      "time": "2026-12-28T02:05:00-05:00",
+      "time_known": true,
+      "source": "AP",
+      "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026",
+      "tags": [
+        "cuba",
+        "havana",
+        "trump",
+        "military",
+        "southern-command",
+        "foreign-policy"
+      ],
+      "added_at": "2026-12-28T05:40:00-05:00"
+    },
+    {
+      "id": "2026-12-27-california-sikh-temple-shooting-french-camp",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "crime",
+      "text": "A shooting at a Sikh temple in French Camp, California, sent six people to the hospital Sunday evening during a large gathering.",
+      "detail": "The San Joaquin County Sheriff's Office said the shooting at Gurdwara Sri Guru Hargobind Sahib ji was reported shortly after 5 p.m. Sunday, when hundreds of people were present. The sheriff's office said it had arrested one suspect and was trying to determine what role that person played in the attack, and investigators believe it was a targeted incident. Details of the victims' injuries were not immediately available. The sheriff's office had initially said seven people were taken to a hospital but later corrected the number to six.",
+      "why": "An attack on a crowded house of worship that rattled the Sikh community in California's Central Valley.",
+      "time": "2026-12-27T17:05:00-05:00",
+      "time_known": false,
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-27/shooting-at-sikh-temple-in-california-6-hospitalized-suspect-detained",
+      "tags": [
+        "california",
+        "sikh",
+        "shooting",
+        "french-camp",
+        "san-joaquin"
+      ],
+      "added_at": "2026-12-28T05:40:00-05:00"
+    },
+    {
+      "id": "2026-12-27-nj-state-of-emergency-noreaster",
+      "impact": 2,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "weather",
+      "text": "A state of emergency covering all 21 New Jersey counties took effect at midnight Monday as a nor'easter brought heavy rain, flooding and high winds.",
+      "detail": "Gov. Mikie Sherrill signed Executive Order No. 38 declaring the emergency, citing forecasts of 1 to 3 inches of rain, wind gusts up to 60 mph and moderate to major coastal flooding, with rivers still high after the Dec. 24 storm. The order lets the state close or reroute roads, order evacuations and call on the National Guard if needed. The governor's office said state offices that require in-person operations would close Monday and the administration would work remotely.",
+      "why": "Puts emergency powers in place for Monday's commute as the storm peaks across the New York metro area.",
+      "time": "2026-12-28T00:00:00-05:00",
+      "time_known": true,
+      "source": "New Jersey Governor's Office",
+      "url": "https://www.nj.gov/infobank/eo/057sherrill/pdf/EO-38.pdf",
+      "tags": [
+        "new-jersey",
+        "noreaster",
+        "weather",
+        "emergency",
+        "sherrill"
+      ],
+      "added_at": "2026-12-28T05:40:00-05:00"
+    },
+    {
+      "id": "2026-12-28-sheikh-hasina-turned-back-bangladesh-border",
+      "impact": 3,
+      "region": "World",
+      "world_region": "asia",
+      "section": "news",
+      "topic": "diplomacy",
+      "text": "Ousted Bangladeshi Prime Minister Sheikh Hasina said she was turned back Monday while trying to enter Bangladesh from exile in India.",
+      "detail": "Speaking to reporters at the Petrapole-Benapole border crossing, Hasina said Bangladeshi authorities had \"locked the gates\" and were \"not letting me enter Bangladesh,\" adding, \"I will try again.\" Her supporters clashed with police for a second day; her party claimed at least one person was killed, while the BBC Bengali service reported at least three deaths and about 30 people hospitalized, mostly with bullet injuries. Hasina, 79, faces a death sentence handed down in absentia over the 2024 uprising, and Prime Minister Tarique Rahman's government says she can return only through extradition. At least 26 people have been killed in violence since she announced her return plans in November.",
+      "why": "Ends, for now, a planned return that set off deadly clashes and strained relations between Bangladesh and India.",
+      "time": "2026-12-28T03:00:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/",
+      "tags": [
+        "bangladesh",
+        "india",
+        "sheikh-hasina",
+        "border"
+      ],
+      "added_at": "2026-12-28T05:40:00-05:00"
+    },
+    {
+      "id": "2026-12-27-trump-will-not-sign-chip-export-bill",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "trade",
+      "thread": "trade-tariffs",
+      "text": "The China chip export-controls bill will become law without his signature, President Trump said Sunday, reversing his pledge to sign it.",
+      "detail": "\"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,\" Trump wrote on Truth Social, calling the Export Controls Modernization Act of 2026 unnecessary and damaging to relations with China. On Thursday he had told NBC News, \"I'm going to sign it.\" A bill becomes law without a signature if the president neither signs nor vetoes it within 10 days, excluding Sundays; NBC News reported the bill was sent to Trump on Dec. 21, giving him until Jan. 1. Congress passed the bill with no opposition. In the same post, Trump wrote that \"almost all chips are made in China (Taiwan!),\" and Taiwan's Foreign Ministry responded Monday that Taiwan and China are not subordinate to each other. China's Foreign Ministry on Monday repeated that Beijing would take \"resolute countermeasures\" if the bill moves forward.",
+      "why": "Lets sweeping new limits on advanced AI chip exports to China take effect while underscoring the president's opposition.",
+      "time": "2026-12-27T16:00:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "tags": [
+        "chips",
+        "china",
+        "taiwan",
+        "trade",
+        "export-controls",
+        "trump"
+      ],
+      "added_at": "2026-12-28T05:40:00-05:00"
+    },
     {
       "id": "2026-12-27-east-coast-noreaster-60-million",
       "impact": 3,

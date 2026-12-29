@@ -1,6 +1,180 @@
 {
-  "updated": "2026-12-29T05:35:00-05:00",
+  "updated": "2026-12-29T16:37:28-05:00",
   "items": [
+    {
+      "id": "2026-12-29-un-security-council-cuba",
+      "impact": 4,
+      "region": "World",
+      "world_region": "americas",
+      "section": "news",
+      "topic": "diplomacy",
+      "thread": "cuba-tensions",
+      "text": "UN Secretary-General António Guterres told the Security Council Tuesday that the U.S. strikes on Cuba violated international law.",
+      "detail": "Guterres addressed an emergency Security Council meeting the day after U.S. military strikes hit Cuba, which then severed its remaining diplomatic ties with the United States. He called on all concerned to step back from further military action and urged the U.S. and Cuban governments to maintain direct contact and use diplomatic channels to reduce tensions. He also said Cubans' access to food, medicine, energy and other essential services must be ensured. Guterres noted that the meeting would likely be his final intervention before the Security Council.",
+      "why": "The UN chief's public condemnation adds international pressure on Washington and Havana to avoid further escalation.",
+      "time": "2026-12-29T10:00:00-05:00",
+      "time_known": false,
+      "source": "United Nations",
+      "url": "https://www.un.org/sg/en/content/sg/statements/2026-12-29/secretary-generals-remarks-the-security-council-cuba",
+      "tags": [
+        "cuba",
+        "united-nations",
+        "guterres",
+        "security-council"
+      ],
+      "added_at": "2026-12-29T16:37:28-05:00"
+    },
+    {
+      "id": "2026-12-29-faa-narrows-cuba-flight-restrictions",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "policy",
+      "thread": "cuba-tensions",
+      "text": "The FAA narrowed its restrictions Tuesday on U.S. airlines flying through Cuban airspace, keeping a ban over the island's eastern part.",
+      "detail": "The FAA first barred U.S. carriers from Cuban-controlled airspace early Monday, citing safety risks associated with ongoing military activity. That broader ban was replaced by a narrower restriction covering an area that includes Santiago de Cuba and Guantanamo Bay, lasting until 2 p.m. Eastern time Wednesday. Miami International Airport said all flights between Miami and Cuba have been canceled through Jan. 1. American Airlines said it expects to resume service to Cuba on Jan. 2.",
+      "why": "Canceled flights and rerouting are disrupting holiday travel between the U.S. and Cuba and across the Caribbean.",
+      "time": "2026-12-29T14:00:00-05:00",
+      "time_known": false,
+      "source": "AP",
+      "url": "https://apnews.com/live/cuba-us-strike-attack-trump-protests-12-29-2026",
+      "tags": [
+        "cuba",
+        "faa",
+        "aviation",
+        "travel"
+      ],
+      "added_at": "2026-12-29T16:37:28-05:00"
+    },
+    {
+      "id": "2026-12-29-judge-stays-cftc-single-stock-perpetuals",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "money",
+      "money_beat": "markets",
+      "topic": "court",
+      "text": "The CFTC's approval of single-stock perpetual futures on Kalshi, Coinbase and Bitnomial was put on hold Tuesday by a federal judge.",
+      "detail": "U.S. District Judge Lorna Schofield in Manhattan stayed the Commodity Futures Trading Commission's Nov. 3 approvals while a lawsuit by the Capital Markets Alliance Association proceeds and gave the CFTC seven days to comply. She found that the group was likely to prevail in arguing that the contracts, which have no expiration date, are security-based swaps overseen by the Securities and Exchange Commission. She also said the agency failed to explain why it departed from its previous policy. CFTC Chairman Michael Selig said the commission intends to challenge the ruling in the Second Circuit.",
+      "why": "The temporary order affects trading in leveraged contracts tied to individual stocks while courts decide which regulator oversees them.",
+      "time": "2026-12-29T14:11:00-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/",
+      "tags": [
+        "cftc",
+        "kalshi",
+        "coinbase",
+        "bitnomial",
+        "futures",
+        "courts"
+      ],
+      "added_at": "2026-12-29T16:37:28-05:00"
+    },
+    {
+      "id": "2026-12-29-irs-final-rule-trump-accounts-pilot",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "money",
+      "money_beat": "taxes",
+      "topic": "agencies",
+      "text": "The IRS finalized rules Tuesday for claiming one-time $1,000 government contributions to eligible children's Trump Accounts.",
+      "detail": "The Treasury Department and IRS posted the final regulations for public inspection, with publication in the Federal Register scheduled for Dec. 30. They set out when and how an election for the pilot program contribution is made and the effect of a processed election. The regulations are to take effect 60 days after publication.",
+      "why": "The rules settle the process families use to obtain the federal contribution for an eligible child.",
+      "time": "2026-12-29T08:45:00-05:00",
+      "time_known": true,
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/public-inspection/2026-26575/trump-accounts-contribution-pilot-program",
+      "tags": [
+        "irs",
+        "trump-accounts",
+        "taxes",
+        "children"
+      ],
+      "added_at": "2026-12-29T16:37:28-05:00"
+    },
+    {
+      "id": "2026-12-29-epa-new-hampshire-ozone-vehicle-emissions",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "agencies",
+      "text": "The EPA approved New Hampshire's withdrawal Tuesday from a regional ozone-control program covering northeastern states.",
+      "detail": "The Environmental Protection Agency also conditionally approved the state's request to remove its vehicle emissions inspection and maintenance program as an active control measure from its federal air-quality plan. Governor Kelly Ayotte signed a law in June 2025 repealing the state's vehicle emissions testing program. The EPA said its review found that New Hampshire's emissions would not significantly contribute to ozone problems elsewhere in the Ozone Transport Region.",
+      "why": "The decision removes federal requirements tied to vehicle emissions testing for New Hampshire drivers.",
+      "time": "2026-12-29T12:00:00-05:00",
+      "time_known": false,
+      "source": "EPA",
+      "url": "https://www.epa.gov/newsreleases/after-expedited-process-epa-approves-nh-petition-withdraw-ozone-transport-region-and-0",
+      "tags": [
+        "epa",
+        "new-hampshire",
+        "emissions",
+        "environment"
+      ],
+      "added_at": "2026-12-29T16:37:28-05:00"
+    },
+    {
+      "id": "2026-12-29-fhfa-house-prices-october",
+      "impact": 2,
+      "region": "U.S.",
+      "section": "money",
+      "money_beat": "prices",
+      "topic": "economy",
+      "text": "U.S. house prices fell 0.6% in October from the previous month, the Federal Housing Finance Agency reported Tuesday.",
+      "detail": "The agency's seasonally adjusted House Price Index was up 1.5% from October 2025. September's change was revised to an increase of 0.1% from no change. Monthly changes across nine census divisions ranged from a 2.2% decline in the West South Central division to a 0.3% increase in the East South Central division.",
+      "why": "The index tracks changes in single-family home values across the United States.",
+      "time": "2026-12-29T09:00:00-05:00",
+      "time_known": false,
+      "source": "FHFA",
+      "url": "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year",
+      "tags": [
+        "housing",
+        "fhfa",
+        "prices"
+      ],
+      "added_at": "2026-12-29T16:37:28-05:00"
+    },
+    {
+      "id": "2026-12-29-hawaii-big-island-kona-brush-fire",
+      "impact": 2,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "disaster",
+      "text": "A brush fire on Hawaii's Big Island forced mandatory evacuations Tuesday as it threatened dozens of homes.",
+      "detail": "The fire began at about 2 p.m. local time Monday about 7 miles north of Kailua-Kona and grew to more than 1,000 acres overnight, according to the Associated Press. Authorities opened two shelters. Officials said no one had been injured and no structures had burned.",
+      "why": "Residents near the out-of-control fire had to leave their homes.",
+      "time": "2026-12-29T16:00:00-05:00",
+      "time_known": false,
+      "source": "AP",
+      "url": "https://apnews.com/article/hawaii-fire-kona-evacuations-6f4165bd910b5b64aa8aca59e17c9149",
+      "tags": [
+        "hawaii",
+        "wildfire",
+        "kona"
+      ],
+      "added_at": "2026-12-29T16:37:28-05:00"
+    },
+    {
+      "id": "2026-12-29-moderna-wins-arbutus-patent-appeal",
+      "impact": 2,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "court",
+      "text": "Moderna won a federal appeals court ruling Tuesday blocking a patent lawsuit over its COVID-19 vaccine.",
+      "detail": "The U.S. Court of Appeals for the Federal Circuit reversed a Delaware federal district court in the case brought by Arbutus Biopharma and Genevant Sciences. The court held that Moderna manufactured and sold the vaccine pursuant to a government contract, so the only remedy for the patent claims is a lawsuit in the U.S. Court of Federal Claims under federal law. Moderna had conceded that it infringed the patents while preserving its right to appeal on that defense.",
+      "why": "The precedential decision addresses when government contractors can be sued directly for patent infringement.",
+      "time": "2026-12-29T10:10:00-05:00",
+      "time_known": true,
+      "source": "U.S. Court of Appeals for the Federal Circuit",
+      "url": "https://www.cafc.uscourts.gov/opinions-orders/26-1581.OPINION.12-29-2026_2807241.pdf",
+      "tags": [
+        "moderna",
+        "patents",
+        "courts",
+        "covid-19"
+      ],
+      "added_at": "2026-12-29T16:37:28-05:00"
+    },
     {
       "id": "2026-12-28-warner-himes-no-imminent-threat-cuba",
       "impact": 3,

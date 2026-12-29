@@ -1,10 +1,31 @@
 # X big-story leads
 
-Scan: Tuesday, Dec. 29, 2026, about 12:27–12:45 p.m. EST (midday scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's U.S. top 50 trends at about 12:28 p.m. EST and non-retweet X post counts over roughly the prior 24 hours.
+Scan: Tuesday, Dec. 29, 2026, about 4:20–4:35 p.m. EST (pre-evening scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's U.S. top 50 trends at about 4:21 p.m. EST and non-retweet X post counts over roughly the prior 24 hours.
 
-**Cuba still dominates X:** U.S. trends include Fidel Castro (~151K posts), Che Guevara (~53K), Alina Fernández (~28K), Mike Waltz (~15K), UN Security Council (~12K) and "Houthis of the Caribbean." The new confirmed hook is the Security Council emergency meeting (below).
+**What's on X now:** U.S. trends are mostly sports (Warriors/Draymond ~119K, Porzingis, bowl games). News-side trends: Mike Waltz (~52K), Schumer (~33K), Fetterman (~11K), Foreign Relations (~8K), driven by the Cuba strikes and Schumer's 120th Congress committee assignments. None of the sports items is a final.
 
 ## New confirmed leads
+
+- **Federal judge halts CFTC approval of single-stock perpetual futures on Kalshi, Coinbase and Bitnomial (update to the existing perps item; ruling not yet in items.json)**
+  - Confirmed fact: On Dec. 29, U.S. District Judge Lorna Schofield in Manhattan stayed the CFTC's approval of the never-expiring single-stock contracts and barred the agency and Chairman Michael Selig from letting them take effect. She found the CFTC likely acted unlawfully and that the contracts are probably SEC-regulated security-based swaps.
+  - Original source URL: https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/ (Reuters). Prefer the S.D.N.Y. opinion if found.
+  - Suggested section: Money (`money`) or Courts (`courts`), follow-on to the existing CFTC stock-perpetuals item; impact 3.
+  - Trending: low. About 440 posts in 24h; not on trends.
+  - Seen: Dec. 29, 2026, ~4:25 p.m. EST
+
+- **Trump says the U.S. will "start working on land" against drug cartels after Sheinbaum condemns the Cuba strikes (not yet in items.json)**
+  - Confirmed fact: At a Mar-a-Lago news conference on Monday, Dec. 28, Trump said Mexico is "totally controlled by the cartels," claimed sea drug flows had fallen 97%, and said "now we're going to start working on land." He did not say whether that meant Mexican soil. Sheinbaum said Mexico had no warning of any U.S. intervention.
+  - Original source URL: https://fox2now.com/news/border-report/trump-raises-prospect-of-land-operations-in-mexico-as-sheinbaum-condemns-us-strikes-on-cuba/ (Nexstar Border Report). No AP/Reuters text was found yet. Before running, find an AP or Reuters account or a White House transcript or video and link that instead. Frame it as a statement, not an announced operation.
+  - Suggested section: News (`news`); impact 3. Thread with the Cuba strikes and earlier cartel boat-strike items.
+  - Trending: low to moderate. About 770 posts in 24h on narrow terms, and X News lists it as a top story. Not on trends.
+  - Seen: Dec. 29, 2026, ~4:25 p.m. EST
+
+## Confirmed updates to existing items
+
+- **Russia-Ukraine: final 1,400-POW stage of the 3,400-prisoner swap set for Dec. 30–31 in Belarus; 48-hour truces over New Year and Orthodox Christmas (Jan. 7) confirmed.** Russia's negotiator Medinsky announced the dates on Dec. 29 and Trump confirmed them on Truth Social. Reuters: https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/ . This is a routine update to the existing prisoner-swap and holiday-ceasefire items, not a turning point, so it should not lead. Trending: low (about 220 posts in 24h). Seen ~4:28 p.m. EST.
+- **Hormuz: CENTCOM says a U.S. aircraft destroyed an IRGC sea drone suspected of trying to lay mines (Dec. 28).** Update `2026-12-29-qatari-lng-carrier-bu-samra-hit-hormuz` if a centcom.mil release or wire account is found. Do not link CENTCOM's X post. X News also carries it at midday. Trending: moderate (from the pre-morning scan, ~8,000 posts). Seen ~12:30 p.m. EST.
+
+## Still open from the midday scan (not yet in items.json at 4:20 p.m.; re-check before use)
 
 - **UN Security Council holds emergency meeting on U.S. strikes on Cuba; Guterres says they violated international law, Waltz defends them (not yet in items.json)**
   - Confirmed fact: At Cuba's request, the Security Council held an open emergency briefing on Tuesday, Dec. 29, on the Dec. 28 U.S. strike, under "Threats to international peace and security." Secretary-General Guterres said on Dec. 28 that he condemns the attack as "in violation of international law," and urged restraint at Tuesday's meeting, where China and Russia also condemned the strikes. U.S. Ambassador Mike Waltz told the council the strikes were to protect the U.S. homeland.
@@ -47,10 +68,6 @@ Scan: Tuesday, Dec. 29, 2026, about 12:27–12:45 p.m. EST (midday scan). X is a
   - Suggested section: News (`news`); impact 3; thread with `2026-12-22-dhs-somali-refugees-feb-15-deadline`.
   - Trending: low — ~700 posts in 24h.
   - Seen: Dec. 29, 2026, ~12:40 p.m. EST
-
-## Confirmed updates to existing items
-
-- **Hormuz: CENTCOM says a U.S. aircraft destroyed an IRGC sea drone suspected of trying to lay mines (Dec. 28).** Update `2026-12-29-qatari-lng-carrier-bu-samra-hit-hormuz` if a centcom.mil release or wire account is found. Do not link CENTCOM's X post. X News also carries it at midday. Trending: moderate (from the pre-morning scan, ~8,000 posts). Seen ~12:30 p.m. EST.
 
 ## Watched, not confirmed (do not run)
 

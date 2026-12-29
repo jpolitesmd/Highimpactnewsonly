@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-29",
+ "edition": "morning",
+ "subject": "Tuesday, Dec 29 - Morning edition",
+ "published": "2026-12-29T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-28-warner-himes-no-imminent-threat-cuba",
+   "section": "news",
+   "text": "Nothing in the intelligence or the administration's briefing showed an imminent threat justifying the Cuba strikes, the incoming House and Senate intelligence chairs said Monday.",
+   "detail": "Sen. Mark Warner (D-Va.) and Rep. Jim Himes (D-Conn.), who take over the Senate and House intelligence committees when Democrats assume control of Congress, issued a joint statement after an unclassified administration briefing on Monday's strikes on a Havana naval shipyard. \"Nothing in the intelligence we have reviewed, nor anything we heard in today's briefing, suggests that there was an imminent threat to the United States that justified these military strikes,\" they said, warning the action could push Cuba to build greater military capabilities and raise the risk of escalation. They said the strikes were taken without the approval of Congress. Separately, Sen. Chris Coons (D-Del.), expected to chair the Senate Foreign Relations Committee, told the Associated Press that Secretary of State Marco Rubio has informally agreed to testify before senators. President Trump has said Cuba's drones could reach the U.S. \"in a matter of minutes\" and warned, \"We're not finished\"; Cuba denies having offensive weapons.",
+   "why": "The lawmakers who will oversee U.S. intelligence say the stated justification for the Cuba strikes is not supported, setting up early clashes in the new Congress.",
+   "impact": 3,
+   "topic": "congress",
+   "region": "U.S.",
+   "time": "2026-12-28T17:00:00-05:00",
+   "time_known": false,
+   "source": "Sen. Mark Warner (press release)",
+   "url": "https://www.warner.senate.gov/newsroom/press-releases/warner-himes-statement-after-briefing-on-u-s-military-strikes-against-cuba/"
+  },
+  {
+   "id": "2026-12-29-qatari-lng-carrier-bu-samra-hit-hormuz",
+   "section": "news",
+   "text": "Qatar's LNG carrier Bu Samra was hit by multiple unidentified objects in the Strait of Hormuz, its owner Nakilat said; no crew were injured.",
+   "detail": "Qatar Gas Transport Company (Nakilat) said the vessel was struck while transiting the strait on Monday, Dec. 28, and sustained damage, with assessments of the damage and any pollution still under way. It is the fourth incident this month involving a Qatari gas carrier in Gulf waters, according to Al Jazeera; the Al Shamal was hit Dec. 22, after which Qatar wrote to the United Nations calling Iran's targeting of that carrier a \"hostile act.\" Also on Dec. 28, U.S. Central Command said its forces destroyed an Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz, striking it with a U.S. military aircraft after the Revolutionary Guard launched it from Iran's central coast.",
+   "why": "Attacks on gas and oil shipping through Hormuz keep pressure on world energy supplies and prices.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-29T00:30:00-05:00",
+   "time_known": false,
+   "source": "Nakilat (Qatar Gas Transport Company)",
+   "url": "https://www.nakilat.com/bu-samra-vessel-incident-in-the-strait-of-hormuz/"
+  },
+  {
+   "id": "2026-12-28-east-coast-storm-kills-three",
+   "section": "news",
+   "text": "The East Coast storm killed at least three people Monday as falling trees struck victims in rural Virginia and a New York City suburb.",
+   "detail": "Richard Schwenk, 68, and Susan Schwenk, 73, were killed by a falling tree in Rockbridge County, Virginia, apparently while trying to clear trees from a road, the sheriff's office said. In Clarkstown, New York, about 30 miles north of New York City, a man was killed when a tree fell on his car and it veered off the road, police said. FlightAware reported more than 1,750 U.S. flight cancellations as of Monday night, and hundreds of thousands of homes and businesses lost power, many in Virginia and West Virginia, per poweroutage.us. Parts of western Virginia and West Virginia got 18 to 20 inches of snow, stranding drivers for hours on Interstates 81 and 77 before the roads were cleared Monday afternoon.",
+   "why": "The storm snarled post-Christmas travel and power for millions along the East Coast.",
+   "impact": 3,
+   "topic": "weather",
+   "region": "U.S.",
+   "time": "2026-12-28T20:34:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b"
+  },
+  {
+   "id": "2026-12-28-gaza-death-toll-75000",
+   "section": "news",
+   "text": "Gaza's death toll from the Israel-Hamas war has reached 75,000, the territory's Health Ministry said Monday.",
+   "detail": "The Hamas-run ministry, whose figures the U.N. considers reliable, said the toll counts deaths directly linked to Israeli military operations since the Oct. 7, 2023, Hamas-led attack, and does not include deaths from cold, malnutrition or disease. It says at least 1,849 Palestinians have been killed since the U.S.-brokered ceasefire took effect in October 2025; thousands more remain missing under rubble. Israel says it targets militants and responds to ceasefire violations.",
+   "why": "A grim milestone in a war whose ceasefire has not ended the killing.",
+   "impact": 2,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-28T19:00:00-05:00",
+   "time_known": false,
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+  },
+  {
+   "id": "2026-12-28-cuba-severs-diplomatic-ties-us",
+   "section": "news",
+   "text": "Cuba severed its remaining diplomatic ties with the United States on Monday, ordering American diplomats out and halting deportation flights after the U.S. strike on Havana.",
+   "detail": "Foreign Minister Bruno Rodríguez Parrilla announced at a press conference in Havana that Cuba would expel U.S. diplomats and stop accepting deportation flights of Cuban nationals, saying Cuba \"has every right to defend its independence, its sovereignty and its territorial integrity.\" He denied that Cuba was developing weapons to attack the U.S. President Miguel Díaz-Canel said one person was wounded and infrastructure was damaged in the strike, and said his government wants to avoid escalation but would \"respond forcefully\" to any attack. Speaking Monday, President Trump said the targeted Cuban drone and missile systems posed a threat and warned that \"we may go all the way,\" adding, \"We're not finished.\" Germany demanded an explanation from the U.S., according to the Associated Press.",
+   "why": "The most dramatic break in U.S.-Cuba relations in decades, cutting off diplomatic channels and deportation cooperation as Trump signals more strikes are possible.",
+   "impact": 5,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-28T09:00:00-05:00",
+   "time_known": false,
+   "source": "Politico",
+   "url": "https://www.politico.com/news/2026/12/28/cuba-suspends-diplomatic-relations-with-the-us-01228251"
+  },
+  {
+   "id": "2026-12-28-us-strikes-cuba-havana-naval-shipyard",
+   "section": "news",
+   "text": "U.S. military strikes hit a naval shipyard in Havana early Monday, which President Trump said were meant to eliminate Cuba's drone and missile program.",
+   "detail": "In a Truth Social post just after 2 a.m. ET, Trump said that \"at my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba,\" and that the strike destroyed \"the Military Facility and Naval Shipyard in the Port of Havana,\" where he said Cuba had been building, assembling and testing attack drones. He called the strike \"completely successful\" and warned that if Cuba made \"any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them.\" Defense Secretary Pete Hegseth said the strikes were led by Southern Command and delivered by F-35 fighter jets, and Trump told Fox News that 32 bombs were dropped. The Federal Aviation Administration banned U.S. airlines from Cuban airspace until Monday afternoon over \"risks associated with ongoing military activity.\" Cuba's government called the attack a violation of international law, and its ambassador to the United Nations, Ernesto Soberon Guzman, called it an \"unacceptable assault on Cuba's sovereignty.\" The Associated Press reported the strikes were the most direct confrontation between the U.S. and Cuba since the failed Bay of Pigs invasion more than six decades ago; no casualties had been confirmed early Monday. AP noted it was not clear that Cuba has the drone and missile program Trump described.",
+   "why": "Marks the first direct U.S. military strike on Cuban territory in more than 60 years and a major escalation after months of U.S. pressure on Havana.",
+   "impact": 5,
+   "topic": "conflict",
+   "region": "U.S.",
+   "time": "2026-12-28T02:05:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026"
+  },
+  {
+   "id": "2026-12-28-hud-asks-supreme-court-homelessness-grants",
+   "section": "news",
+   "text": "HUD's rewrite of more than $4 billion in homelessness grants went to the Supreme Court Monday, as the administration sought emergency relief from lower-court rulings blocking it.",
+   "detail": "HUD said the Solicitor General asked the justices to let it issue awards under its new Continuum of Care funding notice, which moves away from the \"Housing First\" approach toward transitional housing and recovery services, after the First Circuit denied the department emergency relief. HUD said the new notice drew a record 3,700 new applications and that the rulings are holding up more than $4 billion in awards. \"We are calling on the Supreme Court to uphold those reforms to help homeless Americans recover from addiction and achieve self-sufficiency and prevent critical funding gaps,\" HUD Secretary Scott Turner said.",
+   "why": "The outcome decides how billions in federal homelessness money is awarded to programs nationwide.",
+   "impact": 3,
+   "topic": "court",
+   "region": "U.S.",
+   "time": "2026-12-28T15:00:00-05:00",
+   "time_known": false,
+   "source": "HUD",
+   "url": "https://www.hud.gov/news/hud-no-26-111"
+  },
+  {
+   "id": "2026-12-28-putin-admits-missile-entered-finland",
+   "section": "news",
+   "text": "A Russian combat missile violated Finnish airspace last week, President Vladimir Putin acknowledged Monday, blaming a technical malfunction.",
+   "detail": "After a phone call with Finnish President Alexander Stubb, Putin said the Dec. 23 incident was \"unintentional,\" that Russia would carry out a \"thorough investigation,\" and that \"we recognize our responsibility and the gravity of the incident,\" stopping short of apologizing. It appears to be his first acknowledgment that a Russian projectile entered a NATO member's airspace. Stubb identified the weapon as a Kh-101 cruise missile; Finnish fighter jets shot it down over central Finland.",
+   "why": "A rare Russian admission of a missile entering NATO territory, as European countries report more such violations.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-28T12:00:00-05:00",
+   "time_known": false,
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/"
+  },
+  {
+   "id": "2026-12-28-democrats-vow-war-powers-votes-cuba",
+   "section": "news",
+   "text": "War Powers Resolutions to end the Cuba strikes will move swiftly once Democrats take control of Congress on Jan. 3, Sen. Tim Kaine said Monday.",
+   "detail": "Kaine (D-Va.), a member of the Armed Services and Foreign Relations committees, called the strikes a \"foolish and illegal war\" and said \"Cuba does not pose an imminent threat against the United States.\" He said the new Democratic majorities would also move to cut off Pentagon funding for unauthorized wars and hold public hearings with administration officials. Senate Democratic leader Chuck Schumer said Congress was not consulted before the strikes, and Republican Sen. Mike Lee of Utah asked why no declaration of war was sought.",
+   "why": "Sets up an early test of the incoming Democratic Congress's power to limit military action by the president.",
+   "impact": 3,
+   "topic": "congress",
+   "region": "U.S.",
+   "time": "2026-12-28T12:00:00-05:00",
+   "time_known": false,
+   "source": "Sen. Tim Kaine",
+   "url": "https://www.kaine.senate.gov/press-releases/kaine-statement-on-trumps-foolish-and-illegal-war-against-cuba"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 4
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-28-fda-ends-covid-device-euas",
+   "section": "health",
+   "text": "All COVID-19 medical device emergency use authorizations, including tests and respirators, are no longer in effect, the FDA said Monday.",
+   "detail": "The HHS declarations authorizing emergency use of COVID-19 tests, personal respiratory protective devices and other medical devices were terminated effective Dec. 26, 2026, after the HHS secretary determined on June 29 that the circumstances justifying them no longer exist. The FDA said it is updating its COVID-19 EUA pages and pointed manufacturers to its transition guidance for returning to normal operations.",
+   "why": "Ends a pandemic-era pathway that let COVID tests and devices reach the market without full FDA clearance.",
+   "impact": 3,
+   "topic": "health",
+   "region": "U.S.",
+   "time": "2026-12-28T12:00:00-05:00",
+   "time_known": false,
+   "source": "FDA",
+   "url": "https://www.fda.gov/medical-devices/emergency-use-authorizations-medical-devices/covid-19-emergency-use-authorizations-medical-devices"
+  }
+ ],
+ "week": [
+  {
+   "id": "2026-12-28-trump-signs-kayleighs-law",
+   "section": "news",
+   "text": "Kayleigh's Law, which gives victims of federal violent and sex crimes lifelong no-contact orders against their abusers, was signed by President Trump on Monday.",
+   "detail": "The law (H.R. 8481) requires federal judges to issue a permanent no-contact order at sentencing that bars a defendant convicted of a crime involving violence or sexual abuse from contacting the victim directly or indirectly, even after prison, probation or supervised release ends, and no fee can be charged to the victim. It is named for Kayleigh Kozak, whose protections from her convicted abuser ended when his probation did. Trump also signed H.R. 9237, the Major Richard Star Take Care of America's Veterans Act, covering veterans' compensation, health care, education and survivor benefits.",
+   "why": "Creates a uniform federal standard for lifetime protection orders in federal cases, where state rules vary.",
+   "impact": 3,
+   "topic": "law",
+   "region": "U.S.",
+   "time": "2026-12-28T12:00:00-05:00",
+   "time_known": false,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/"
+  },
+  {
+   "id": "2026-12-28-sheikh-hasina-turned-back-bangladesh-border",
+   "section": "news",
+   "text": "Ousted Bangladeshi Prime Minister Sheikh Hasina said she was turned back Monday while trying to enter Bangladesh from exile in India.",
+   "detail": "Speaking to reporters at the Petrapole-Benapole border crossing, Hasina said Bangladeshi authorities had \"locked the gates\" and were \"not letting me enter Bangladesh,\" adding, \"I will try again.\" Her supporters clashed with police for a second day; her party claimed at least one person was killed, while the BBC Bengali service reported at least three deaths and about 30 people hospitalized, mostly with bullet injuries. Hasina, 79, faces a death sentence handed down in absentia over the 2024 uprising, and Prime Minister Tarique Rahman's government says she can return only through extradition. At least 26 people have been killed in violence since she announced her return plans in November.",
+   "why": "Ends, for now, a planned return that set off deadly clashes and strained relations between Bangladesh and India.",
+   "impact": 3,
+   "topic": "diplomacy",
+   "region": "World",
+   "time": "2026-12-28T03:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-30",
+   "when": "2:00 p.m. ET",
+   "text": "Minutes of the Fed's Dec. 8-9 meeting, 2:00 p.m. ET.",
+   "detail": "Release date and time per the Federal Reserve Board's December 2026 calendar.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "when": "Bond market early close 2:00 p.m. ET",
+   "text": "U.S. bond market's recommended early close is 2:00 p.m. ET on New Year's Eve; U.S. stock markets trade a full day.",
+   "detail": "Bond-market early close per SIFMA's holiday schedule for New Year's Day 2026/2027; NYSE Group's holiday calendar lists no early close for Dec. 31.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "when": "Closed",
+   "text": "U.S. stock and bond markets closed for New Year's Day.",
+   "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's holiday schedule for New Year's Day 2026/2027.",
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

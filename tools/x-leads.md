@@ -1,67 +1,37 @@
 # X big-story leads
 
-Scan: Monday, Dec. 28, 2026, about 4:25–4:35 p.m. EST (pre-evening scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's U.S. and Worldwide top 50 trends at about 4:25 p.m. EST and non-retweet X post counts over roughly the prior 24 hours.
+Scan: Tuesday, Dec. 29, 2026, about 4:25–4:40 a.m. EST (pre-morning scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's U.S. and Worldwide top 50 trends at about 4:25 a.m. EST (overnight U.S. trends are almost all NFL/NBA; Worldwide is mostly Japan) and non-retweet X post counts over roughly the prior 24 hours.
 
-**Cuba still dominates X:** `Cuba` is the No. 1 U.S. and Worldwide trend (~5.87M posts), with Havana (~344k), Rubio (~319k), Castro (~316k), President Trump (~316k), Communist (~263k), Congressional (~43k), Impeach (~71k), Logan Act, Ro Khanna, S.J. Res and "Public Law 87-733" (~9k) also trending. The Public Law 87-733 trend is a copy-paste talking point (the 1962 Cuba Resolution) posted in replies to Democratic lawmakers; no administration citation of it was confirmed this scan, so do not report it as the legal basis unless the White House or a wire says so.
+**Cuba still dominates X volume:** ~1.26M non-retweet posts mentioning Cuba in 24h, though it has dropped off the overnight U.S. top 50. Overnight chatter is commentary and unverified video (drone-light sightings over Sagua la Grande, an AI-generated "Cuban hospital" video); none of it is confirmed, so none of it is a lead. Reports that U.S. diplomats may get 72–96 hours to leave Cuba rest on unnamed officials (Fox News, via others); wait for State Department or Cuba MINREX confirmation before reporting a deadline.
 
 ## New confirmed leads
 
-- **Cuba severs diplomatic relations with the U.S. and suspends deportation flights (top update to the lead story; not yet in items.json)**
-  - Confirmed fact: Foreign Minister Bruno Rodríguez announced Monday that Cuba is breaking diplomatic relations with the U.S. and suspending deportation/repatriation flights; he said Cuba will set a deadline (not yet given) for U.S. diplomats to leave and denied any U.S.–Cuba communication before, during or after the strike, contradicting Trump. President Díaz-Canel said the strike injured one person.
-  - Original source URL: https://www.reuters.com/world/americas/cubas-diaz-canel-rejects-us-justification-strike-says-military-ready-respond-2026-12-28/ (Reuters, Díaz-Canel, one injured); severance and flights: https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318758190.html (Miami Herald) and https://www.bloomberg.com/news/articles/2026-12-28/cuba-severs-diplomatic-ties-with-us-after-airstrike-on-havana (Bloomberg). Prefer a Reuters/AP severance story or Cuba's MINREX statement (https://cubaminrex.cu) if found; check state.gov for a U.S. response.
-  - Suggested section: News (`news`) — update `2026-12-28-us-strikes-cuba-havana-naval-shipyard` (one injured) or run as its own impact 4–5 item in thread `cuba-tensions`; History tab candidate (first break in relations since the 2015 restoration).
-  - Trending: hard — "Cuba" No. 1 U.S./Worldwide trend (~5.87M posts); 4,633 non-retweet posts in 24h on Cuba diplomatic ties.
-  - Seen: Dec. 28, 2026, ~4:30 p.m. EST
+- **Strait of Hormuz: Qatari LNG carrier Bu Samra and two tankers hit; CENTCOM destroys Iranian mine-laying sea drone (not yet in items.json)**
+  - Confirmed fact: Nakilat says its LNG carrier Bu Samra was hit by multiple unidentified objects while transiting the Strait of Hormuz on Dec. 28 and sustained damage, with no crew injured; UKMTO (via Reuters) says two tankers were struck by projectiles near Oman on Dec. 28, one 9 nm east of Kumzar (one crew member injured) and one 7 nm north of Khasab (crew safe); CENTCOM says a U.S. aircraft destroyed an IRGC sea drone suspected of trying to lay mines in the strait on Dec. 28.
+  - Original source URL: https://www.nakilat.com/bu-samra-vessel-incident-in-the-strait-of-hormuz/ (Nakilat, primary); https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/ (Reuters/UKMTO). For the CENTCOM sea-drone strike, find the centcom.mil release or a wire account; do not link CENTCOM's X post.
+  - Suggested section: World (`world`) — bundle as one Hormuz shipping card, follow-on to `2026-12-25-al-jubail-tanker-projectile-strike`; impact 3–4 (energy and oil-price stakes; Qatar LNG is a first for this run of attacks).
+  - Trending: moderate — ~8,000 non-retweet posts in 24h on Hormuz/Bu Samra/tankers; not on U.S. or Worldwide top 50.
+  - Seen: Dec. 29, 2026, ~4:32 a.m. EST
 
-- **Trump on Cuba: "We're not finished," U.S. "may go all the way"; concedes no direct evidence of a planned attack**
-  - Confirmed fact: Trump defended the strikes Monday as a response to "a direct threat to our homeland," while acknowledging no statement was found that Cuba would attack ("Did we find a statement somewhere along the line they will be attacking? No"), citing drones, missiles and torpedoes.
-  - Original source URL: https://www.ms.now/news/trump-cuba-strikes-congress-authorization (MS NOW, Trump remarks); also https://thehill.com/policy/defense/6304518-cuba-attack-trump-bomb-havana-dod/ (The Hill). Prefer the White House transcript or an AP/Reuters account of the remarks if available.
-  - Suggested section: News (`news`) — fold into the Cuba lead/update rather than a separate card.
-  - Trending: hard — part of the No. 1 "Cuba" trend; "President Trump" ~316k posts; 1,344 non-retweet posts in 24h on the "not finished"/"all the way" remarks.
-  - Seen: Dec. 28, 2026, ~4:28 p.m. EST
+- **Trump says he will ban remittances from the U.S. to Somalia by executive order (not yet in items.json)**
+  - Confirmed fact: Trump posted on Sunday, Dec. 27, that he is directing his administration to ban money transfers from the U.S. to Somalia, to be "fully implemented via an upcoming Executive Order," alleging without evidence that the money reaches criminals and terrorists. No order has been signed yet as of this scan.
+  - Original source URL: https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27/ (Reuters). Check whitehouse.gov/presidential-actions for a signed order before saying it took effect.
+  - Suggested section: News (`news`) — impact 3 (directly affects Somali Americans and money-transfer firms); thread with `2026-12-22-dhs-somali-refugees-feb-15-deadline`.
+  - Trending: low — X News carries it as a story overnight, but few posts in 24h on narrow remittance terms; not on trends.
+  - Seen: Dec. 29, 2026, ~4:30 a.m. EST
 
-- **Democrats move to limit Trump's war powers over Cuba; Kaine promises hearings**
-  - Confirmed fact: Sen. Tim Kaine (D-Va.) issued a statement Monday calling the strikes an "illegal war against Cuba" and saying "Cuba does not pose an imminent threat against the United States"; Reuters reports the strikes spurred Democrats to seek limits on Trump's war powers.
-  - Original source URL: https://www.kaine.senate.gov/press-releases/kaine-statement-on-trumps-foolish-and-illegal-war-against-cuba (Kaine, primary); https://www.reuters.com/legal/government/cuba-strikes-spur-democrats-seek-limits-trumps-war-powers-2026-12-28/ (Reuters). Check congress.gov for any newly filed war powers resolution number before naming one.
-  - Suggested section: News (`news`) — follow-on to `2026-12-27-us-lawmakers-warn-against-cuba-strike`; impact 3–4, bundle with the Cuba lead if space is tight.
-  - Trending: moderate — 2,645 non-retweet posts in 24h on war powers/Kaine/S.J. Res and Cuba; "Congressional," "Impeach," "S.J. Res" in U.S. top 50.
-  - Seen: Dec. 28, 2026, ~4:29 p.m. EST
+- **Trump administration asks Supreme Court to let HUD shift $4B in homelessness grants away from "Housing First" (not yet in items.json)**
+  - Confirmed fact: On Dec. 28, Solicitor General D. John Sauer asked the justices to pause U.S. District Judge Mary McElroy's (D.R.I.) order in the dispute over more than $4 billion in FY2026 homelessness grants, which keeps HUD from replacing the "Housing First" policy.
+  - Original source URL: https://www.hud.gov/news/hud-no-26-111 (HUD, primary); https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/ (SCOTUSblog). Prefer the application on supremecourt.gov's docket if found.
+  - Suggested section: Courts (`courts`) — follow-on to `2026-12-21-first-circuit-denies-hud-homelessness-stay`; impact 3.
+  - Trending: low — ~90 posts in 24h; not on trends.
+  - Seen: Dec. 29, 2026, ~4:31 a.m. EST
 
-- **Trump signs Kayleigh's Law: lifetime federal no-contact orders for victims of violent and sex crimes**
-  - Confirmed fact: The White House says Trump signed Kayleigh's Law Act of 2026 on Dec. 28; it requires federal judges to issue a permanent no-contact order at sentencing for defendants convicted of crimes involving violence or sexual abuse, lasting beyond imprisonment, probation or supervised release, with no fee to the victim.
-  - Original source URL: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-kayleighs-law/ (White House). Senate passage: https://www.lee.senate.gov/news/press-releases/senate-unanimously-passes-kayleighs-law-protecting-victims-of-abuse/
-  - Suggested section: News (`news`) — new federal law, impact 3 (resolves the midday Watch item).
-  - Trending: low — 273 non-retweet posts in 24h; not in top 50.
-  - Seen: Dec. 28, 2026, ~4:31 p.m. EST
+## Confirmed updates to existing items
 
-- **Japan executes Sagamihara care-home attacker who killed 19 in 2016**
-  - Confirmed fact: Japan on Monday hanged Satoshi Uematsu, 36, who stabbed 19 residents of a care home for people with intellectual disabilities to death and injured 26 in 2016; a second inmate convicted of a 1992 robbery-murder was also executed.
-  - Original source URL: https://english.kyodonews.net/articles/-/95747 (Kyodo); also https://www.nippon.com/en/articles/-/59615 (Jiji Press). Prefer Japan's Ministry of Justice announcement if posted.
-  - Suggested section: World/News (`news`) — impact 2, "workplace gossip" candidate on a thin evening.
-  - Trending: low — 243 non-retweet posts in 24h; not in top 50.
-  - Seen: Dec. 28, 2026, ~4:32 p.m. EST
+- **Nor'easter: 230,000+ without power in Massachusetts and New Hampshire; 74 mph gust at Logan** — update `2026-12-27-east-coast-noreaster-60-million` (or run a short aftermath card). Confirmed fact: Massachusetts outages passed 150,000 Monday evening (NBC Boston), more than 230,000 across Mass. and N.H. by late evening; ~130,000 still out in Mass. early Tuesday. Sources: https://www.nbcboston.com/news/local/massachusetts-power-outages-noreaster/4069084/ ; prefer the Massachusetts Emergency Management Agency outage map (https://www.mass.gov/info-details/massachusetts-power-outages) for a current figure. Suggested section: News (`news`), "workplace gossip" level. Trending: low — ~2,750 posts in 24h; not on trends. Seen ~4:33 a.m. EST.
+- **Bangladesh: NCP-led crowds bulldoze and burn Awami League headquarters after Hasina is turned back** — update `2026-12-28-sheikh-hasina-turned-back-bangladesh-border`. Confirmed fact: on Dec. 28, National Citizen Party-led protesters partly demolished the Awami League central office in Gulistan, Dhaka, then set it on fire around 6 p.m. local time; the Jatiya Party office was also vandalized. Sources: https://www.thedailystar.net/news/crime-justice/news/ncp-leads-vandalism-al-jp-offices-dhaka-4372231 (Daily Star); https://en.prothomalo.com/bangladesh/city/wru9l9ie1d (Prothom Alo); prefer Reuters/AP if available. Suggested section: World (`world`), fold into the Hasina item. Trending: moderate — ~11,300 posts in 24h on Hasina/Awami League. Seen ~4:34 a.m. EST.
 
-- **Leverkusen, Germany apartment collapse: two dead, at least 10 still missing (toll update)**
-  - Confirmed fact: Two bodies have been recovered from the four-storey residential building that collapsed early Monday in Leverkusen, the fire brigade's head of operations said; at least 10 more people remain missing (dpa, 3:57 p.m. CET).
-  - Original source URL: https://dpa-international.com/general-news/urn:newsml:dpa.com:20090101:261228-930-210408/ (dpa); https://www.reuters.com/world/block-flats-collapses-germany-11-missing-2026-12-28/ (Reuters). Recheck the toll before publishing.
-  - Suggested section: News (`news`) — world disaster, impact 2–3.
-  - Trending: low — 135 non-retweet posts in 24h on collapse-specific terms; not in top 50.
-  - Seen: Dec. 28, 2026, ~4:32 p.m. EST
+## Watched, not confirmed (do not run)
 
-## Confirmed updates to existing `items.json` stories
-
-- **Transgender troops (`2026-12-26-judge-denies-stay-transgender-troops-talbott`):** The D.C. Circuit has also denied the administration's emergency request to pause Judge Reyes' order in Talbott v. United States, per plaintiffs' counsel NCLR (https://www.nclrights.org/about-us/press-release/appeals-court-rejects-trump-administrations-bid-to-keep-transgender-service-members-in-limbo/). Pull the D.C. Circuit order from CourtListener before updating. Trending: low.
-
-## Watch (not yet confirmed — do not publish until confirmed)
-
-- **Somalia remittance ban:** Trump said Dec. 27 he will issue an executive order banning remittances from the U.S. to Somalia (https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27/). No signed order found yet; watch https://www.whitehouse.gov/presidential-actions/. Trending: low.
-
-## Dropped / checked and skipped
-
-- "Public Law 87-733 authorizes the strikes" — copy-paste reply talking point; no confirmed administration citation.
-- Trump accusing Cuba of funding Black Lives Matter and Minnesota unrest (from his Monday remarks per X summaries) — no primary/wire text found this scan; include only if a transcript or wire quotes it.
-- Unverified U.S. "exile offer" to Cuban leaders, Havana trash/hospital videos, Milei and Roger Waters commentary, YouGov poll recirculation — not new events or unconfirmed.
-- Pakistan closing Al Jazeera's Islamabad bureau (Dec. 24–26) — below bar.
-- Reza Pahlavi strike call on Iran protest anniversary; Pakistan reportedly cutting Iran ties (sources only) — unconfirmed or below bar.
-- Military Bowl (Army–Virginia Tech), Globe Soccer Awards, NFL, K-pop — sports/entertainment, below bar.
-- Already in items.json: Tohono O'odham border-wall injunction; Sheikh Hasina; nor'easter.
+- **Explosions at Bandar Abbas, Iran (about 4:36 a.m. local, Dec. 29):** residents reported two blasts near the port; claims that U.S. aircraft struck southern Iran come from an analyst's X post only. No Iranian government, CENTCOM or wire confirmation as of this scan (~64 posts). Recheck Reuters/AP and CENTCOM before the morning edition.

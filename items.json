@@ -1,6 +1,204 @@
 {
-  "updated": "2026-12-30T05:38:42-05:00",
+  "updated": "2026-12-30T16:33:47-05:00",
   "items": [
+    {
+      "id": "2026-12-30-trump-signs-103-bills",
+      "impact": 4,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "congress",
+      "text": "President Trump signed 103 bills into law, including changes to family leave and foreign surveillance, the White House said Wednesday.",
+      "detail": "The FAIR Leave Act repeals limits in the Family and Medical Leave Act that applied to married couples employed by the same employer. Other new laws extend foreign intelligence authorities under Title VII of the Foreign Intelligence Surveillance Act, renew the Terrorism Risk Insurance Program through 2034 and extend the Export-Import Bank's authority through 2031. Trump also established the Historic Greenwood District\u2014Black Wall Street National Monument in Tulsa, Oklahoma, and signed two resolutions disapproving the EPA's authorization of changes to California's rules for ships and harbor vessels.",
+      "why": "The laws change family leave, surveillance authority and several federal programs affecting workers and businesses.",
+      "time": "2026-12-30T15:26:20-05:00",
+      "time_known": true,
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+      "tags": [
+        "trump",
+        "congress",
+        "legislation",
+        "family-leave",
+        "surveillance"
+      ],
+      "added_at": "2026-12-30T16:33:47-05:00"
+    },
+    {
+      "id": "2026-12-30-trump-vetoes-three-bills",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "congress",
+      "text": "President Trump vetoed three bills Wednesday, including a measure that would have amended the permitting law he signed this month, the White House said.",
+      "detail": "Trump said S. 5848, which proposed changes to the Bipartisan American Affordability and Jobs Act, would subject more projects with minor federal funding to historic preservation reviews. He also vetoed S. 296, the Finish the Arkansas Valley Conduit Act, and H.R. 5682, which would have taken certain California land into trust for the Pechanga Band of Indians.",
+      "why": "The vetoes leave the permitting law in place as Trump signed it on Dec. 3 unless Congress overrides him.",
+      "time": "2026-12-30T15:26:20-05:00",
+      "time_known": true,
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+      "tags": [
+        "trump",
+        "veto",
+        "permitting",
+        "congress"
+      ],
+      "added_at": "2026-12-30T16:33:47-05:00"
+    },
+    {
+      "id": "2026-12-30-cuba-detains-dissenters-after-strike",
+      "impact": 3,
+      "region": "World",
+      "world_region": "americas",
+      "section": "news",
+      "topic": "conflict",
+      "thread": "cuba-tensions",
+      "text": "Cuban activists, journalists and other dissenters have faced detention and harassment since the U.S. strike, rights groups say.",
+      "detail": "The rights group Justicia 11J documented at least seven activists and religious figures detained by Tuesday night, the Associated Press reported. Opposition figure Manuel Cuesta Mor\u00faa was taken from his home by military officials hours after Monday's strike and has not been seen since, friends and colleagues said; his organization called Wednesday for his release. Cuba's government denies holding political prisoners and did not immediately respond to a request for comment.",
+      "why": "The detentions are part of the fallout on the island after the U.S. strike and Cuba's break in diplomatic ties.",
+      "time": "2026-12-30T14:03:00-05:00",
+      "time_known": true,
+      "source": "AP",
+      "url": "https://apnews.com/ec3bb2a75d9b41fbde1f9fb3eb6c10f6",
+      "tags": [
+        "cuba",
+        "dissent",
+        "human-rights"
+      ],
+      "added_at": "2026-12-30T16:33:47-05:00"
+    },
+    {
+      "id": "2026-12-30-fed-minutes-further-rate-increases",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "money",
+      "money_beat": "rates",
+      "topic": "economy",
+      "thread": "rates-inflation",
+      "text": "The Federal Reserve's December meeting minutes showed almost all participants expected further interest rate increases would likely be needed.",
+      "detail": "The minutes, released Wednesday, cover the Dec. 8-9 meeting, when all members agreed to raise the federal funds rate by a quarter point to a range of 4% to 4.25%. Participants cited persistent inflation, strong economic activity and upside risks to prices. A couple of participants said increases larger than a quarter point could become appropriate if inflation did not show convincing progress toward the Fed's 2% goal.",
+      "why": "Further rate increases would raise borrowing costs for households and businesses.",
+      "time": "2026-12-30T14:00:00-05:00",
+      "time_known": true,
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "tags": [
+        "federal-reserve",
+        "fomc",
+        "interest-rates",
+        "inflation"
+      ],
+      "added_at": "2026-12-30T16:33:47-05:00"
+    },
+    {
+      "id": "2026-12-30-shield-americas-joint-declaration-cuba",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "diplomacy",
+      "thread": "cuba-tensions",
+      "text": "The Shield of the Americas published a joint declaration Wednesday recognizing U.S. security concerns about Cuba's reported development of drones and missiles.",
+      "detail": "The White House published the declaration by the heads of state and government. It called on the Cuban government to refrain from escalating violence against its own people or against member nations. The White House said all members of the group signed except Chile, because of time constraints. On Wednesday, Secretary of State Marco Rubio also told Canadian Foreign Minister Anita Anand that Cuba needed to make immediate, significant reforms.",
+      "why": "The declaration puts a group of regional governments on record recognizing the concerns behind the U.S. strikes, even as the United Nations has criticized them.",
+      "time": "2026-12-30T13:18:17-05:00",
+      "time_known": true,
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
+      "tags": [
+        "cuba",
+        "trump",
+        "shield-of-the-americas",
+        "latin-america"
+      ],
+      "added_at": "2026-12-30T16:33:47-05:00"
+    },
+    {
+      "id": "2026-12-30-snap-states-child-safety-settlement",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "tech",
+      "topic": "law",
+      "text": "Snapchat's owner agreed Wednesday to pay up to $500 million and add safety protections in a settlement with 38 attorneys general.",
+      "detail": "The bipartisan coalition was led by Illinois Attorney General Kwame Raoul. His office said Snap will pay $337 million, rising to as much as $500 million if all eligible states and territories join. The settlement resolves claims that Snap designed the app to entice young people and failed to address abusive practices, among other allegations. Under the agreement, Snapchat will keep chats for seven days by default, and teens and their parents can control or disable certain features, such as Snapstreaks.",
+      "why": "The agreement changes how one of the largest messaging apps protects teenage users across the country.",
+      "time": "2026-12-30T13:06:10-05:00",
+      "time_known": false,
+      "source": "Illinois Attorney General",
+      "url": "https://illinoisattorneygeneral.gov/news/story/attorney-general-kwame-raoul-leads-bipartisan-national-settlement-with-snapchat",
+      "tags": [
+        "snapchat",
+        "snap",
+        "attorneys-general",
+        "children",
+        "social-media"
+      ],
+      "added_at": "2026-12-30T16:33:47-05:00"
+    },
+    {
+      "id": "2026-12-30-interior-reinstates-twin-metals-leases",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "agencies",
+      "text": "The Interior Department reinstated two mining leases Wednesday for Twin Metals Minnesota in the Superior National Forest.",
+      "detail": "The leases cover about 4,865 acres of federal minerals in Lake and St. Louis counties in northeastern Minnesota. The area is believed to contain copper, nickel, cobalt and other critical minerals. The department said the reinstatement followed the deputy secretary's decision to rescind the 2022 cancellation of the leases. The leases include amended conditions addressing renewal rights and environmental protection.",
+      "why": "The decision revives a mineral project on federal forest land after the previous administration canceled its leases.",
+      "time": "2026-12-30T12:00:00-05:00",
+      "time_known": false,
+      "source": "U.S. Department of the Interior",
+      "url": "https://www.doi.gov/pressreleases/interior-reinstates-critical-mineral-leases-minnesota-taking-bold-step-support",
+      "tags": [
+        "interior",
+        "mining",
+        "minnesota",
+        "critical-minerals"
+      ],
+      "added_at": "2026-12-30T16:33:47-05:00"
+    },
+    {
+      "id": "2026-12-30-mozambique-attacks-religious-communities",
+      "impact": 4,
+      "region": "World",
+      "world_region": "africa",
+      "section": "news",
+      "topic": "war",
+      "text": "Mozambique's government condemned attacks on religious communities Wednesday after a Catholic bishop said 34 men abducted from a chapel were found beheaded.",
+      "detail": "Bishop Atan\u00e1sio Amosse Canira of Lichinga told the BBC that gunmen abducted people from three churches in a remote village in Niassa province on Dec. 20 and that 34 of those abducted were found beheaded. He said more people had been seized and he feared the death toll would rise. The government condemned the violence and religious persecution. Archbishop-elect Ant\u00f3nio Juliasse had described an attack in which two people were killed and about 50 men were taken.",
+      "why": "The reported killings mark violence spreading beyond Cabo Delgado, where an insurgency linked to the Islamic State has fought since 2017.",
+      "time": "2026-12-30T08:09:00-05:00",
+      "time_known": true,
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+      "tags": [
+        "mozambique",
+        "niassa",
+        "cabo-delgado",
+        "insurgency"
+      ],
+      "added_at": "2026-12-30T16:33:47-05:00"
+    },
+    {
+      "id": "2026-12-30-eu-deforestation-rules-apply",
+      "impact": 3,
+      "region": "World",
+      "world_region": "europe",
+      "section": "money",
+      "money_beat": "prices",
+      "topic": "trade",
+      "text": "The European Union's anti-deforestation rules began applying Wednesday to large and medium-sized companies.",
+      "detail": "The rules cover cattle, cocoa, coffee, oil palm, rubber, soy and wood, along with certain products made from them, that are sold in or exported from the EU. They prohibit trade in covered products sourced from land deforested after Dec. 31, 2020. Most small and micro businesses have until June 30, 2027, according to the European Commission.",
+      "why": "Companies outside Europe that sell these commodities into the EU must also meet the requirements.",
+      "time": "2026-12-30T08:00:00-05:00",
+      "time_known": false,
+      "source": "European Commission",
+      "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+      "tags": [
+        "eu",
+        "deforestation",
+        "trade",
+        "environment"
+      ],
+      "added_at": "2026-12-30T16:33:47-05:00"
+    },
     {
       "id": "2026-12-29-trump-signs-health-care-extenders-act",
       "impact": 4,
@@ -509,7 +707,8 @@
         "markets",
         "cuba"
       ],
-      "added_at": "2026-12-28T16:45:00-05:00"
+      "added_at": "2026-12-28T16:45:00-05:00",
+      "thread": "cuba-tensions"
     },
     {
       "id": "2026-12-28-leverkusen-building-collapse",

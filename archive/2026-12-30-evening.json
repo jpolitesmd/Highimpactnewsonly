@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-30",
+ "edition": "evening",
+ "subject": "Wednesday, Dec 30 - Evening edition",
+ "published": "2026-12-30T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-30-trump-signs-103-bills",
+   "section": "news",
+   "text": "President Trump signed 103 bills into law, including changes to family leave and foreign surveillance, the White House said Wednesday.",
+   "detail": "The FAIR Leave Act repeals limits in the Family and Medical Leave Act that applied to married couples employed by the same employer. Other new laws extend foreign intelligence authorities under Title VII of the Foreign Intelligence Surveillance Act, renew the Terrorism Risk Insurance Program through 2034 and extend the Export-Import Bank's authority through 2031. Trump also established the Historic Greenwood District—Black Wall Street National Monument in Tulsa, Oklahoma, and signed two resolutions disapproving the EPA's authorization of changes to California's rules for ships and harbor vessels.",
+   "why": "The laws change family leave, surveillance authority and several federal programs affecting workers and businesses.",
+   "impact": 4,
+   "topic": "congress",
+   "region": "U.S.",
+   "time": "2026-12-30T15:26:20-05:00",
+   "time_known": true,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
+  },
+  {
+   "id": "2026-12-30-mozambique-attacks-religious-communities",
+   "section": "news",
+   "text": "Mozambique's government condemned attacks on religious communities Wednesday after a Catholic bishop said 34 men abducted from a chapel were found beheaded.",
+   "detail": "Bishop Atanásio Amosse Canira of Lichinga told the BBC that gunmen abducted people from three churches in a remote village in Niassa province on Dec. 20 and that 34 of those abducted were found beheaded. He said more people had been seized and he feared the death toll would rise. The government condemned the violence and religious persecution. Archbishop-elect António Juliasse had described an attack in which two people were killed and about 50 men were taken.",
+   "why": "The reported killings mark violence spreading beyond Cabo Delgado, where an insurgency linked to the Islamic State has fought since 2017.",
+   "impact": 4,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-30T08:09:00-05:00",
+   "time_known": true,
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"
+  },
+  {
+   "id": "2026-12-30-trump-vetoes-three-bills",
+   "section": "news",
+   "text": "President Trump vetoed three bills Wednesday, including a measure that would have amended the permitting law he signed this month, the White House said.",
+   "detail": "Trump said S. 5848, which proposed changes to the Bipartisan American Affordability and Jobs Act, would subject more projects with minor federal funding to historic preservation reviews. He also vetoed S. 296, the Finish the Arkansas Valley Conduit Act, and H.R. 5682, which would have taken certain California land into trust for the Pechanga Band of Indians.",
+   "why": "The vetoes leave the permitting law in place as Trump signed it on Dec. 3 unless Congress overrides him.",
+   "impact": 3,
+   "topic": "congress",
+   "region": "U.S.",
+   "time": "2026-12-30T15:26:20-05:00",
+   "time_known": true,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
+  },
+  {
+   "id": "2026-12-30-cuba-detains-dissenters-after-strike",
+   "section": "news",
+   "text": "Cuban activists, journalists and other dissenters have faced detention and harassment since the U.S. strike, rights groups say.",
+   "detail": "The rights group Justicia 11J documented at least seven activists and religious figures detained by Tuesday night, the Associated Press reported. Opposition figure Manuel Cuesta Morúa was taken from his home by military officials hours after Monday's strike and has not been seen since, friends and colleagues said; his organization called Wednesday for his release. Cuba's government denies holding political prisoners and did not immediately respond to a request for comment.",
+   "why": "The detentions are part of the fallout on the island after the U.S. strike and Cuba's break in diplomatic ties.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-30T14:03:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/ec3bb2a75d9b41fbde1f9fb3eb6c10f6"
+  },
+  {
+   "id": "2026-12-30-fed-minutes-further-rate-increases",
+   "section": "money",
+   "text": "The Federal Reserve's December meeting minutes showed almost all participants expected further interest rate increases would likely be needed.",
+   "detail": "The minutes, released Wednesday, cover the Dec. 8-9 meeting, when all members agreed to raise the federal funds rate by a quarter point to a range of 4% to 4.25%. Participants cited persistent inflation, strong economic activity and upside risks to prices. A couple of participants said increases larger than a quarter point could become appropriate if inflation did not show convincing progress toward the Fed's 2% goal.",
+   "why": "Further rate increases would raise borrowing costs for households and businesses.",
+   "impact": 3,
+   "topic": "economy",
+   "region": "U.S.",
+   "time": "2026-12-30T14:00:00-05:00",
+   "time_known": true,
+   "source": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+  },
+  {
+   "id": "2026-12-30-shield-americas-joint-declaration-cuba",
+   "section": "news",
+   "text": "The Shield of the Americas published a joint declaration Wednesday recognizing U.S. security concerns about Cuba's reported development of drones and missiles.",
+   "detail": "The White House published the declaration by the heads of state and government. It called on the Cuban government to refrain from escalating violence against its own people or against member nations. The White House said all members of the group signed except Chile, because of time constraints. On Wednesday, Secretary of State Marco Rubio also told Canadian Foreign Minister Anita Anand that Cuba needed to make immediate, significant reforms.",
+   "why": "The declaration puts a group of regional governments on record recognizing the concerns behind the U.S. strikes, even as the United Nations has criticized them.",
+   "impact": 3,
+   "topic": "diplomacy",
+   "region": "U.S.",
+   "time": "2026-12-30T13:18:17-05:00",
+   "time_known": true,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/"
+  },
+  {
+   "id": "2026-12-30-snap-states-child-safety-settlement",
+   "section": "tech",
+   "text": "Snapchat's owner agreed Wednesday to pay up to $500 million and add safety protections in a settlement with 38 attorneys general.",
+   "detail": "The bipartisan coalition was led by Illinois Attorney General Kwame Raoul. His office said Snap will pay $337 million, rising to as much as $500 million if all eligible states and territories join. The settlement resolves claims that Snap designed the app to entice young people and failed to address abusive practices, among other allegations. Under the agreement, Snapchat will keep chats for seven days by default, and teens and their parents can control or disable certain features, such as Snapstreaks.",
+   "why": "The agreement changes how one of the largest messaging apps protects teenage users across the country.",
+   "impact": 3,
+   "topic": "law",
+   "region": "U.S.",
+   "time": "2026-12-30T13:06:10-05:00",
+   "time_known": false,
+   "source": "Illinois Attorney General",
+   "url": "https://illinoisattorneygeneral.gov/news/story/attorney-general-kwame-raoul-leads-bipartisan-national-settlement-with-snapchat"
+  },
+  {
+   "id": "2026-12-30-interior-reinstates-twin-metals-leases",
+   "section": "news",
+   "text": "The Interior Department reinstated two mining leases Wednesday for Twin Metals Minnesota in the Superior National Forest.",
+   "detail": "The leases cover about 4,865 acres of federal minerals in Lake and St. Louis counties in northeastern Minnesota. The area is believed to contain copper, nickel, cobalt and other critical minerals. The department said the reinstatement followed the deputy secretary's decision to rescind the 2022 cancellation of the leases. The leases include amended conditions addressing renewal rights and environmental protection.",
+   "why": "The decision revives a mineral project on federal forest land after the previous administration canceled its leases.",
+   "impact": 3,
+   "topic": "agencies",
+   "region": "U.S.",
+   "time": "2026-12-30T12:00:00-05:00",
+   "time_known": false,
+   "source": "U.S. Department of the Interior",
+   "url": "https://www.doi.gov/pressreleases/interior-reinstates-critical-mineral-leases-minnesota-taking-bold-step-support"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 8
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2026-12-30",
+   "when": "2:00 p.m. ET",
+   "text": "Minutes of the Fed's Dec. 8-9 meeting, 2:00 p.m. ET.",
+   "detail": "Release date and time per the Federal Reserve Board's December 2026 calendar.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "when": "Bond market early close 2:00 p.m. ET",
+   "text": "U.S. bond market's recommended early close is 2:00 p.m. ET on New Year's Eve; U.S. stock markets trade a full day.",
+   "detail": "Bond-market early close per SIFMA's holiday schedule for New Year's Day 2026/2027; NYSE Group's holiday calendar lists no early close for Dec. 31.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "when": "Closed",
+   "text": "U.S. stock and bond markets closed for New Year's Day.",
+   "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's holiday schedule for New Year's Day 2026/2027.",
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

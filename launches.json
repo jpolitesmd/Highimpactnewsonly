@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T16:40:00-05:00",
+  "updated": "2026-12-30T05:38:42-05:00",
   "block": {
     "start": "2026-12-21",
     "end": "2027-01-03",
@@ -8,22 +8,13 @@
   "source": "SpaceX launch schedule (spacex.com/launches) and SpaceX mission pages; NASA launch schedule",
   "launches": [
     {
-      "date": "2026-12-29",
-      "sort": "20:20",
-      "time": "8:20 p.m.–12:20 a.m. window",
+      "date": "2027-01-03",
+      "sort": "19:11",
+      "time": "7:11–11:11 p.m. window",
       "rocket": "Falcon 9",
       "mission": "USSF-494",
       "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
       "url": "https://www.spacex.com/launches/ussf494"
-    },
-    {
-      "date": "2027-01-02",
-      "sort": "12:38",
-      "time": "12:38–4:38 p.m. window",
-      "rocket": "Falcon 9",
-      "mission": "Starlink 15-19",
-      "site": "SLC-4E, Vandenberg Space Force Base, Calif.",
-      "url": "https://www.spacex.com/launches/sl-15-19"
     }
   ]
 }

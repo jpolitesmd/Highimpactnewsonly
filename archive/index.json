@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-30-morning",
+   "date": "2026-12-30",
+   "edition": "morning",
+   "count": 10,
+   "lead": "The Health Care Extenders and Improvement Act was signed into law by President Trump on Tuesday."
+  },
+  {
    "key": "2026-12-29-evening",
    "date": "2026-12-29",
    "edition": "evening",
@@ -1268,5 +1275,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-29T16:37:28-05:00"
+ "updated": "2026-12-30T05:38:56-05:00"
 }

@@ -1,76 +1,55 @@
 # X big-story leads
 
-Scan: Tuesday, Dec. 29, 2026, about 4:20–4:35 p.m. EST (pre-evening scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's U.S. top 50 trends at about 4:21 p.m. EST and non-retweet X post counts over roughly the prior 24 hours.
+Scan: Wednesday, Dec. 30, 2026, about 4:28–4:40 a.m. EST (pre-morning scan). X is an idea source only: every lead below traces to a primary or wire source. Stories must link only those sources, never X. Trending labels rest on X's U.S. top 50 trends at about 4:28 a.m. EST and non-retweet X post counts over roughly the prior 24 hours.
 
-**What's on X now:** U.S. trends are mostly sports (Warriors/Draymond ~119K, Porzingis, bowl games). News-side trends: Mike Waltz (~52K), Schumer (~33K), Fetterman (~11K), Foreign Relations (~8K), driven by the Cuba strikes and Schumer's 120th Congress committee assignments. None of the sports items is a final.
+**What's on X now:** U.S. trends are mostly NBA, bowl games and K-pop. On the news side: Schumer (~92K), Fetterman (~56K), Foreign Relations Committee (~38K), driven by Senate Democratic committee assignments, and Shield of the Americas (~22K), driven by Trump's Mar-a-Lago summit after the Cuba strikes. Alexandr Wang (~4K) is trending over leaked remarks. That's gossip, not a lead. None of the sports trends is a final.
 
 ## New confirmed leads
 
-- **Federal judge halts CFTC approval of single-stock perpetual futures on Kalshi, Coinbase and Bitnomial (update to the existing perps item; ruling not yet in items.json)**
-  - Confirmed fact: On Dec. 29, U.S. District Judge Lorna Schofield in Manhattan stayed the CFTC's approval of the never-expiring single-stock contracts and barred the agency and Chairman Michael Selig from letting them take effect. She found the CFTC likely acted unlawfully and that the contracts are probably SEC-regulated security-based swaps.
-  - Original source URL: https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/ (Reuters). Prefer the S.D.N.Y. opinion if found.
-  - Suggested section: Money (`money`) or Courts (`courts`), follow-on to the existing CFTC stock-perpetuals item; impact 3.
-  - Trending: low. About 440 posts in 24h; not on trends.
-  - Seen: Dec. 29, 2026, ~4:25 p.m. EST
+- **Trump hosts the Shield of the Americas summit at Mar-a-Lago, defends the Cuba strikes, and vows a "free Cuba" (not yet in items.json)**
+  - Confirmed fact: On the evening of Dec. 29, Trump met leaders from 14 countries in the U.S.-led anti-cartel Shield of the Americas group, including Argentina's Milei and El Salvador's Bukele. He defended the Dec. 28 strikes on Havana ("We will continue on, we're going to have a free Cuba") and said Rubio is in "extremely good talks" with Cuban representatives. Reuters reports Latin American leaders at the summit backed him.
+  - Original source URL: https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/ (Reuters); event video: https://www.c-span.org/event/white-house-event/president-trump-participates-in-a-meeting-with-leaders-of-the-shield-of-the-americas/450824 (C-SPAN). Use a whitehouse.gov transcript if one is posted.
+  - Suggested section: News (`news`), follow-on to `2026-12-28-us-strikes-cuba-havana-naval-shipyard` and `2026-12-29-un-security-council-cuba`; impact 3–4. Possibly bundle with the Mexico "work on land" remarks below.
+  - Trending: moderate to hard. "Shield of the Americas" is on the U.S. top 50 (~22K), and there are about 1,900 non-retweet posts in 24h on the exact phrase.
+  - Seen: Dec. 30, 2026, ~4:30 a.m. EST
 
-- **Trump says the U.S. will "start working on land" against drug cartels after Sheinbaum condemns the Cuba strikes (not yet in items.json)**
-  - Confirmed fact: At a Mar-a-Lago news conference on Monday, Dec. 28, Trump said Mexico is "totally controlled by the cartels," claimed sea drug flows had fallen 97%, and said "now we're going to start working on land." He did not say whether that meant Mexican soil. Sheinbaum said Mexico had no warning of any U.S. intervention.
-  - Original source URL: https://fox2now.com/news/border-report/trump-raises-prospect-of-land-operations-in-mexico-as-sheinbaum-condemns-us-strikes-on-cuba/ (Nexstar Border Report). No AP/Reuters text was found yet. Before running, find an AP or Reuters account or a White House transcript or video and link that instead. Frame it as a statement, not an announced operation.
-  - Suggested section: News (`news`); impact 3. Thread with the Cuba strikes and earlier cartel boat-strike items.
-  - Trending: low to moderate. About 770 posts in 24h on narrow terms, and X News lists it as a top story. Not on trends.
-  - Seen: Dec. 29, 2026, ~4:25 p.m. EST
+- **Schumer names Senate Democratic committee assignments for the 120th Congress: Fetterman gets Foreign Relations and El-Sayed doesn't (not yet in items.json)**
+  - Confirmed fact: On Dec. 29, Senate Democratic Leader Schumer announced committee assignments for the incoming Democratic majority. The Foreign Relations roster includes Van Hollen, Warnock, Fetterman, Kim and Gallego, and Coons is slated to chair. Incoming Sen. Abdul El-Sayed got HELP, Banking, Commerce and Small Business, not his requested Foreign Relations seat. Incoming Texas Sen. Talarico got Armed Services, among others.
+  - Original source URL: https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-unveils-democratic-committee-assignments-for-the-120th-congress-as-senate-democratic-majority-prepares-to-hit-the-ground-running (Senate Democratic Caucus, primary)
+  - Suggested section: News (`news`); impact 2 on substance. It's government-structure news for the new majority. Under the Trending bump it rates 3. Keep it factual and leave out the progressive-vs-establishment framing.
+  - Trending: hard. Schumer (~92K), Fetterman (~56K) and "Foreign Relations Committee" (~38K) are all on the U.S. top 50, with ~3,700 non-retweet posts in 24h on narrow terms.
+  - Seen: Dec. 30, 2026, ~4:30 a.m. EST
+
+- **Judge says Trump Media's $100,000-a-month early access to Trump's Truth Social posts likely violates the Constitution (not yet in items.json)**
+  - Confirmed fact: On Dec. 29, U.S. District Judge J. Paul Oetken in Manhattan found that paid early access ("Truth API," up to $100,000 a month) to the president's potentially market-moving posts likely violates the First and Fifth Amendment rights of the plaintiffs, The Intercept and Freedom of the Press Foundation. He denied a motion to dismiss but held off on issuing a blocking order so he could hear more arguments on its scope. Bloomberg reports he expects to issue one.
+  - Original source URL: https://www.reuters.com/legal/government/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-2026-12-29/ (Reuters). Prefer the S.D.N.Y. opinion if found. Don't say the service is blocked yet.
+  - Suggested section: Courts (`courts`); impact 3.
+  - Trending: low. About 480 posts in 24h; not on trends.
+  - Seen: Dec. 30, 2026, ~4:32 a.m. EST
+
+- **Poland confirms the drone that crashed in southeastern Poland on Dec. 26 was Russian, rejecting Putin's denial (not yet in items.json)**
+  - Confirmed fact: On Dec. 29, Prime Minister Donald Tusk said Polish services had "unequivocally" confirmed the drone that fell on Polish territory was Russian, said Warsaw would send evidence to the Kremlin, and warned that Russia is trying to divide NATO allies.
+  - Original source URL: https://www.reuters.com/world/poland-warns-russian-attempts-divide-nato-over-airspace-incursions-2026-12-29/ (Reuters)
+  - Suggested section: World (`world`); impact 3. A Russian drone on NATO soil counts as a world event, not a routine Russia-Ukraine strike, but it shouldn't lead unless NATO acts (for example, Article 4).
+  - Trending: low. About 230 posts in 24h.
+  - Seen: Dec. 30, 2026, ~4:34 a.m. EST
 
 ## Confirmed updates to existing items
 
-- **Russia-Ukraine: final 1,400-POW stage of the 3,400-prisoner swap set for Dec. 30–31 in Belarus; 48-hour truces over New Year and Orthodox Christmas (Jan. 7) confirmed.** Russia's negotiator Medinsky announced the dates on Dec. 29 and Trump confirmed them on Truth Social. Reuters: https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/ . This is a routine update to the existing prisoner-swap and holiday-ceasefire items, not a turning point, so it should not lead. Trending: low (about 220 posts in 24h). Seen ~4:28 p.m. EST.
-- **Hormuz: CENTCOM says a U.S. aircraft destroyed an IRGC sea drone suspected of trying to lay mines (Dec. 28).** Update `2026-12-29-qatari-lng-carrier-bu-samra-hit-hormuz` if a centcom.mil release or wire account is found. Do not link CENTCOM's X post. X News also carries it at midday. Trending: moderate (from the pre-morning scan, ~8,000 posts). Seen ~12:30 p.m. EST.
+- **Trump signed the Health Care Extenders and Improvement Act (H.R. 2290) on Dec. 29.** Update `2026-12-20-senate-passes-health-care-extenders-act`. The White House confirmed the signing through spokesperson Allison Schuster. Sources: https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21327 (House Energy and Commerce, primary). The bill includes hospital price-transparency provisions. Trending: low (~50 posts). Seen ~4:33 a.m. EST.
+- **Russia-Ukraine: the final 1,400-POW stage (700 each) of the 3,400-prisoner swap runs Dec. 30–31 in Belarus.** This is a routine update and shouldn't lead. Report the completed swap only once officials confirm it happened. Reuters: https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/ . Trending: low (~360 posts). Seen ~4:35 a.m. EST.
+- **Federal grand-jury subpoenas to unmask anonymous online critics of immigration enforcement ("Investigation 18").** A judge let the subpoenas stand with temporary limits on data access. Prosecutors must answer individual challenges by Jan. 4. CNN reported it Dec. 28. Find the court docket or a wire account before running it, and don't link X. https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media . Not in items.json; impact 3 if confirmed from the docket or a wire. Trending: low (~160 posts). Seen ~4:33 a.m. EST.
 
-## Still open from the midday scan (not yet in items.json at 4:20 p.m.; re-check before use)
+## Still open from earlier scans (not yet in items.json at 4:30 a.m.; re-check before use)
 
-- **UN Security Council holds emergency meeting on U.S. strikes on Cuba; Guterres says they violated international law, Waltz defends them (not yet in items.json)**
-  - Confirmed fact: At Cuba's request, the Security Council held an open emergency briefing on Tuesday, Dec. 29, on the Dec. 28 U.S. strike, under "Threats to international peace and security." Secretary-General Guterres said on Dec. 28 that he condemns the attack as "in violation of international law," and urged restraint at Tuesday's meeting, where China and Russia also condemned the strikes. U.S. Ambassador Mike Waltz told the council the strikes were to protect the U.S. homeland.
-  - Original source URL: https://www.un.org/sg/en/content/sg/press-events/2026-12-28/secretary-generals-press-encounter-cuba (UN, primary); https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php (Security Council Report); https://www.reuters.com/live/live-un-security-council-holds-emergency-meeting-after-us-strikes-cuba-2026-12-29/ (Reuters live). Prefer the press.un.org meeting coverage (SC/ number) once it's posted, and confirm Waltz's exact words from it or a wire account.
-  - Suggested section: News (`news`), follow-on to `2026-12-28-us-strikes-cuba-havana-naval-shipyard` and `2026-12-28-cuba-severs-diplomatic-ties-us`; impact 4.
-  - Trending: hard — "Mike Waltz" and "UN Security Council" are both on the U.S. top 50, alongside several Cuba-linked trends; ~5,100 non-retweet posts in 24h on narrow Security Council/Waltz/Guterres + Cuba terms.
-  - Seen: Dec. 29, 2026, ~12:30 p.m. EST
-
-- **Trump signs the Major Richard Star Take Care of America's Veterans Act (not yet in items.json)**
-  - Confirmed fact: The White House says Trump signed the bill into law on Dec. 28. It calls the act the most important veterans bill since the 2018 VA MISSION Act; X summaries say it ends the offset that blocks combat-injured veterans from receiving full retirement pay and VA disability pay together. Confirm that provision in the fact sheet or the enrolled bill text before stating it.
-  - Original source URL: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law/
-  - Suggested section: News (`news`). Could bundle with `2026-12-28-trump-signs-kayleighs-law` as "Trump signs two bills at Mar-a-Lago"; impact 3 (directly affects veterans).
-  - Trending: low — ~1,000 posts in 24h; not on trends.
-  - Seen: Dec. 29, 2026, ~12:35 p.m. EST
-
-- **Federal appeals court spares Moderna a $1.3B COVID vaccine patent payment to Arbutus and Genevant (not yet in items.json)**
-  - Confirmed fact: On Dec. 29, the U.S. Court of Appeals for the Federal Circuit ruled that a federal law shielding government contractors makes Moderna immune from Arbutus and Genevant's COVID-19 vaccine patent claims, reversing a Delaware federal court. The ruling means Moderna does not have to make an additional $1.3 billion settlement payment.
-  - Original source URL: https://www.reuters.com/business/healthcare-pharmaceuticals/moderna-wins-us-appeal-avoids-13-billion-payment-arbutus-patent-settlement-2026-12-29/ (Reuters). Prefer the opinion on cafc.uscourts.gov if found.
-  - Suggested section: Courts (`courts`) or Money (`money`); impact 2–3.
-  - Trending: low — ~120 posts in 24h.
-  - Seen: Dec. 29, 2026, ~12:36 p.m. EST
-
-- **FHFA: U.S. house prices fell 0.6% in October; up 1.5% from a year earlier (not yet in items.json)**
-  - Confirmed fact: FHFA's seasonally adjusted House Price Index fell 0.6% from September to October and rose 1.5% from October 2025 (released Dec. 29). X summaries call it the biggest monthly drop since 2011, but the release excerpt doesn't say that, so check FHFA's series before using it.
-  - Original source URL: https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year
-  - Suggested section: Money (`money`); impact 2–3. Could bundle with the trade item below as "economic data."
-  - Trending: low — ~1,700 posts in 24h on broad home-price terms; not on trends.
-  - Seen: Dec. 29, 2026, ~12:34 p.m. EST
-
-- **Census: U.S. goods trade deficit widened to $162.7B in November (not yet in items.json)**
-  - Confirmed fact: The Census advance report (Dec. 28) shows the goods deficit at $162.7 billion in November, up $13.0 billion from October's $149.7 billion. Exports fell $6.6 billion to $210.9 billion and imports rose $6.5 billion to $373.6 billion. Secondary outlets call it a record, so check the Census historical series before saying so.
-  - Original source URL: https://www.census.gov/econ/indicators/current/ (Census, primary; Advance Economic Indicators Report, November 2026)
-  - Suggested section: Money (`money`); impact 2–3.
-  - Trending: low — ~880 posts in 24h on "trade deficit."
-  - Seen: Dec. 29, 2026, ~12:38 p.m. EST
-
-- **Trump says he will ban remittances from the U.S. to Somalia by executive order (carried from pre-morning scan; still not in items.json)**
-  - Confirmed fact: On Dec. 27, Trump said he is directing his administration to ban money transfers from the U.S. to Somalia through an upcoming executive order. As of this scan, no signed order turned up in search. Somali American leaders in Minnesota have criticized the plan.
-  - Original source URL: https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27/ (Reuters). Check whitehouse.gov/presidential-actions for a signed order before saying it took effect.
-  - Suggested section: News (`news`); impact 3; thread with `2026-12-22-dhs-somali-refugees-feb-15-deadline`.
-  - Trending: low — ~700 posts in 24h.
-  - Seen: Dec. 29, 2026, ~12:40 p.m. EST
+- **Trump says the U.S. will "start working on land" against cartels after Sheinbaum condemns the Cuba strikes (Dec. 28 remarks).** Before running, find an AP or Reuters account or a White House transcript; the earlier source was Nexstar Border Report: https://fox2now.com/news/border-report/trump-raises-prospect-of-land-operations-in-mexico-as-sheinbaum-condemns-us-strikes-on-cuba/ . Frame it as a statement. Trending: low to moderate.
+- **Trump signs the Major Richard Star Take Care of America's Veterans Act (Dec. 28).** https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law/ . Confirm the concurrent-pay provision in the fact sheet or bill text. Impact 3. Could bundle with the health-extenders signing as bills Trump signed. Trending: low.
+- **Census: November goods trade deficit widened to $162.7B (advance report, Dec. 28).** https://www.census.gov/econ/indicators/current/ . Check the historical series before calling it a record. Impact 2–3. Trending: low.
+- **Trump says he'll ban U.S. remittances to Somalia by executive order (Dec. 27).** https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27/ . Check whitehouse.gov/presidential-actions for a signed order before saying it took effect. Impact 3. Trending: low.
 
 ## Watched, not confirmed (do not run)
 
-- Reports that U.S. diplomats may get 72–96 hours to leave Cuba still rest on unnamed officials; wait for State Department or Cuba MINREX confirmation.
-- Drone-light sightings over Sagua la Grande, Cuba: social video only.
-- "Trump calls the Federal Reserve America's biggest enemy": Truth Social commentary, not a policy action.
+- "Trump and Israel weigh joint strikes on Iran": deliberation reporting, not an action. Wait for an official announcement.
+- Israeli-source claim that the Cuba strikes stopped a drone assassination plot against Trump: unverified, single anonymous source.
+- Reports that U.S. diplomats may get 72–96 hours to leave Cuba still rest on unnamed officials.
+- Meta AI chief Alexandr Wang's leaked retreat remarks and apology: viral gossip, outside the site's bar.

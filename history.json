@@ -435,6 +435,13 @@
       "topic": "globe",
       "text": "President Trump issued an executive order banning payments and money transfers to Somalia from or through the United States, with limited exceptions.",
       "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
+    },
+    {
+      "date": "2026-12-31",
+      "impact": 4,
+      "topic": "capitol",
+      "text": "President Trump signed an aviation safety law requiring aircraft to carry technology that detects nearby planes and helicopters by the end of 2031, following the 2025 midair collision near Washington that killed 67 people.",
+      "url": "https://www.reuters.com/legal/government/trump-signs-us-aviation-safety-bill-after-fatal-air-collision-2026-12-31/"
     }
   ]
 }

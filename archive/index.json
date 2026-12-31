@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "key": "2026-12-31-evening",
+   "date": "2026-12-31",
+   "edition": "evening",
+   "count": 8,
+   "lead": "A new aviation safety law signed by President Trump requires aircraft to carry technology that detects nearby planes and helicopters."
+  },
+  {
    "key": "2026-12-31-morning",
    "date": "2026-12-31",
    "edition": "morning",
@@ -1289,5 +1296,5 @@
    "lead": "President Trump rejected Iran's latest proposal to reopen the Strait of Hormuz and end the war."
   }
  ],
- "updated": "2026-12-31T05:34:01-05:00"
+ "updated": "2026-12-31T16:35:27-05:00"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "threads": [
     {
       "id": "iran-war",
@@ -143,6 +143,12 @@
       "id": "cuba-tensions",
       "title": "U.S.-Cuba military and diplomatic tensions",
       "summary": "Escalating pressure on Havana, including U.S. naval movements, Trump administration warnings over potential military action, and regional diplomatic breaks with Cuba.",
+      "status": "active"
+    },
+    {
+      "id": "sudan-ethiopia",
+      "title": "Sudan and Ethiopia border tensions",
+      "summary": "Sudan and Ethiopia accuse each other of attacks and support for armed groups along their border during Sudan's civil war.",
       "status": "active"
     }
   ]

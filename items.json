@@ -1,6 +1,250 @@
 {
-  "updated": "2026-12-30T16:33:47-05:00",
+  "updated": "2026-12-31T05:34:01-05:00",
   "items": [
+    {
+      "id": "2026-12-30-trump-copper-tariff-january",
+      "impact": 4,
+      "region": "U.S.",
+      "section": "money",
+      "money_beat": "prices",
+      "topic": "trade",
+      "text": "President Trump set a 15% tariff on refined copper imports Wednesday, with the duty starting Jan. 1.",
+      "detail": "The tariff applies to listed refined copper products entering the U.S. from 12:01 a.m. ET on Jan. 1, 2027, and rises to 30% on Jan. 1, 2028. It is charged on top of other applicable duties. Trump said the measure is intended to increase domestic copper refining and reduce reliance on imports. In a separate proclamation, Trump ended duty-free trade benefits for South Africa and Rwanda under the African Growth and Opportunity Act starting Jan. 1, while the program continues for other eligible countries through 2028.",
+      "why": "Imported copper is used in electrical wiring, construction and manufacturing, so the tariff can raise costs for U.S. businesses.",
+      "time": "2026-12-30T21:39:01-05:00",
+      "time_known": true,
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+      "tags": [
+        "trump",
+        "copper",
+        "tariffs",
+        "trade"
+      ],
+      "thread": "trade-tariffs",
+      "pin": "2026-12-31 morning",
+      "pin_order": 1,
+      "added_at": "2026-12-31T05:34:01-05:00"
+    },
+    {
+      "id": "2026-12-30-trump-bans-money-transfers-somalia",
+      "impact": 4,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "policy",
+      "text": "A new executive order from President Trump bans payments and money transfers to Somalia, with limited exceptions.",
+      "detail": "The order Trump signed Wednesday covers direct and indirect transfers from or through the U.S., and those made by U.S. citizens, permanent residents and U.S. entities anywhere. It applies to existing contracts. Official U.S. government business and humanitarian or commercial activity authorized by the Treasury Department are exempt. Separately, the Treasury Department's Office of Foreign Assets Control allowed transactions started on or before Dec. 30 and commercial financial transactions through 12:01 a.m. ET on March 3, 2027, except transactions already prohibited by other Somalia sanctions. The administration said the ban is meant to cut funding to al-Shabaab.",
+      "why": "The order sharply restricts personal remittances that Somali-American families send to relatives in Somalia.",
+      "time": "2026-12-30T21:36:36-05:00",
+      "time_known": true,
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+      "tags": [
+        "trump",
+        "somalia",
+        "sanctions",
+        "remittances",
+        "treasury"
+      ],
+      "added_at": "2026-12-31T05:34:01-05:00"
+    },
+    {
+      "id": "2026-12-30-trump-signs-chinese-car-ban",
+      "impact": 4,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "capitol",
+      "text": "President Trump signed a law Wednesday banning Chinese cars from the U.S. through at least 2042.",
+      "detail": "A White House official told Reuters that Trump signed the legislation. The law allows the Commerce Department to extend the ban indefinitely and also extends prohibitions on Chinese heavy-duty trucks and buses to 2032. Lawmakers cited national security concerns about data collected from drivers, as well as U.S. jobs. China's foreign ministry called the measure protectionist and said China would safeguard its own interests.",
+      "why": "The law puts restrictions on Chinese vehicles into federal statute, limiting manufacturers' and buyers' access to those cars for years.",
+      "time": "2026-12-31T04:29:11-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/",
+      "tags": [
+        "trump",
+        "china",
+        "autos",
+        "congress",
+        "trade"
+      ],
+      "thread": "trade-tariffs",
+      "added_at": "2026-12-31T05:34:01-05:00"
+    },
+    {
+      "id": "2026-12-30-death-bets-act-signed",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "capitol",
+      "text": "The DEATH BETS Act, which bans prediction market contracts on war and death, is now law, the White House said Wednesday.",
+      "detail": "The White House listed S. 4035 among 65 bills Trump had signed, in a statement published Wednesday evening that did not give a specific signing date. The law amends the Commodity Exchange Act to prohibit listing contracts related to war, death and similar activities. Congress cleared the bipartisan measure on Dec. 21.",
+      "why": "Prediction markets cannot list contracts that let people wager on wars or individual deaths.",
+      "time": "2026-12-30T17:56:31-05:00",
+      "time_known": true,
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+      "tags": [
+        "congress",
+        "prediction-markets",
+        "cftc",
+        "legislation"
+      ],
+      "added_at": "2026-12-31T05:34:01-05:00"
+    },
+    {
+      "id": "2026-12-30-havana-embassy-americans-consider-departing",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "security",
+      "text": "The U.S. Embassy in Havana advised Americans in Cuba on Wednesday to consider leaving the island after U.S. strikes.",
+      "detail": "The embassy said the security environment is complex and can change quickly, and told Americans to limit their visibility in public and consider sheltering in place. Havana's Jos\u00e9 Mart\u00ed International Airport remains open, and some flights have resumed. The embassy will not offer routine consular services through Jan. 1, 2027, though emergency services remain available. In a later regional alert, the U.S. government warned that the situation in Cuba could affect air transportation in the Caribbean.",
+      "why": "Americans in Cuba face continuing security and travel uncertainty following Monday's U.S. strikes.",
+      "time": "2026-12-30T19:09:14-05:00",
+      "time_known": true,
+      "source": "U.S. Embassy in Cuba",
+      "url": "https://cu.usembassy.gov/security-alert-u-s-embassy-havana-cuba-december-30-2026/",
+      "tags": [
+        "cuba",
+        "travel",
+        "state-department"
+      ],
+      "thread": "cuba-tensions",
+      "added_at": "2026-12-31T05:34:01-05:00"
+    },
+    {
+      "id": "2026-12-30-trump-notifies-congress-cuba-strikes",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "war",
+      "text": "President Trump formally notified Congress of the U.S. strikes on Cuba, describing them as limited and planned, AP reported.",
+      "detail": "In a letter sent Tuesday to Senate President pro tempore Chuck Grassley and obtained by AP, Trump said the strikes on a naval shipyard in Havana were designed to minimize civilian casualties. He wrote that U.S. forces remain ready to defend the naval station at Guantanamo Bay and the U.S. Embassy if Cuba escalates. Trump called the action consistent with his responsibility to protect Americans and U.S. interests.",
+      "why": "The notice sets out the administration's formal explanation of the strikes as Democrats prepare to take control of Congress on Jan. 3.",
+      "time": "2026-12-30T23:35:00-05:00",
+      "time_known": true,
+      "source": "AP",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "tags": [
+        "trump",
+        "cuba",
+        "congress",
+        "war-powers"
+      ],
+      "thread": "cuba-tensions",
+      "added_at": "2026-12-31T05:34:01-05:00"
+    },
+    {
+      "id": "2026-12-30-judge-allows-dc-planning-commission-meeting",
+      "impact": 3,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "court",
+      "text": "The National Capital Planning Commission's Thursday meeting on President Trump's Washington projects can proceed, a federal judge ruled Wednesday.",
+      "detail": "U.S. District Judge Ana Reyes rejected a request by District of Columbia officials to delay the special meeting, saying they had not shown a substantial likelihood that they have legal standing to challenge its scheduling before the commission acts. Projects include changes at East Potomac Park, the Tidal Basin and the Lincoln Memorial Promenade. Reyes said her ruling was narrow and that earlier orders blocking the shutdown and renovation of East Potomac Park remain in effect.",
+      "why": "The commission can vote on several presidential construction projects days before Democrats take control of Congress.",
+      "time": "2026-12-30T18:12:11-05:00",
+      "time_known": true,
+      "source": "AP",
+      "url": "https://apnews.com/article/trump-dc-projects-planning-commission-meeting-8f9d35965a289b3a2301c496a3626b12",
+      "tags": [
+        "courts",
+        "trump",
+        "washington-dc",
+        "east-potomac"
+      ],
+      "added_at": "2026-12-31T05:34:01-05:00"
+    },
+    {
+      "id": "2026-12-31-russia-ukraine-new-year-ceasefire",
+      "impact": 3,
+      "region": "World",
+      "world_region": "europe",
+      "section": "news",
+      "topic": "conflict",
+      "text": "Russia and Ukraine began a 48-hour New Year ceasefire on Thursday and prepared to exchange more prisoners of war.",
+      "detail": "The previously agreed truce started at midnight Moscow time, and Russia's Defense Ministry said its military would abide by it. Each side exchanged 350 prisoners on Wednesday, and the same number is scheduled to be swapped Thursday in Belarus. Another holiday ceasefire is set for Jan. 6 to Jan. 8. Before Thursday's truce began, Russian attacks on Wednesday cut water and power in parts of Kyiv, and a Ukrainian drone attack killed 19 people in Lgov, Russia, the Kursk region's governor said.",
+      "why": "The temporary pause follows a similar Christmas truce that both sides accused each other of violating.",
+      "time": "2026-12-31T03:25:39-05:00",
+      "time_known": true,
+      "source": "AP",
+      "url": "https://apnews.com/bd174b4676c52a669054ea42af13f14a",
+      "tags": [
+        "russia",
+        "ukraine",
+        "ceasefire",
+        "prisoners"
+      ],
+      "thread": "russia-ukraine",
+      "added_at": "2026-12-31T05:34:01-05:00"
+    },
+    {
+      "id": "2026-12-31-kashmir-gurez-avalanche",
+      "impact": 3,
+      "region": "World",
+      "world_region": "asia",
+      "section": "news",
+      "topic": "disaster",
+      "text": "An avalanche in India's Kashmir region likely killed around 60 people Thursday, the region's chief minister said.",
+      "detail": "Jammu and Kashmir Chief Minister Omar Abdullah said the final toll in GG Sheikh village in the Gurez valley had not yet been determined. National disaster response teams were being mobilized to reach the remote area, where heavy snowfall and bad weather have hampered rescues. The avalanche came during the heaviest snowfall in decades in the region.",
+      "why": "Snowfall has cut off several villages as rescue teams try to reach people trapped by the avalanche.",
+      "time": "2026-12-31T04:36:22-05:00",
+      "time_known": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/environment/dozens-feared-buried-under-avalanche-indian-kashmir-official-says-2026-12-31/",
+      "tags": [
+        "india",
+        "kashmir",
+        "avalanche",
+        "weather"
+      ],
+      "added_at": "2026-12-31T05:34:01-05:00"
+    },
+    {
+      "id": "2026-12-30-ethiopia-accuses-sudan-metema-shelling",
+      "impact": 3,
+      "region": "World",
+      "world_region": "africa",
+      "section": "news",
+      "topic": "conflict",
+      "text": "Ethiopia accused Sudan's army of killing scores of civilians in shelling on the Ethiopian border town of Metema.",
+      "detail": "Ethiopia's foreign ministry said late Wednesday that Sudanese forces carried out shelling and drone strikes on Sunday, damaging civilian infrastructure including a water-drilling project. An adviser to Sudan's Sovereign Council, Amgad Fareid, rejected the accusations as baseless. Sudan has requested an independent U.N. fact-finding mission into attacks it says were launched from Ethiopian territory and proposed a demilitarized border zone.",
+      "why": "The exchange raises the risk that Sudan's civil war will spread into a direct conflict with Ethiopia.",
+      "time": "2026-12-31T04:08:04-05:00",
+      "time_known": false,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/africa/ethiopia-says-sudan-shelling-killed-scores-civilians-border-town-2026-12-31/",
+      "tags": [
+        "ethiopia",
+        "sudan",
+        "border",
+        "conflict"
+      ],
+      "thread": "sudan-ethiopia",
+      "added_at": "2026-12-31T05:34:01-05:00"
+    },
+    {
+      "id": "2026-12-30-rose-parade-postponed-storm",
+      "impact": 2,
+      "region": "U.S.",
+      "section": "news",
+      "topic": "weather",
+      "text": "The New Year's Day Rose Parade in Pasadena, California, was postponed because of a storm, organizers announced Wednesday.",
+      "detail": "The Pasadena Tournament of Roses said it hopes to hold the parade on Saturday, Jan. 2, but has not confirmed that date. It is the first time weather has forced the parade to move to another day. The National Weather Service warned of wind gusts up to 45 mph in Pasadena and considerable flood risk across Southern California. The Rose Bowl college football game remains scheduled for Friday.",
+      "why": "Hundreds of thousands of spectators normally attend the annual parade.",
+      "time": "2026-12-30T22:38:53-05:00",
+      "time_known": true,
+      "source": "AP",
+      "url": "https://apnews.com/article/rose-parade-new-year-weather-snow-rain-1aeb8c1d7db5d170a3f5c00e7eebff71",
+      "tags": [
+        "california",
+        "rose-parade",
+        "storm",
+        "weather"
+      ],
+      "added_at": "2026-12-31T05:34:01-05:00"
+    },
     {
       "id": "2026-12-30-trump-signs-103-bills",
       "impact": 4,
@@ -1855,7 +2099,8 @@
         "border",
         "africa"
       ],
-      "added_at": "2026-12-26T05:40:00-05:00"
+      "added_at": "2026-12-26T05:40:00-05:00",
+      "thread": "sudan-ethiopia"
     },
     {
       "id": "2026-12-25-pakistan-closes-al-jazeera-bureau",
@@ -2062,7 +2307,8 @@
         "border",
         "conflict"
       ],
-      "added_at": "2026-12-25T16:31:00-05:00"
+      "added_at": "2026-12-25T16:31:00-05:00",
+      "thread": "sudan-ethiopia"
     },
     {
       "id": "2026-12-25-coinbase-deposit-bug-theft",

@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-31",
+ "edition": "morning",
+ "subject": "Thursday, Dec 31 - Morning edition",
+ "published": "2026-12-31T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2026-12-30-trump-copper-tariff-january",
+   "section": "money",
+   "text": "President Trump set a 15% tariff on refined copper imports Wednesday, with the duty starting Jan. 1.",
+   "detail": "The tariff applies to listed refined copper products entering the U.S. from 12:01 a.m. ET on Jan. 1, 2027, and rises to 30% on Jan. 1, 2028. It is charged on top of other applicable duties. Trump said the measure is intended to increase domestic copper refining and reduce reliance on imports. In a separate proclamation, Trump ended duty-free trade benefits for South Africa and Rwanda under the African Growth and Opportunity Act starting Jan. 1, while the program continues for other eligible countries through 2028.",
+   "why": "Imported copper is used in electrical wiring, construction and manufacturing, so the tariff can raise costs for U.S. businesses.",
+   "impact": 4,
+   "topic": "trade",
+   "region": "U.S.",
+   "time": "2026-12-30T21:39:01-05:00",
+   "time_known": true,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+  },
+  {
+   "id": "2026-12-30-trump-signs-chinese-car-ban",
+   "section": "news",
+   "text": "President Trump signed a law Wednesday banning Chinese cars from the U.S. through at least 2042.",
+   "detail": "A White House official told Reuters that Trump signed the legislation. The law allows the Commerce Department to extend the ban indefinitely and also extends prohibitions on Chinese heavy-duty trucks and buses to 2032. Lawmakers cited national security concerns about data collected from drivers, as well as U.S. jobs. China's foreign ministry called the measure protectionist and said China would safeguard its own interests.",
+   "why": "The law puts restrictions on Chinese vehicles into federal statute, limiting manufacturers' and buyers' access to those cars for years.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "U.S.",
+   "time": "2026-12-31T04:29:11-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/"
+  },
+  {
+   "id": "2026-12-30-trump-bans-money-transfers-somalia",
+   "section": "news",
+   "text": "A new executive order from President Trump bans payments and money transfers to Somalia, with limited exceptions.",
+   "detail": "The order Trump signed Wednesday covers direct and indirect transfers from or through the U.S., and those made by U.S. citizens, permanent residents and U.S. entities anywhere. It applies to existing contracts. Official U.S. government business and humanitarian or commercial activity authorized by the Treasury Department are exempt. Separately, the Treasury Department's Office of Foreign Assets Control allowed transactions started on or before Dec. 30 and commercial financial transactions through 12:01 a.m. ET on March 3, 2027, except transactions already prohibited by other Somalia sanctions. The administration said the ban is meant to cut funding to al-Shabaab.",
+   "why": "The order sharply restricts personal remittances that Somali-American families send to relatives in Somalia.",
+   "impact": 4,
+   "topic": "policy",
+   "region": "U.S.",
+   "time": "2026-12-30T21:36:36-05:00",
+   "time_known": true,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
+  },
+  {
+   "id": "2026-12-31-kashmir-gurez-avalanche",
+   "section": "news",
+   "text": "An avalanche in India's Kashmir region likely killed around 60 people Thursday, the region's chief minister said.",
+   "detail": "Jammu and Kashmir Chief Minister Omar Abdullah said the final toll in GG Sheikh village in the Gurez valley had not yet been determined. National disaster response teams were being mobilized to reach the remote area, where heavy snowfall and bad weather have hampered rescues. The avalanche came during the heaviest snowfall in decades in the region.",
+   "why": "Snowfall has cut off several villages as rescue teams try to reach people trapped by the avalanche.",
+   "impact": 3,
+   "topic": "disaster",
+   "region": "World",
+   "time": "2026-12-31T04:36:22-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/environment/dozens-feared-buried-under-avalanche-indian-kashmir-official-says-2026-12-31/"
+  },
+  {
+   "id": "2026-12-30-ethiopia-accuses-sudan-metema-shelling",
+   "section": "news",
+   "text": "Ethiopia accused Sudan's army of killing scores of civilians in shelling on the Ethiopian border town of Metema.",
+   "detail": "Ethiopia's foreign ministry said late Wednesday that Sudanese forces carried out shelling and drone strikes on Sunday, damaging civilian infrastructure including a water-drilling project. An adviser to Sudan's Sovereign Council, Amgad Fareid, rejected the accusations as baseless. Sudan has requested an independent U.N. fact-finding mission into attacks it says were launched from Ethiopian territory and proposed a demilitarized border zone.",
+   "why": "The exchange raises the risk that Sudan's civil war will spread into a direct conflict with Ethiopia.",
+   "impact": 3,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-31T04:08:04-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/ethiopia-says-sudan-shelling-killed-scores-civilians-border-town-2026-12-31/"
+  },
+  {
+   "id": "2026-12-30-trump-signs-103-bills",
+   "section": "news",
+   "text": "President Trump signed 103 bills into law, including changes to family leave and foreign surveillance, the White House said Wednesday.",
+   "detail": "The FAIR Leave Act repeals limits in the Family and Medical Leave Act that applied to married couples employed by the same employer. Other new laws extend foreign intelligence authorities under Title VII of the Foreign Intelligence Surveillance Act, renew the Terrorism Risk Insurance Program through 2034 and extend the Export-Import Bank's authority through 2031. Trump also established the Historic Greenwood District—Black Wall Street National Monument in Tulsa, Oklahoma, and signed two resolutions disapproving the EPA's authorization of changes to California's rules for ships and harbor vessels.",
+   "why": "The laws change family leave, surveillance authority and several federal programs affecting workers and businesses.",
+   "impact": 4,
+   "topic": "congress",
+   "region": "U.S.",
+   "time": "2026-12-30T15:26:20-05:00",
+   "time_known": true,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
+  },
+  {
+   "id": "2026-12-30-mozambique-attacks-religious-communities",
+   "section": "news",
+   "text": "Mozambique's government condemned attacks on religious communities Wednesday after a Catholic bishop said 34 men abducted from a chapel were found beheaded.",
+   "detail": "Bishop Atanásio Amosse Canira of Lichinga told the BBC that gunmen abducted people from three churches in a remote village in Niassa province on Dec. 20 and that 34 of those abducted were found beheaded. He said more people had been seized and he feared the death toll would rise. The government condemned the violence and religious persecution. Archbishop-elect António Juliasse had described an attack in which two people were killed and about 50 men were taken.",
+   "why": "The reported killings mark violence spreading beyond Cabo Delgado, where an insurgency linked to the Islamic State has fought since 2017.",
+   "impact": 4,
+   "topic": "war",
+   "region": "World",
+   "time": "2026-12-30T08:09:00-05:00",
+   "time_known": true,
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"
+  },
+  {
+   "id": "2026-12-30-trump-notifies-congress-cuba-strikes",
+   "section": "news",
+   "text": "President Trump formally notified Congress of the U.S. strikes on Cuba, describing them as limited and planned, AP reported.",
+   "detail": "In a letter sent Tuesday to Senate President pro tempore Chuck Grassley and obtained by AP, Trump said the strikes on a naval shipyard in Havana were designed to minimize civilian casualties. He wrote that U.S. forces remain ready to defend the naval station at Guantanamo Bay and the U.S. Embassy if Cuba escalates. Trump called the action consistent with his responsibility to protect Americans and U.S. interests.",
+   "why": "The notice sets out the administration's formal explanation of the strikes as Democrats prepare to take control of Congress on Jan. 3.",
+   "impact": 3,
+   "topic": "war",
+   "region": "U.S.",
+   "time": "2026-12-30T23:35:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
+  },
+  {
+   "id": "2026-12-30-havana-embassy-americans-consider-departing",
+   "section": "news",
+   "text": "The U.S. Embassy in Havana advised Americans in Cuba on Wednesday to consider leaving the island after U.S. strikes.",
+   "detail": "The embassy said the security environment is complex and can change quickly, and told Americans to limit their visibility in public and consider sheltering in place. Havana's José Martí International Airport remains open, and some flights have resumed. The embassy will not offer routine consular services through Jan. 1, 2027, though emergency services remain available. In a later regional alert, the U.S. government warned that the situation in Cuba could affect air transportation in the Caribbean.",
+   "why": "Americans in Cuba face continuing security and travel uncertainty following Monday's U.S. strikes.",
+   "impact": 3,
+   "topic": "security",
+   "region": "U.S.",
+   "time": "2026-12-30T19:09:14-05:00",
+   "time_known": true,
+   "source": "U.S. Embassy in Cuba",
+   "url": "https://cu.usembassy.gov/security-alert-u-s-embassy-havana-cuba-december-30-2026/"
+  },
+  {
+   "id": "2026-12-30-judge-allows-dc-planning-commission-meeting",
+   "section": "news",
+   "text": "The National Capital Planning Commission's Thursday meeting on President Trump's Washington projects can proceed, a federal judge ruled Wednesday.",
+   "detail": "U.S. District Judge Ana Reyes rejected a request by District of Columbia officials to delay the special meeting, saying they had not shown a substantial likelihood that they have legal standing to challenge its scheduling before the commission acts. Projects include changes at East Potomac Park, the Tidal Basin and the Lincoln Memorial Promenade. Reyes said her ruling was narrow and that earlier orders blocking the shutdown and renovation of East Potomac Park remain in effect.",
+   "why": "The commission can vote on several presidential construction projects days before Democrats take control of Congress.",
+   "impact": 3,
+   "topic": "court",
+   "region": "U.S.",
+   "time": "2026-12-30T18:12:11-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/trump-dc-projects-planning-commission-meeting-8f9d35965a289b3a2301c496a3626b12"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 5
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [
+  {
+   "id": "2026-12-30-snap-states-child-safety-settlement",
+   "section": "tech",
+   "text": "Snapchat's owner agreed Wednesday to pay up to $500 million and add safety protections in a settlement with 38 attorneys general.",
+   "detail": "The bipartisan coalition was led by Illinois Attorney General Kwame Raoul. His office said Snap will pay $337 million, rising to as much as $500 million if all eligible states and territories join. The settlement resolves claims that Snap designed the app to entice young people and failed to address abusive practices, among other allegations. Under the agreement, Snapchat will keep chats for seven days by default, and teens and their parents can control or disable certain features, such as Snapstreaks.",
+   "why": "The agreement changes how one of the largest messaging apps protects teenage users across the country.",
+   "impact": 3,
+   "topic": "law",
+   "region": "U.S.",
+   "time": "2026-12-30T13:06:10-05:00",
+   "time_known": false,
+   "source": "Illinois Attorney General",
+   "url": "https://illinoisattorneygeneral.gov/news/story/attorney-general-kwame-raoul-leads-bipartisan-national-settlement-with-snapchat"
+  }
+ ],
+ "week": [
+  {
+   "id": "2026-12-28-cuba-severs-diplomatic-ties-us",
+   "section": "news",
+   "text": "Cuba severed its remaining diplomatic ties with the United States on Monday, ordering American diplomats out and halting deportation flights after the U.S. strike on Havana.",
+   "detail": "Foreign Minister Bruno Rodríguez Parrilla announced at a press conference in Havana that Cuba would expel U.S. diplomats and stop accepting deportation flights of Cuban nationals, saying Cuba \"has every right to defend its independence, its sovereignty and its territorial integrity.\" He denied that Cuba was developing weapons to attack the U.S. President Miguel Díaz-Canel said one person was wounded and infrastructure was damaged in the strike, and said his government wants to avoid escalation but would \"respond forcefully\" to any attack. Speaking Monday, President Trump said the targeted Cuban drone and missile systems posed a threat and warned that \"we may go all the way,\" adding, \"We're not finished.\" Germany demanded an explanation from the U.S., according to the Associated Press.",
+   "why": "The most dramatic break in U.S.-Cuba relations in decades, cutting off diplomatic channels and deportation cooperation as Trump signals more strikes are possible.",
+   "impact": 5,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-28T09:00:00-05:00",
+   "time_known": false,
+   "source": "Politico",
+   "url": "https://www.politico.com/news/2026/12/28/cuba-suspends-diplomatic-relations-with-the-us-01228251"
+  },
+  {
+   "id": "2026-12-28-us-strikes-cuba-havana-naval-shipyard",
+   "section": "news",
+   "text": "U.S. military strikes hit a naval shipyard in Havana early Monday, which President Trump said were meant to eliminate Cuba's drone and missile program.",
+   "detail": "In a Truth Social post just after 2 a.m. ET, Trump said that \"at my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba,\" and that the strike destroyed \"the Military Facility and Naval Shipyard in the Port of Havana,\" where he said Cuba had been building, assembling and testing attack drones. He called the strike \"completely successful\" and warned that if Cuba made \"any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them.\" Defense Secretary Pete Hegseth said the strikes were led by Southern Command and delivered by F-35 fighter jets, and Trump told Fox News that 32 bombs were dropped. The Federal Aviation Administration banned U.S. airlines from Cuban airspace until Monday afternoon over \"risks associated with ongoing military activity.\" Cuba's government called the attack a violation of international law, and its ambassador to the United Nations, Ernesto Soberon Guzman, called it an \"unacceptable assault on Cuba's sovereignty.\" The Associated Press reported the strikes were the most direct confrontation between the U.S. and Cuba since the failed Bay of Pigs invasion more than six decades ago; no casualties had been confirmed early Monday. AP noted it was not clear that Cuba has the drone and missile program Trump described.",
+   "why": "Marks the first direct U.S. military strike on Cuban territory in more than 60 years and a major escalation after months of U.S. pressure on Havana.",
+   "impact": 5,
+   "topic": "conflict",
+   "region": "U.S.",
+   "time": "2026-12-28T02:05:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026"
+  },
+  {
+   "id": "2026-12-29-trump-signs-health-care-extenders-act",
+   "section": "news",
+   "text": "The Health Care Extenders and Improvement Act was signed into law by President Trump on Tuesday.",
+   "detail": "The bipartisan law, H.R. 2290, requires hospitals to publish standard prices for each item and service and to post consumer-friendly information on services patients can shop for. It also bans pharmacy benefit managers from using spread pricing in Medicaid, a practice in which they keep part of the amount paid for prescription drugs. The law renews the Community Health Center Fund, the National Health Service Corps and the Special Diabetes Programs through Dec. 31, 2027, and provides Medicare coverage for certain pharmacist services in testing and treating respiratory illnesses. It also requires serial numbers on pill presses to curb their use in making illicit drugs.",
+   "why": "The nationwide law changes hospital price reporting, Medicaid drug payments and funding for community health programs.",
+   "impact": 4,
+   "topic": "health",
+   "region": "U.S.",
+   "time": "2026-12-29T18:00:00-05:00",
+   "time_known": false,
+   "source": "House Energy and Commerce Committee",
+   "url": "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21327"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-31",
+   "when": "Bond market early close 2:00 p.m. ET",
+   "text": "U.S. bond market's recommended early close is 2:00 p.m. ET on New Year's Eve; U.S. stock markets trade a full day.",
+   "detail": "Bond-market early close per SIFMA's holiday schedule for New Year's Day 2026/2027; NYSE Group's holiday calendar lists no early close for Dec. 31.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "when": "Closed",
+   "text": "U.S. stock and bond markets closed for New Year's Day.",
+   "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's holiday schedule for New Year's Day 2026/2027.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "when": "Noon ET",
+   "text": "The 120th Congress convenes at noon, opening with the election of the House speaker; Democrats nominated Hakeem Jeffries for speaker.",
+   "detail": "A new Congress begins at noon on Jan. 3 of each odd-numbered year, per the Office of the Clerk of the U.S. House of Representatives; the speaker election is the House's first order of business.",
+   "tags": [
+    "congress"
+   ]
+  }
+ ]
+}

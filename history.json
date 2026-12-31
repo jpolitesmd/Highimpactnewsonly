@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "events": [
     {
       "date": "2026-01-03",
@@ -421,6 +421,20 @@
       "topic": "conflict",
       "text": "The U.S. military struck a naval shipyard in Havana that President Trump said was used for Cuba's drone and missile program, the most direct U.S. confrontation with Cuba since the 1961 Bay of Pigs invasion; Cuba responded by severing its remaining diplomatic ties with the U.S., ordering American diplomats out and halting deportation flights.",
       "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026"
+    },
+    {
+      "date": "2026-12-30",
+      "impact": 4,
+      "topic": "trade",
+      "text": "President Trump signed a law banning Chinese cars from the United States through at least 2042.",
+      "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/"
+    },
+    {
+      "date": "2026-12-30",
+      "impact": 4,
+      "topic": "globe",
+      "text": "President Trump issued an executive order banning payments and money transfers to Somalia from or through the United States, with limited exceptions.",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
     }
   ]
 }

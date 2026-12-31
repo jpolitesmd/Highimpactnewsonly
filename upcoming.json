@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-30",
  "events": [
-  {
-   "date": "2026-12-30",
-   "when": "2:00 p.m. ET",
-   "text": "Minutes of the Fed's Dec. 8-9 meeting, 2:00 p.m. ET.",
-   "detail": "Release date and time per the Federal Reserve Board's December 2026 calendar.",
-   "buzz": true,
-   "tags": [
-    "markets"
-   ]
-  },
   {
    "date": "2026-12-31",
    "when": "Bond market early close 2:00 p.m. ET",
@@ -112,6 +102,25 @@
    "when": "10:00 a.m. ET",
    "text": "University of Michigan preliminary January consumer sentiment, 10:00 a.m. ET.",
    "detail": "Preliminary January release date per the University of Michigan Surveys of Consumers schedule; releases are at 10:00 a.m. ET.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "when": "10:00 a.m. ET",
+   "text": "Delta Air Lines holds a conference call on its December-quarter and full-year 2026 results at 10:00 a.m. ET.",
+   "detail": "Conference call and webcast at 10:00 a.m. ET Tuesday, Jan. 12, per Delta Air Lines' Dec. 22 announcement.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "when": "8:30 a.m. ET",
+   "text": "December Consumer Price Index (CPI), 8:30 a.m. ET.",
+   "detail": "Release date and time per the BLS CPI release schedule.",
+   "buzz": true,
    "tags": [
     "markets"
    ]

@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "events": [
-  {
-   "date": "2026-12-31",
-   "when": "Bond market early close 2:00 p.m. ET",
-   "text": "U.S. bond market's recommended early close is 2:00 p.m. ET on New Year's Eve; U.S. stock markets trade a full day.",
-   "detail": "Bond-market early close per SIFMA's holiday schedule for New Year's Day 2026/2027; NYSE Group's holiday calendar lists no early close for Dec. 31.",
-   "tags": [
-    "markets"
-   ]
-  },
   {
    "date": "2027-01-01",
    "when": "Closed",
@@ -121,6 +112,34 @@
    "text": "December Consumer Price Index (CPI), 8:30 a.m. ET.",
    "detail": "Release date and time per the BLS CPI release schedule.",
    "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "when": "8:30 a.m. ET",
+   "text": "December Producer Price Index (PPI), 8:30 a.m. ET.",
+   "detail": "Release date and time per the BLS PPI release schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "when": "Before the open",
+   "text": "JPMorgan Chase reports fourth-quarter and full-year 2026 results at about 7:00 a.m. ET, with a conference call at 8:30 a.m. ET.",
+   "detail": "Results at approximately 7:00 a.m. ET and conference call at 8:30 a.m. ET Thursday, Jan. 14, per JPMorganChase's Dec. 18 announcement.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "when": "Before the open",
+   "text": "Morgan Stanley reports fourth-quarter and full-year 2026 results at about 7:30 a.m. ET, with a conference call at 9:30 a.m. ET.",
+   "detail": "Results at approximately 7:30 a.m. ET and conference call at 9:30 a.m. ET Thursday, Jan. 14, per Morgan Stanley's announcement.",
    "tags": [
     "markets"
    ]

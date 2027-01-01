@@ -1,0 +1,233 @@
+{
+ "date": "2027-01-01",
+ "edition": "morning",
+ "subject": "Friday, Jan 1 - Morning edition",
+ "published": "2027-01-01T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2027-01-01-trump-canada-auto-tariffs-35",
+   "section": "money",
+   "text": "President Trump signed a proclamation Thursday raising tariffs on Canadian passenger vehicles and core auto parts to 35%.",
+   "detail": "The tariff on Canadian passenger vehicles rises from 25% to 35%, and Canadian core automobile parts will also face a 35% tariff. For vehicles and parts that qualify under the U.S.-Mexico-Canada trade agreement, the tariff applies only to non-U.S. content. The Commerce Department will set the start date in a Federal Register notice, and the duties will begin no later than one week after that notice is published. Canadian Prime Minister Mark Carney called the tariffs unjustified and said Canada would take appropriate action if they are implemented. The same day, Trump separately signed a proclamation creating tariff breaks for companies that expand car and engine production in the U.S.",
+   "why": "The higher tariffs raise the cost of importing Canadian-made cars and parts into the United States.",
+   "impact": 4,
+   "topic": "trade",
+   "region": "U.S.",
+   "time": "2026-12-31T16:30:00-05:00",
+   "time_known": true,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/"
+  },
+  {
+   "id": "2027-01-01-california-child-social-media-laws",
+   "section": "tech",
+   "text": "California's two new social media laws on personalized feeds and warning labels for young users took effect Friday.",
+   "detail": "AB 1709 prohibits algorithmically generated personalized feeds, which California describes as addictive, and autoplay features for children under 16. AB 56 requires social media companies to periodically display a warning label to children and teens. California Attorney General Rob Bonta said Thursday that two federal courts had denied attempts to block the laws: one by the tech trade group NetChoice against AB 56, and another by Google, Meta and TikTok against AB 1709. A separate lawsuit filed Thursday by NetChoice seeks to block a New York law intended to protect children from online predators, Reuters reported.",
+   "why": "The laws change how social media platforms serve California's children and teenagers.",
+   "impact": 4,
+   "topic": "tech",
+   "region": "U.S.",
+   "time": "2027-01-01T00:01:00-05:00",
+   "time_known": false,
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-critical-early-wins-defending-social-media-safety"
+  },
+  {
+   "id": "2027-01-01-grok-5-beta-launch",
+   "section": "tech",
+   "text": "SpaceX Super Intelligence launched Grok 5 in beta on Thursday, describing it as its new frontier AI model.",
+   "detail": "The company says Grok 5 is designed for coding, engineering and knowledge work, including chip design, flight software and vehicle simulation. The company also claims the model exceeds all publicly available models on engineering benchmarks from SpaceX and Tesla. During the beta, the company says, API pricing is half off and usage limits are substantially higher.",
+   "why": "The release adds a major new model to the competition among artificial intelligence companies.",
+   "impact": 4,
+   "topic": "tech",
+   "region": "U.S.",
+   "time": "2026-12-31T16:47:03-05:00",
+   "time_known": false,
+   "source": "SpaceX Super Intelligence",
+   "url": "https://x.ai/news/grok-5"
+  },
+  {
+   "id": "2027-01-01-china-countermeasures-car-ban",
+   "section": "money",
+   "text": "China vowed Friday to take countermeasures against the new U.S. law banning Chinese cars.",
+   "detail": "A spokesperson for China's commerce ministry said China \"firmly opposed\" the law, which President Trump signed Wednesday and which bans Chinese cars until at least 2042. The spokesperson said China would \"resolutely take countermeasures to firmly safeguard national sovereignty, security, and development interests.\"",
+   "why": "China's response raises the prospect of further trade disputes between the world's two largest economies.",
+   "impact": 3,
+   "topic": "trade",
+   "region": "World",
+   "time": "2027-01-01T01:00:00-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/"
+  },
+  {
+   "id": "2027-01-01-california-new-year-storm",
+   "section": "news",
+   "text": "Another powerful winter storm flooded streets and caused mudslides across Southern California on New Year's Day, AP reported.",
+   "detail": "Firefighters rescued several families in Topanga Canyon after a landslide and rising floodwaters trapped them in their homes. The National Weather Service confirmed that a tornado with 75 mph winds touched down Thursday in Altadena. In the Sierra Nevada, heavy snow prompted officials to close Interstate 80 over Donner Summit to the Nevada state line. Mandatory evacuation orders remained in place for more than 200 properties, Los Angeles Mayor Nithya Raman said, and the Rose Parade in Pasadena was postponed until Saturday.",
+   "why": "Flooding, mudslides and heavy snow continue to disrupt homes and travel across California.",
+   "impact": 3,
+   "topic": "weather",
+   "region": "U.S.",
+   "time": "2027-01-01T00:02:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/california-storm-extreme-weather-9c0922154af5e0830910a7c9fe31dd13"
+  },
+  {
+   "id": "2026-12-31-trump-auto-tariff-relief-us-factories",
+   "section": "money",
+   "text": "President Trump signed a proclamation Thursday creating tariff breaks for companies that expand car and engine production in the U.S.",
+   "detail": "Under the program, the Commerce Department can approve company expansion plans and allow reduced duties on specified imports of automobiles and automobile engines. Those rates are 10%, counting regular duties and existing auto tariffs, or, for vehicles eligible for the U.S.-Mexico-Canada trade agreement, 20% on non-U.S. content. Approved companies may also import certain production equipment without certain existing tariffs. Companies must begin construction or commit to do so no later than Dec. 31, 2027, and Commerce can withdraw the benefits if a company fails to meet its commitments.",
+   "why": "The program ties the cost of importing some cars and engines to manufacturers' investment in U.S. factories.",
+   "impact": 4,
+   "topic": "trade",
+   "region": "U.S.",
+   "time": "2026-12-31T13:00:00-05:00",
+   "time_known": false,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/"
+  },
+  {
+   "id": "2026-12-31-trump-signs-aviation-safety-law",
+   "section": "news",
+   "text": "A new aviation safety law signed by President Trump requires aircraft to carry technology that detects nearby planes and helicopters.",
+   "detail": "The White House announced the signing Thursday. Operators of larger aircraft must install the Automatic Dependent Surveillance-Broadcast In (ADS-B In) system by the end of 2031, and the requirement covers commercial and military aircraft. The law follows the January 2025 midair collision near Ronald Reagan Washington National Airport that killed 67 people. It also directs the Federal Aviation Administration to review helicopter routes nationwide and creates a joint office for the FAA and the Pentagon. The House passed the measure 413-9 on Dec. 16.",
+   "why": "The law changes equipment requirements for commercial and military aircraft across the United States.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "U.S.",
+   "time": "2026-12-31T07:04:00-05:00",
+   "time_known": true,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/government/trump-signs-us-aviation-safety-bill-after-fatal-air-collision-2026-12-31/"
+  },
+  {
+   "id": "2026-12-30-trump-signs-chinese-car-ban",
+   "section": "news",
+   "text": "President Trump signed a law Wednesday banning Chinese cars from the U.S. through at least 2042.",
+   "detail": "A White House official told Reuters that Trump signed the legislation. The law allows the Commerce Department to extend the ban indefinitely and also extends prohibitions on Chinese heavy-duty trucks and buses to 2032. Lawmakers cited national security concerns about data collected from drivers, as well as U.S. jobs. China's foreign ministry called the measure protectionist and said China would safeguard its own interests.",
+   "why": "The law puts restrictions on Chinese vehicles into federal statute, limiting manufacturers' and buyers' access to those cars for years.",
+   "impact": 4,
+   "topic": "capitol",
+   "region": "U.S.",
+   "time": "2026-12-31T04:29:11-05:00",
+   "time_known": false,
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/"
+  },
+  {
+   "id": "2027-01-01-newsom-commute-167-death-sentences",
+   "section": "news",
+   "text": "California Gov. Gavin Newsom announced Thursday that he is commuting 167 death sentences to life in prison without parole.",
+   "detail": "Newsom's announcement covers prisoners convicted of a single felony. He said the commutations are not pardons. The California Supreme Court had not recommended the commutations he sought for prisoners with more than one felony conviction; the state constitution requires four affirmative votes for the court to recommend clemency in those cases, and five of the seven justices participated. Newsom criticized the court and Chief Justice Guerrero. California has not carried out an execution in more than 20 years.",
+   "why": "The commutations permanently remove the possibility of execution for 167 prisoners.",
+   "impact": 3,
+   "topic": "court",
+   "region": "U.S.",
+   "time": "2026-12-31T22:34:25-05:00",
+   "time_known": true,
+   "source": "California Governor's Office",
+   "url": "https://www.gov.ca.gov/2026/12/31/governor-newsom-to-commute-167-death-row-convictions/"
+  },
+  {
+   "id": "2027-01-01-states-sue-epa-truck-emissions",
+   "section": "news",
+   "text": "A coalition of 17 states sued the Environmental Protection Agency Thursday over its rollback of emissions rules for heavy-duty trucks.",
+   "detail": "The coalition, which also includes the District of Columbia and five cities, filed the lawsuit in the U.S. Court of Appeals for the District of Columbia Circuit. It argues that the EPA rule is contrary to law. The rule shortens the emissions warranty period for heavy-duty vehicles from 10 years to five years for model year 2027 and later, and the coalition says it allows manufacturers to pay penalties instead of meeting emissions standards. The plaintiffs want the court to declare the rule unlawful and restore the previous rules.",
+   "why": "The case challenges national pollution standards for semitrucks and other heavy-duty vehicles.",
+   "impact": 3,
+   "topic": "court",
+   "region": "U.S.",
+   "time": "2026-12-31T17:25:21-05:00",
+   "time_known": true,
+   "source": "Washington Attorney General",
+   "url": "https://www.atg.wa.gov/news/news-releases/ag-brown-sues-over-epa-s-illegal-attempt-weaken-regulation-heavy-duty-truck"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 5
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [],
+ "week": [
+  {
+   "id": "2026-12-28-cuba-severs-diplomatic-ties-us",
+   "section": "news",
+   "text": "Cuba severed its remaining diplomatic ties with the United States on Monday, ordering American diplomats out and halting deportation flights after the U.S. strike on Havana.",
+   "detail": "Foreign Minister Bruno Rodríguez Parrilla announced at a press conference in Havana that Cuba would expel U.S. diplomats and stop accepting deportation flights of Cuban nationals, saying Cuba \"has every right to defend its independence, its sovereignty and its territorial integrity.\" He denied that Cuba was developing weapons to attack the U.S. President Miguel Díaz-Canel said one person was wounded and infrastructure was damaged in the strike, and said his government wants to avoid escalation but would \"respond forcefully\" to any attack. Speaking Monday, President Trump said the targeted Cuban drone and missile systems posed a threat and warned that \"we may go all the way,\" adding, \"We're not finished.\" Germany demanded an explanation from the U.S., according to the Associated Press.",
+   "why": "The most dramatic break in U.S.-Cuba relations in decades, cutting off diplomatic channels and deportation cooperation as Trump signals more strikes are possible.",
+   "impact": 5,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-28T09:00:00-05:00",
+   "time_known": false,
+   "source": "Politico",
+   "url": "https://www.politico.com/news/2026/12/28/cuba-suspends-diplomatic-relations-with-the-us-01228251"
+  },
+  {
+   "id": "2026-12-28-us-strikes-cuba-havana-naval-shipyard",
+   "section": "news",
+   "text": "U.S. military strikes hit a naval shipyard in Havana early Monday, which President Trump said were meant to eliminate Cuba's drone and missile program.",
+   "detail": "In a Truth Social post just after 2 a.m. ET, Trump said that \"at my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba,\" and that the strike destroyed \"the Military Facility and Naval Shipyard in the Port of Havana,\" where he said Cuba had been building, assembling and testing attack drones. He called the strike \"completely successful\" and warned that if Cuba made \"any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them.\" Defense Secretary Pete Hegseth said the strikes were led by Southern Command and delivered by F-35 fighter jets, and Trump told Fox News that 32 bombs were dropped. The Federal Aviation Administration banned U.S. airlines from Cuban airspace until Monday afternoon over \"risks associated with ongoing military activity.\" Cuba's government called the attack a violation of international law, and its ambassador to the United Nations, Ernesto Soberon Guzman, called it an \"unacceptable assault on Cuba's sovereignty.\" The Associated Press reported the strikes were the most direct confrontation between the U.S. and Cuba since the failed Bay of Pigs invasion more than six decades ago; no casualties had been confirmed early Monday. AP noted it was not clear that Cuba has the drone and missile program Trump described.",
+   "why": "Marks the first direct U.S. military strike on Cuban territory in more than 60 years and a major escalation after months of U.S. pressure on Havana.",
+   "impact": 5,
+   "topic": "conflict",
+   "region": "U.S.",
+   "time": "2026-12-28T02:05:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026"
+  },
+  {
+   "id": "2026-12-30-trump-copper-tariff-january",
+   "section": "money",
+   "text": "President Trump set a 15% tariff on refined copper imports Wednesday, with the duty starting Jan. 1.",
+   "detail": "The tariff applies to listed refined copper products entering the U.S. from 12:01 a.m. ET on Jan. 1, 2027, and rises to 30% on Jan. 1, 2028. It is charged on top of other applicable duties. Trump said the measure is intended to increase domestic copper refining and reduce reliance on imports. In a separate proclamation, Trump ended duty-free trade benefits for South Africa and Rwanda under the African Growth and Opportunity Act starting Jan. 1, while the program continues for other eligible countries through 2028.",
+   "why": "Imported copper is used in electrical wiring, construction and manufacturing, so the tariff can raise costs for U.S. businesses.",
+   "impact": 4,
+   "topic": "trade",
+   "region": "U.S.",
+   "time": "2026-12-30T21:39:01-05:00",
+   "time_known": true,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2027-01-01",
+   "when": "Closed",
+   "text": "U.S. stock and bond markets closed for New Year's Day.",
+   "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's holiday schedule for New Year's Day 2026/2027.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "when": "Noon ET",
+   "text": "The 120th Congress convenes at noon, opening with the election of the House speaker; Democrats nominated Hakeem Jeffries for speaker.",
+   "detail": "A new Congress begins at noon on Jan. 3 of each odd-numbered year, per the Office of the Clerk of the U.S. House of Representatives; the speaker election is the House's first order of business.",
+   "tags": [
+    "congress"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "when": "Last day of trading",
+   "text": "Last trading day for six 21Shares crypto ETFs set to close and liquidate: 2x Long HYPE (TXXH), 2x Long Sui (TXXS), 2x Long Dogecoin (TXXD), FTSE Crypto 10 ex-BTC (TXBC), FTSE Crypto 10 (TTOP) and Canton Network (TCAN); liquidation and cash distribution set for Jan. 8.",
+   "detail": "Last trading day and Jan. 8 liquidation date per 21Shares' Dec. 23 announcement.",
+   "tags": [
+    "crypto",
+    "markets"
+   ]
+  }
+ ]
+}

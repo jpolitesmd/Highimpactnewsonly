@@ -1,6 +1,198 @@
 {
-  "updated": "2027-01-01T05:32:39-05:00",
+  "updated": "2027-01-01T16:34:26-05:00",
   "items": [
+    {
+      "id": "2027-01-01-medicaid-work-requirements-begin",
+      "section": "health",
+      "text": "Medicaid's new work requirements took effect Friday for many adults in most states.",
+      "detail": "Under the Centers for Medicare & Medicaid Services rule, certain adults ages 19 to 64 must generally complete 80 hours a month of work, community service, work programs or a combination of activities, or attend school at least half time. Exempt groups include pregnant people, people who are disabled or medically frail, and parents and caretakers of children under 14. In November, CMS told states they may choose to wait until July 1 before denying or ending coverage for failing the requirement.",
+      "why": "The requirement changes how millions of low-income adults qualify for and keep Medicaid coverage.",
+      "impact": 4,
+      "topic": "health",
+      "region": "U.S.",
+      "time": "2027-01-01T00:01:00-05:00",
+      "time_known": false,
+      "source": "Centers for Medicare & Medicaid Services",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/medicaid-community-engagement-requirement-certain-individuals-interim-final-rule-comment-period-cms",
+      "health_beat": "policy",
+      "tags": [
+        "medicaid",
+        "cms",
+        "health"
+      ],
+      "pin": "2027-01-01 evening",
+      "pin_order": 1,
+      "added_at": "2027-01-01T16:34:26-05:00"
+    },
+    {
+      "id": "2027-01-01-medicare-negotiated-drug-prices-begin",
+      "section": "health",
+      "text": "Medicare's second round of negotiated drug prices took effect Friday for 15 prescription drugs.",
+      "detail": "The Centers for Medicare & Medicaid Services previously said Medicare reached agreements with manufacturers on all 15 drugs selected for the second cycle of price negotiations. The first 10 drugs with negotiated prices received those prices starting Jan. 1, 2026. CMS has said negotiated prices for another 13 drugs will take effect Jan. 1, 2028.",
+      "why": "The new prices reduce what Medicare pays for another group of prescription drugs.",
+      "impact": 4,
+      "topic": "health",
+      "region": "U.S.",
+      "time": "2027-01-01T00:01:00-05:00",
+      "time_known": false,
+      "source": "Centers for Medicare & Medicaid Services",
+      "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs",
+      "health_beat": "policy",
+      "tags": [
+        "medicare",
+        "cms",
+        "drug-prices",
+        "health"
+      ],
+      "added_at": "2027-01-01T16:34:26-05:00"
+    },
+    {
+      "id": "2027-01-01-sixteen-states-minimum-wage-increases",
+      "section": "money",
+      "text": "Sixteen states raised their minimum wages Friday, affecting more than 6.6 million workers.",
+      "detail": "The Economic Policy Institute estimated that more than 6.6 million workers would get raises on Jan. 1. The increases range from 26 cents an hour in Nebraska to $1.27 an hour in Michigan, where the minimum wage rose from $13.73 to $15. Michigan joined 17 other states and Washington, D.C., in setting a minimum wage of at least $15. The federal minimum wage remains $7.25 an hour.",
+      "why": "The increases raise pay for lower-wage workers and labor costs for their employers.",
+      "impact": 4,
+      "topic": "economy",
+      "region": "U.S.",
+      "time": "2027-01-01T00:01:00-05:00",
+      "time_known": false,
+      "source": "Economic Policy Institute",
+      "url": "https://www.epi.org/blog/sixteen-states-will-raise-their-minimum-wages-on-january-1-lifting-pay-for-over-6-6-million-workers/",
+      "money_beat": "jobs",
+      "tags": [
+        "minimum-wage",
+        "jobs",
+        "states"
+      ],
+      "added_at": "2027-01-01T16:34:26-05:00"
+    },
+    {
+      "id": "2027-01-01-unifil-begins-lebanon-withdrawal",
+      "section": "news",
+      "text": "The United Nations peacekeeping force in Lebanon began withdrawing Friday after its mandate ended.",
+      "detail": "UNIFIL said its mandate concluded Dec. 31 and that the withdrawal will take place in phases and be completed by the end of 2027. The force, which has operated in Lebanon since 1978, said it is working with Lebanese authorities, particularly the Lebanese Armed Forces. UNIFIL urged Lebanon and Israel to uphold their commitments under Security Council Resolution 1701.",
+      "why": "The withdrawal ends nearly five decades of United Nations peacekeeping in southern Lebanon.",
+      "impact": 4,
+      "topic": "diplomacy",
+      "region": "World",
+      "time": "2027-01-01T08:00:00-05:00",
+      "time_known": false,
+      "source": "UNIFIL",
+      "url": "https://unifil.unmissions.org/en/press-releases/unifil-statement-on-end-of-mandate-1-january-2027",
+      "world_region": "mideast",
+      "tags": [
+        "lebanon",
+        "united-nations",
+        "unifil"
+      ],
+      "added_at": "2027-01-01T16:34:26-05:00"
+    },
+    {
+      "id": "2027-01-01-uk-withdraws-embassy-staff-iran",
+      "section": "news",
+      "text": "The British government temporarily withdrew its staff from Iran on Friday because of the security situation.",
+      "detail": "The Foreign, Commonwealth and Development Office said the British Embassy continues to operate remotely. The department continues to advise against all travel to Iran.",
+      "why": "The withdrawal comes amid continued tensions involving Iran and shipping through the Strait of Hormuz.",
+      "impact": 3,
+      "topic": "diplomacy",
+      "region": "World",
+      "time": "2027-01-01T12:05:51-05:00",
+      "time_known": true,
+      "source": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/iran",
+      "world_region": "mideast",
+      "thread": "iran-war",
+      "tags": [
+        "uk",
+        "iran"
+      ],
+      "added_at": "2027-01-01T16:34:26-05:00"
+    },
+    {
+      "id": "2027-01-01-raul-castro-new-year-message",
+      "section": "news",
+      "text": "Former Cuban President Ra\u00fal Castro sent his first public message since the U.S. strike on Cuba on Friday.",
+      "detail": "In the New Year message published by Cuban state media, Castro said he was convinced a better 2027 was possible. \"Rest assured that, united by duty and principles, we will move forward and overcome all obstacles,\" he wrote. He did not directly mention the Dec. 28 U.S. strike on a naval shipyard in Havana.",
+      "why": "The message is a response from one of Cuba's most influential figures amid heightened tensions with the United States.",
+      "impact": 3,
+      "topic": "diplomacy",
+      "region": "World",
+      "time": "2027-01-01T11:54:56-05:00",
+      "time_known": false,
+      "source": "Radio Habana Cuba",
+      "url": "https://www.radiohc.cu/en/79253-2/",
+      "world_region": "americas",
+      "thread": "cuba-tensions",
+      "tags": [
+        "cuba",
+        "castro"
+      ],
+      "added_at": "2027-01-01T16:34:26-05:00"
+    },
+    {
+      "id": "2027-01-01-nyc-east-village-truck-explosion",
+      "section": "news",
+      "text": "A box truck exploded in Manhattan's East Village on Friday, injuring at least eight people, police said.",
+      "detail": "New York police blamed the explosion, which occurred shortly after 11:30 a.m., on someone operating a propane stove in the truck's cargo area. Police said the blast was accidental and there was \"no evidence of nefarious intent.\" The person operating the stove was taken into police custody. Two of the injured people were severely injured, and windows were blown out in five nearby buildings.",
+      "why": "The accidental explosion injured bystanders and damaged nearby buildings in a busy New York neighborhood.",
+      "impact": 2,
+      "topic": "disaster",
+      "region": "U.S.",
+      "time": "2027-01-01T11:30:00-05:00",
+      "time_known": false,
+      "source": "AP",
+      "url": "https://apnews.com/article/truck-explosion-injuries-0a7cdb1bb419814f713b3f6b04cfbd3f",
+      "tags": [
+        "new-york",
+        "explosion",
+        "public-safety"
+      ],
+      "added_at": "2027-01-01T16:34:26-05:00"
+    },
+    {
+      "id": "2027-01-01-ukraine-accuses-russia-new-year-ceasefire",
+      "section": "news",
+      "text": "Ukraine accused Russia of attacks that killed six people and wounded 15 during the New Year ceasefire, AP reported Friday.",
+      "detail": "The Associated Press reported that both Russia and Ukraine accused the other side of violating the ceasefire. The 48-hour ceasefire, brokered by the United States, began Thursday.",
+      "why": "The accusations raise questions about whether the temporary ceasefire will hold.",
+      "impact": 2,
+      "topic": "war",
+      "region": "World",
+      "time": "2027-01-01T09:00:00-05:00",
+      "time_known": false,
+      "source": "AP",
+      "url": "https://apnews.com/fb1f9355495cc735fd996a8810320e53",
+      "world_region": "europe",
+      "thread": "russia-ukraine",
+      "tags": [
+        "ukraine",
+        "russia",
+        "ceasefire"
+      ],
+      "added_at": "2027-01-01T16:34:26-05:00"
+    },
+    {
+      "id": "2027-01-01-uk-tobacco-sales-ban-begins",
+      "section": "news",
+      "text": "The United Kingdom banned tobacco sales to anyone born on or after Jan. 1, 2009, starting Friday.",
+      "detail": "The restriction covers tobacco products, herbal smoking products and cigarette papers in England, Wales, Scotland and Northern Ireland. It is also illegal for adults to buy these products on behalf of someone covered by the ban. The ban remains in place for those people as they grow older.",
+      "why": "The law creates a growing share of the British population that cannot legally buy tobacco.",
+      "impact": 3,
+      "topic": "policy",
+      "region": "World",
+      "time": "2027-01-01T00:00:00-05:00",
+      "time_known": false,
+      "source": "UK Government",
+      "url": "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers",
+      "world_region": "europe",
+      "tags": [
+        "uk",
+        "tobacco",
+        "health"
+      ],
+      "added_at": "2027-01-01T16:34:26-05:00"
+    },
     {
       "id": "2027-01-01-trump-canada-auto-tariffs-35",
       "impact": 4,

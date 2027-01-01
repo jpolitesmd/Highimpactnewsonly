@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "events": [
     {
       "date": "2026-01-03",
@@ -442,6 +442,20 @@
       "topic": "capitol",
       "text": "President Trump signed an aviation safety law requiring aircraft to carry technology that detects nearby planes and helicopters by the end of 2031, following the 2025 midair collision near Washington that killed 67 people.",
       "url": "https://www.reuters.com/legal/government/trump-signs-us-aviation-safety-bill-after-fatal-air-collision-2026-12-31/"
+    },
+    {
+      "date": "2027-01-01",
+      "impact": 4,
+      "topic": "pulse",
+      "text": "New Medicaid work requirements took effect, generally requiring certain adults ages 19 to 64 to complete 80 hours a month of work, community service or other qualifying activities to receive or keep coverage.",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/medicaid-community-engagement-requirement-certain-individuals-interim-final-rule-comment-period-cms"
+    },
+    {
+      "date": "2027-01-01",
+      "impact": 4,
+      "topic": "globe",
+      "text": "The United Nations peacekeeping force in Lebanon, UNIFIL, began withdrawing after its mandate ended, closing out nearly five decades of operations that began in 1978.",
+      "url": "https://unifil.unmissions.org/en/press-releases/unifil-statement-on-end-of-mandate-1-january-2027"
     }
   ]
 }

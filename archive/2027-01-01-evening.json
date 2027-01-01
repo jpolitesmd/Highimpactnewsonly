@@ -1,0 +1,158 @@
+{
+ "date": "2027-01-01",
+ "edition": "evening",
+ "subject": "Friday, Jan 1 - Evening edition",
+ "published": "2027-01-01T17:00:00-05:00",
+ "items": [
+  {
+   "id": "2027-01-01-medicaid-work-requirements-begin",
+   "section": "health",
+   "text": "Medicaid's new work requirements took effect Friday for many adults in most states.",
+   "detail": "Under the Centers for Medicare & Medicaid Services rule, certain adults ages 19 to 64 must generally complete 80 hours a month of work, community service, work programs or a combination of activities, or attend school at least half time. Exempt groups include pregnant people, people who are disabled or medically frail, and parents and caretakers of children under 14. In November, CMS told states they may choose to wait until July 1 before denying or ending coverage for failing the requirement.",
+   "why": "The requirement changes how millions of low-income adults qualify for and keep Medicaid coverage.",
+   "impact": 4,
+   "topic": "health",
+   "region": "U.S.",
+   "time": "2027-01-01T00:01:00-05:00",
+   "time_known": false,
+   "source": "Centers for Medicare & Medicaid Services",
+   "url": "https://www.cms.gov/newsroom/fact-sheets/medicaid-community-engagement-requirement-certain-individuals-interim-final-rule-comment-period-cms"
+  },
+  {
+   "id": "2027-01-01-unifil-begins-lebanon-withdrawal",
+   "section": "news",
+   "text": "The United Nations peacekeeping force in Lebanon began withdrawing Friday after its mandate ended.",
+   "detail": "UNIFIL said its mandate concluded Dec. 31 and that the withdrawal will take place in phases and be completed by the end of 2027. The force, which has operated in Lebanon since 1978, said it is working with Lebanese authorities, particularly the Lebanese Armed Forces. UNIFIL urged Lebanon and Israel to uphold their commitments under Security Council Resolution 1701.",
+   "why": "The withdrawal ends nearly five decades of United Nations peacekeeping in southern Lebanon.",
+   "impact": 4,
+   "topic": "diplomacy",
+   "region": "World",
+   "time": "2027-01-01T08:00:00-05:00",
+   "time_known": false,
+   "source": "UNIFIL",
+   "url": "https://unifil.unmissions.org/en/press-releases/unifil-statement-on-end-of-mandate-1-january-2027"
+  },
+  {
+   "id": "2027-01-01-medicare-negotiated-drug-prices-begin",
+   "section": "health",
+   "text": "Medicare's second round of negotiated drug prices took effect Friday for 15 prescription drugs.",
+   "detail": "The Centers for Medicare & Medicaid Services previously said Medicare reached agreements with manufacturers on all 15 drugs selected for the second cycle of price negotiations. The first 10 drugs with negotiated prices received those prices starting Jan. 1, 2026. CMS has said negotiated prices for another 13 drugs will take effect Jan. 1, 2028.",
+   "why": "The new prices reduce what Medicare pays for another group of prescription drugs.",
+   "impact": 4,
+   "topic": "health",
+   "region": "U.S.",
+   "time": "2027-01-01T00:01:00-05:00",
+   "time_known": false,
+   "source": "Centers for Medicare & Medicaid Services",
+   "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs"
+  },
+  {
+   "id": "2027-01-01-sixteen-states-minimum-wage-increases",
+   "section": "money",
+   "text": "Sixteen states raised their minimum wages Friday, affecting more than 6.6 million workers.",
+   "detail": "The Economic Policy Institute estimated that more than 6.6 million workers would get raises on Jan. 1. The increases range from 26 cents an hour in Nebraska to $1.27 an hour in Michigan, where the minimum wage rose from $13.73 to $15. Michigan joined 17 other states and Washington, D.C., in setting a minimum wage of at least $15. The federal minimum wage remains $7.25 an hour.",
+   "why": "The increases raise pay for lower-wage workers and labor costs for their employers.",
+   "impact": 4,
+   "topic": "economy",
+   "region": "U.S.",
+   "time": "2027-01-01T00:01:00-05:00",
+   "time_known": false,
+   "source": "Economic Policy Institute",
+   "url": "https://www.epi.org/blog/sixteen-states-will-raise-their-minimum-wages-on-january-1-lifting-pay-for-over-6-6-million-workers/"
+  },
+  {
+   "id": "2027-01-01-uk-withdraws-embassy-staff-iran",
+   "section": "news",
+   "text": "The British government temporarily withdrew its staff from Iran on Friday because of the security situation.",
+   "detail": "The Foreign, Commonwealth and Development Office said the British Embassy continues to operate remotely. The department continues to advise against all travel to Iran.",
+   "why": "The withdrawal comes amid continued tensions involving Iran and shipping through the Strait of Hormuz.",
+   "impact": 3,
+   "topic": "diplomacy",
+   "region": "World",
+   "time": "2027-01-01T12:05:51-05:00",
+   "time_known": true,
+   "source": "UK Foreign, Commonwealth and Development Office",
+   "url": "https://www.gov.uk/foreign-travel-advice/iran"
+  },
+  {
+   "id": "2027-01-01-raul-castro-new-year-message",
+   "section": "news",
+   "text": "Former Cuban President Raúl Castro sent his first public message since the U.S. strike on Cuba on Friday.",
+   "detail": "In the New Year message published by Cuban state media, Castro said he was convinced a better 2027 was possible. \"Rest assured that, united by duty and principles, we will move forward and overcome all obstacles,\" he wrote. He did not directly mention the Dec. 28 U.S. strike on a naval shipyard in Havana.",
+   "why": "The message is a response from one of Cuba's most influential figures amid heightened tensions with the United States.",
+   "impact": 3,
+   "topic": "diplomacy",
+   "region": "World",
+   "time": "2027-01-01T11:54:56-05:00",
+   "time_known": false,
+   "source": "Radio Habana Cuba",
+   "url": "https://www.radiohc.cu/en/79253-2/"
+  },
+  {
+   "id": "2027-01-01-social-security-2027-increase",
+   "section": "money",
+   "text": "Social Security's 3.6% cost-of-living adjustment for 2027 takes effect this month for nearly 72 million beneficiaries.",
+   "detail": "The Social Security Administration announced the adjustment in October. It estimated that retirement benefits would increase by an average of $75 per month. Increased payments to about 7.3 million people receiving Supplemental Security Income began Dec. 31, 2026; some people receive both types of benefits.",
+   "why": "Higher monthly benefits will reach nearly 72 million Social Security beneficiaries.",
+   "impact": 3,
+   "topic": "money",
+   "region": "U.S.",
+   "time": "2027-01-01T00:01:00-05:00",
+   "time_known": false,
+   "source": "Social Security Administration",
+   "url": "https://www.ssa.gov/news/en/press/releases/2026-10-14.html"
+  },
+  {
+   "id": "2027-01-01-rwanda-south-africa-agoa-ends",
+   "section": "money",
+   "text": "Rwanda and South Africa lost their U.S. trade benefits under the African Growth and Opportunity Act on Friday.",
+   "detail": "President Trump ended the two countries' designation as beneficiaries of the program in a proclamation signed Dec. 30, determining that they do not meet its eligibility requirements. The same proclamation provides that duty-free treatment under the program for other beneficiary countries continues through Dec. 31, 2028.",
+   "why": "Exports from Rwanda and South Africa can no longer receive the program's preferential access to the U.S. market.",
+   "impact": 3,
+   "topic": "trade",
+   "region": "U.S.",
+   "time": "2027-01-01T00:01:00-05:00",
+   "time_known": false,
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+  }
+ ],
+ "groups": [
+  {
+   "heading": null,
+   "count": 8
+  }
+ ],
+ "also": [],
+ "week": [],
+ "upcoming": [
+  {
+   "date": "2027-01-01",
+   "when": "Closed",
+   "text": "U.S. stock and bond markets closed for New Year's Day.",
+   "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's holiday schedule for New Year's Day 2026/2027.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "when": "Noon ET",
+   "text": "The 120th Congress convenes at noon, opening with the election of the House speaker; Democrats nominated Hakeem Jeffries for speaker.",
+   "detail": "A new Congress begins at noon on Jan. 3 of each odd-numbered year, per the Office of the Clerk of the U.S. House of Representatives; the speaker election is the House's first order of business.",
+   "tags": [
+    "congress"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "when": "Last day of trading",
+   "text": "Last trading day for six 21Shares crypto ETFs set to close and liquidate: 2x Long HYPE (TXXH), 2x Long Sui (TXXS), 2x Long Dogecoin (TXXD), FTSE Crypto 10 ex-BTC (TXBC), FTSE Crypto 10 (TTOP) and Canton Network (TCAN); liquidation and cash distribution set for Jan. 8.",
+   "detail": "Last trading day and Jan. 8 liquidation date per 21Shares' Dec. 23 announcement.",
+   "tags": [
+    "crypto",
+    "markets"
+   ]
+  }
+ ]
+}

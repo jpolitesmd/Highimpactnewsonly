@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-31T21:35:00-05:00",
   "audits": [
     {
       "run": "2026-09-29T21:41:09-04:00",
@@ -819,6 +819,31 @@
       ],
       "checklist_change": "Expanded Federal district courts bullet (All tasks) to include Bloomberg Law (news.bloomberglaw.com), citizen.org, and APA grant/research vacatur queries ('unlawfully'+'grants', 'arbitrary and capricious', 'set aside') after missing two Dec. 23/24 D.D.C. Education Department rulings (McFadden IES cuts; Sooknanan 13 FSCS grants). Added holiday-hiatus fallback (Reuters World News Summary) to the Daily roundup bullet. Kept at 20 active bullet lines.",
       "not_missed_notes": "Strong overall Dec. 24–25 coverage (42 items Dec. 24, 27 Dec. 25): Farm Bill aftermath, Trump offshoring memo, China chip export bill pledge, ICE detainee locator TRO, Pentagon ICE deportation flights, Cuba remarks & USS Hershel 'Woody' Williams off Cuba (Dec. 26), Sohar/Shinas/Al Jubail tanker strikes, Houthi missile & Taiz fighting, Russia-Ukraine ceasefire violations & Kyiv strike, Finland Kh-101 cruise missile & aircraft probe, Japan FY2027 budget & MynaPortal hack, South Korea customs AI hack, Coinbase bug, Congo Ebola 44→7,000+, Kinshasa floods, Qambar Khel bombing, Calabar stampede, Amsterdam Meta glasses ban, NY data-center law, Kenya health-deal appeal, Turkey S-400 transfer/denial, Trinidad-Cuba downgrade."
+    },
+    {
+      "run": "2026-12-31T21:35:00-05:00",
+      "day": "2026-12-30 (morning + evening)",
+      "missed": [
+        {
+          "id": "2026-12-30-doj-sues-california-federal-law-enforcement-laws",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "Justice Department sued California over six new state laws restricting federal law enforcement operations, two days before they took effect (https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations). Never run."
+        },
+        {
+          "id": "2026-12-30-judge-strikes-overseas-voter-citizenship-proof",
+          "impact": 3,
+          "should_have_caught": "evening",
+          "reason": "W.D. Wash. Judge John H. Chun granted summary judgment to Washington and Oregon, ruling Trump's executive-order requirement that overseas (UOCAVA) voters provide documentary proof of citizenship unlawful (https://news.bloomberglaw.com/litigation/trump-citizenship-proof-mandate-for-overseas-voters-struck-down; Democracy Docket). Never run."
+        }
+      ],
+      "near_misses": [
+        "2026-12-31 NetChoice suit against New York Safe by Design Act (Reuters) — Dec. 31 story, outside audit day"
+      ],
+      "checklist_changes": [
+        "Federal district courts line: added Chun/UOCAVA miss and election-EO summary-judgment search",
+        "Agency press-release line: replaced 12-17 Census example with 12-30 DOJ v. California miss"
+      ]
     }
   ]
 }

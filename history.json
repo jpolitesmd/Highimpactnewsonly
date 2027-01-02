@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "events": [
     {
       "date": "2026-01-03",
@@ -456,6 +456,13 @@
       "topic": "globe",
       "text": "The United Nations peacekeeping force in Lebanon, UNIFIL, began withdrawing after its mandate ended, closing out nearly five decades of operations that began in 1978.",
       "url": "https://unifil.unmissions.org/en/press-releases/unifil-statement-on-end-of-mandate-1-january-2027"
+    },
+    {
+      "date": "2027-01-01",
+      "impact": 5,
+      "topic": "conflict",
+      "text": "The United States and Israel resumed major strikes on Iran after a monthslong lull in the war, targeting Supreme Leader Mojtaba Khamenei, and the U.S. dropped its most powerful non-nuclear bomb on an Iranian island.",
+      "url": "https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a"
     }
   ]
 }

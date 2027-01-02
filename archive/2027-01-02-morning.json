@@ -1,0 +1,234 @@
+{
+ "date": "2027-01-02",
+ "edition": "morning",
+ "subject": "Saturday, Jan 2 - Morning edition",
+ "published": "2027-01-02T06:00:00-05:00",
+ "items": [
+  {
+   "id": "2027-01-02-us-israel-resume-strikes-iran",
+   "section": "news",
+   "text": "The U.S. and Israel resumed major strikes on Iran overnight, targeting Supreme Leader Mojtaba Khamenei, whose fate is not yet known.",
+   "detail": "U.S. Central Command called it the \"resumption of Operation Epic Fury\" and said U.S. forces dropped a GBU-43 Massive Ordnance Air Blast bomb, the most powerful non-nuclear bomb in the U.S. arsenal, on Revolutionary Guard positions on an Iranian island it said threatened Strait of Hormuz shipping. Targets also included military and nuclear sites; Iran's atomic energy organization said its Fordo nuclear facility was struck, and IRNA reported six children among those killed in Tehran province. Trump told The New York Times the strikes targeted a meeting between Khamenei and the head of the Revolutionary Guard and that officials expected to know within 24 to 48 hours whether the two were killed. Trump also claimed, without providing evidence, that Iran was developing chemical weapons, including plans to disperse aerosolized fentanyl. Democrats take control of Congress on Jan. 3 and have vowed to constrain the war.",
+   "why": "The strikes end a monthslong lull in the 10-month-old war, raising risks for U.S. forces, oil supplies and prices.",
+   "impact": 5,
+   "topic": "war",
+   "region": "U.S.",
+   "time": "2027-01-01T21:30:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a"
+  },
+  {
+   "id": "2027-01-02-iran-retaliates-us-embassy-riyadh-hit",
+   "section": "news",
+   "text": "Iran fired missiles and drones across the Middle East in retaliation, and the U.S. Embassy in Riyadh was hit at least twice, officials said.",
+   "detail": "One of two officials who described the Riyadh hits said the building was on fire; it was not immediately clear whether anyone was hurt. Iraq's Security Media Cell said the U.S. Embassy in Baghdad was targeted by five drones. One person was killed in Dubai by debris from an intercepted projectile, Qatar said it intercepted \"hostile air attacks\" and a drone damaged a facility in an industrial zone near Doha, and Saudi Arabia, Bahrain and the UAE reported interceptions. Israel's military said it intercepted most missiles fired from Iran. Iran's Revolutionary Guard also said it would not let oil tankers dock at terminals in the Persian Gulf and Gulf of Oman and threatened to attack any that tried.",
+   "why": "Attacks on a U.S. embassy and Gulf states, plus a threat to oil terminals, widen the war and its reach into energy supplies.",
+   "impact": 4,
+   "topic": "war",
+   "region": "World",
+   "time": "2027-01-02T03:00:00-05:00",
+   "time_known": false,
+   "source": "AP",
+   "url": "https://apnews.com/live/iran-trump-strikes-israel-attack-01-01-2027"
+  },
+  {
+   "id": "2027-01-02-israeli-strikes-gaza-18-killed",
+   "section": "news",
+   "text": "Israeli strikes killed at least 18 people across Gaza on Friday, including seven members of one family, health officials said.",
+   "detail": "Those killed included a 4-year-old boy in Gaza City and the adult son of the mayor of Deir al-Balah. Israel's military said the strikes targeted militants, including the mayor's son, but was looking into a later strike in Deir al-Balah. At least 1,856 people have been killed in Gaza since the U.S.-backed ceasefire took effect in October 2025.",
+   "why": "AP described it as one of the deadliest days since Israel's new government was sworn in last month.",
+   "impact": 3,
+   "topic": "war",
+   "region": "World",
+   "time": "2027-01-01T17:08:02-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/israel-palestinians-gaza-hamas-strikes-3146a7e926615db6aff7d5af380fd843"
+  },
+  {
+   "id": "2027-01-02-california-storm-victorville-levees",
+   "section": "news",
+   "text": "Levees along California's Mojave River failed during Friday's winter storm, and floodwaters swept through Victorville.",
+   "detail": "Roads were washed away and homes were inundated in Victorville. Sheriff's officials urged residents of neighboring Hesperia to shelter in place as waters rose. The storm postponed the Rose Bowl until Saturday along with the Rose Parade.",
+   "why": "Damage from the levee failure is a new development in the ongoing California storm.",
+   "impact": 2,
+   "topic": "weather",
+   "region": "U.S.",
+   "time": "2027-01-01T21:27:21-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/california-storm-extreme-weather-9c0922154af5e0830910a7c9fe31dd13"
+  },
+  {
+   "id": "2027-01-02-new-years-gunfire-across-us",
+   "section": "news",
+   "text": "New Year's gunfire killed and wounded people across the U.S. early Friday, and several children were among those wounded.",
+   "detail": "Six people were wounded at a Houston celebration, including an 8-year-old who was shot and critically hurt; another man in Houston was killed by a stray bullet. One person was killed and several others were wounded in Aberdeen, Maryland. Police in several cities suspected celebratory gunfire.",
+   "why": "A public-safety story spanning several U.S. cities.",
+   "impact": 2,
+   "topic": "crime",
+   "region": "U.S.",
+   "time": "2027-01-01T19:02:40-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/article/new-years-eve-shootings-50b8d97d34b565eaabcc991d831f2876"
+  },
+  {
+   "id": "2027-01-01-unifil-begins-lebanon-withdrawal",
+   "section": "news",
+   "text": "The United Nations peacekeeping force in Lebanon began withdrawing Friday after its mandate ended.",
+   "detail": "UNIFIL said its mandate concluded Dec. 31 and that the withdrawal will take place in phases and be completed by the end of 2027. The force, which has operated in Lebanon since 1978, said it is working with Lebanese authorities, particularly the Lebanese Armed Forces. UNIFIL urged Lebanon and Israel to uphold their commitments under Security Council Resolution 1701.",
+   "why": "The withdrawal ends nearly five decades of United Nations peacekeeping in southern Lebanon.",
+   "impact": 4,
+   "topic": "diplomacy",
+   "region": "World",
+   "time": "2027-01-01T08:00:00-05:00",
+   "time_known": false,
+   "source": "UNIFIL",
+   "url": "https://unifil.unmissions.org/en/press-releases/unifil-statement-on-end-of-mandate-1-january-2027"
+  },
+  {
+   "id": "2027-01-01-medicaid-work-requirements-begin",
+   "section": "health",
+   "text": "Medicaid's new work requirements took effect Friday for many adults in most states.",
+   "detail": "Under the Centers for Medicare & Medicaid Services rule, certain adults ages 19 to 64 must generally complete 80 hours a month of work, community service, work programs or a combination of activities, or attend school at least half time. Exempt groups include pregnant people, people who are disabled or medically frail, and parents and caretakers of children under 14. In November, CMS told states they may choose to wait until July 1 before denying or ending coverage for failing the requirement.",
+   "why": "The requirement changes how millions of low-income adults qualify for and keep Medicaid coverage.",
+   "impact": 4,
+   "topic": "health",
+   "region": "U.S.",
+   "time": "2027-01-01T00:01:00-05:00",
+   "time_known": false,
+   "source": "Centers for Medicare & Medicaid Services",
+   "url": "https://www.cms.gov/newsroom/fact-sheets/medicaid-community-engagement-requirement-certain-individuals-interim-final-rule-comment-period-cms"
+  },
+  {
+   "id": "2027-01-01-medicare-negotiated-drug-prices-begin",
+   "section": "health",
+   "text": "Medicare's second round of negotiated drug prices took effect Friday for 15 prescription drugs.",
+   "detail": "The Centers for Medicare & Medicaid Services previously said Medicare reached agreements with manufacturers on all 15 drugs selected for the second cycle of price negotiations. The first 10 drugs with negotiated prices received those prices starting Jan. 1, 2026. CMS has said negotiated prices for another 13 drugs will take effect Jan. 1, 2028.",
+   "why": "The new prices reduce what Medicare pays for another group of prescription drugs.",
+   "impact": 4,
+   "topic": "health",
+   "region": "U.S.",
+   "time": "2027-01-01T00:01:00-05:00",
+   "time_known": false,
+   "source": "Centers for Medicare & Medicaid Services",
+   "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs"
+  },
+  {
+   "id": "2027-01-01-sixteen-states-minimum-wage-increases",
+   "section": "money",
+   "text": "Sixteen states raised their minimum wages Friday, affecting more than 6.6 million workers.",
+   "detail": "The Economic Policy Institute estimated that more than 6.6 million workers would get raises on Jan. 1. The increases range from 26 cents an hour in Nebraska to $1.27 an hour in Michigan, where the minimum wage rose from $13.73 to $15. Michigan joined 17 other states and Washington, D.C., in setting a minimum wage of at least $15. The federal minimum wage remains $7.25 an hour.",
+   "why": "The increases raise pay for lower-wage workers and labor costs for their employers.",
+   "impact": 4,
+   "topic": "economy",
+   "region": "U.S.",
+   "time": "2027-01-01T00:01:00-05:00",
+   "time_known": false,
+   "source": "Economic Policy Institute",
+   "url": "https://www.epi.org/blog/sixteen-states-will-raise-their-minimum-wages-on-january-1-lifting-pay-for-over-6-6-million-workers/"
+  },
+  {
+   "id": "2027-01-01-california-child-social-media-laws",
+   "section": "tech",
+   "text": "California's two new social media laws on personalized feeds and warning labels for young users took effect Friday.",
+   "detail": "AB 1709 prohibits algorithmically generated personalized feeds, which California describes as addictive, and autoplay features for children under 16. AB 56 requires social media companies to periodically display a warning label to children and teens. California Attorney General Rob Bonta said Thursday that two federal courts had denied attempts to block the laws: one by the tech trade group NetChoice against AB 56, and another by Google, Meta and TikTok against AB 1709. A separate lawsuit filed Thursday by NetChoice seeks to block a New York law intended to protect children from online predators, Reuters reported.",
+   "why": "The laws change how social media platforms serve California's children and teenagers.",
+   "impact": 4,
+   "topic": "tech",
+   "region": "U.S.",
+   "time": "2027-01-01T00:01:00-05:00",
+   "time_known": false,
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-critical-early-wins-defending-social-media-safety"
+  }
+ ],
+ "groups": [
+  {
+   "heading": "Overnight",
+   "count": 5
+  },
+  {
+   "heading": "Yesterday's biggest stories",
+   "count": 5
+  }
+ ],
+ "also": [],
+ "week": [
+  {
+   "id": "2026-12-28-cuba-severs-diplomatic-ties-us",
+   "section": "news",
+   "text": "Cuba severed its remaining diplomatic ties with the United States on Monday, ordering American diplomats out and halting deportation flights after the U.S. strike on Havana.",
+   "detail": "Foreign Minister Bruno Rodríguez Parrilla announced at a press conference in Havana that Cuba would expel U.S. diplomats and stop accepting deportation flights of Cuban nationals, saying Cuba \"has every right to defend its independence, its sovereignty and its territorial integrity.\" He denied that Cuba was developing weapons to attack the U.S. President Miguel Díaz-Canel said one person was wounded and infrastructure was damaged in the strike, and said his government wants to avoid escalation but would \"respond forcefully\" to any attack. Speaking Monday, President Trump said the targeted Cuban drone and missile systems posed a threat and warned that \"we may go all the way,\" adding, \"We're not finished.\" Germany demanded an explanation from the U.S., according to the Associated Press.",
+   "why": "The most dramatic break in U.S.-Cuba relations in decades, cutting off diplomatic channels and deportation cooperation as Trump signals more strikes are possible.",
+   "impact": 5,
+   "topic": "conflict",
+   "region": "World",
+   "time": "2026-12-28T09:00:00-05:00",
+   "time_known": false,
+   "source": "Politico",
+   "url": "https://www.politico.com/news/2026/12/28/cuba-suspends-diplomatic-relations-with-the-us-01228251"
+  },
+  {
+   "id": "2026-12-28-us-strikes-cuba-havana-naval-shipyard",
+   "section": "news",
+   "text": "U.S. military strikes hit a naval shipyard in Havana early Monday, which President Trump said were meant to eliminate Cuba's drone and missile program.",
+   "detail": "In a Truth Social post just after 2 a.m. ET, Trump said that \"at my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba,\" and that the strike destroyed \"the Military Facility and Naval Shipyard in the Port of Havana,\" where he said Cuba had been building, assembling and testing attack drones. He called the strike \"completely successful\" and warned that if Cuba made \"any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them.\" Defense Secretary Pete Hegseth said the strikes were led by Southern Command and delivered by F-35 fighter jets, and Trump told Fox News that 32 bombs were dropped. The Federal Aviation Administration banned U.S. airlines from Cuban airspace until Monday afternoon over \"risks associated with ongoing military activity.\" Cuba's government called the attack a violation of international law, and its ambassador to the United Nations, Ernesto Soberon Guzman, called it an \"unacceptable assault on Cuba's sovereignty.\" The Associated Press reported the strikes were the most direct confrontation between the U.S. and Cuba since the failed Bay of Pigs invasion more than six decades ago; no casualties had been confirmed early Monday. AP noted it was not clear that Cuba has the drone and missile program Trump described.",
+   "why": "Marks the first direct U.S. military strike on Cuban territory in more than 60 years and a major escalation after months of U.S. pressure on Havana.",
+   "impact": 5,
+   "topic": "conflict",
+   "region": "U.S.",
+   "time": "2026-12-28T02:05:00-05:00",
+   "time_known": true,
+   "source": "AP",
+   "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026"
+  },
+  {
+   "id": "2027-01-01-grok-5-beta-launch",
+   "section": "tech",
+   "text": "SpaceX Super Intelligence launched Grok 5 in beta on Thursday, describing it as its new frontier AI model.",
+   "detail": "The company says Grok 5 is designed for coding, engineering and knowledge work, including chip design, flight software and vehicle simulation. The company also claims the model exceeds all publicly available models on engineering benchmarks from SpaceX and Tesla. During the beta, the company says, API pricing is half off and usage limits are substantially higher.",
+   "why": "The release adds a major new model to the competition among artificial intelligence companies.",
+   "impact": 4,
+   "topic": "tech",
+   "region": "U.S.",
+   "time": "2026-12-31T16:47:03-05:00",
+   "time_known": false,
+   "source": "SpaceX Super Intelligence",
+   "url": "https://x.ai/news/grok-5"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2027-01-03",
+   "when": "Noon ET",
+   "text": "The 120th Congress convenes at noon, opening with the election of the House speaker; Democrats nominated Hakeem Jeffries for speaker.",
+   "detail": "A new Congress begins at noon on Jan. 3 of each odd-numbered year, per the Office of the Clerk of the U.S. House of Representatives; the speaker election is the House's first order of business.",
+   "tags": [
+    "congress"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "when": "Last day of trading",
+   "text": "Last trading day for six 21Shares crypto ETFs set to close and liquidate: 2x Long HYPE (TXXH), 2x Long Sui (TXXS), 2x Long Dogecoin (TXXD), FTSE Crypto 10 ex-BTC (TXBC), FTSE Crypto 10 (TTOP) and Canton Network (TCAN); liquidation and cash distribution set for Jan. 8.",
+   "detail": "Last trading day and Jan. 8 liquidation date per 21Shares' Dec. 23 announcement.",
+   "tags": [
+    "crypto",
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "when": "10:00 a.m. ET",
+   "text": "November Job Openings and Labor Turnover Survey (JOLTS), 10:00 a.m. ET.",
+   "detail": "Date and time per the BLS January 2027 release schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

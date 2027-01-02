@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "events": [
-  {
-   "date": "2027-01-01",
-   "when": "Closed",
-   "text": "U.S. stock and bond markets closed for New Year's Day.",
-   "detail": "Stock market closure per NYSE Group's holiday calendar; bond-market full close per SIFMA's holiday schedule for New Year's Day 2026/2027.",
-   "tags": [
-    "markets"
-   ]
-  },
   {
    "date": "2027-01-03",
    "when": "Noon ET",
@@ -140,6 +131,52 @@
    "when": "Before the open",
    "text": "Morgan Stanley reports fourth-quarter and full-year 2026 results at about 7:30 a.m. ET, with a conference call at 9:30 a.m. ET.",
    "detail": "Results at approximately 7:30 a.m. ET and conference call at 9:30 a.m. ET Thursday, Jan. 14, per Morgan Stanley's announcement.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "when": "1:00 a.m. ET",
+   "text": "TSMC holds its fourth-quarter 2026 earnings conference at 1:00 a.m. ET (2:00 p.m. Taiwan time).",
+   "detail": "Conference on Thursday, Jan. 14, 2027, at 14:00 Taiwan time / 1:00 Eastern Time, per TSMC's investor relations quarterly-results page.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "when": "11:00 a.m. ET",
+   "text": "Citigroup holds its fourth-quarter 2026 earnings conference call at 11:00 a.m. ET.",
+   "detail": "Fourth-quarter 2026 earnings call Thursday, Jan. 14, 2027, at 11:00 a.m. EST, per Citi's investor events page.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "when": "Before the open",
+   "text": "Wells Fargo reports fourth-quarter 2026 results at about 7:00 a.m. ET, with a conference call at 10:00 a.m. ET.",
+   "detail": "Fourth-quarter 2026 results Thursday, Jan. 14, 2027, released at approximately 7:00 a.m. Eastern time, conference call at 10:00 a.m. Eastern time, per Wells Fargo's Feb. 20, 2026 announcement.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "when": "8:30 a.m. ET",
+   "text": "December advance retail sales, 8:30 a.m. ET.",
+   "detail": "December 2026 Advance Monthly Retail Trade Report release date January 15, 2027, at 8:30 a.m., per the Census Bureau retail release schedule.",
+   "buzz": true,
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "when": "Before the open",
+   "text": "Bank of America reports fourth-quarter 2026 results at about 6:45 a.m. ET, with a conference call at 8:30 a.m. ET.",
+   "detail": "Fourth quarter 2026 results Friday, January 15, 2027, by press release at approximately 6:45 a.m. ET, conference call at 8:30 a.m. ET, per Bank of America's March 19, 2026 announcement.",
    "tags": [
     "markets"
    ]
